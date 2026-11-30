@@ -2,29 +2,25 @@
  "note": "Pět nejnovějších závěrečných hlasování (bez výběru) a čísla pro úvodní stránku. Generuje scripts/build_home.py.",
  "votes": [
   {
-   "id": 200503,
-   "date": "2026-11-12",
+   "id": 201321,
+   "date": "2026-11-26",
    "month": "2026-11",
-   "title": "Ukrajinské děti násilně deportované do Ruska nebo žijící na Ruskem okupovaných územích Ukrajiny",
-   "kind": "final",
-   "kind_label": "závěrečné hlasování",
+   "title": "Snižování emisí metanu v odvětví energetiky: odložení některých povinností",
+   "kind": "provisional_agreement",
+   "kind_label": "prozatímní dohoda s Radou",
    "result": "ADOPTED",
    "topics": [
     {
-     "slug": "def",
-     "label": "Obrana a bezpečnost"
-    },
-    {
-     "slug": "soc",
-     "label": "Zdraví a sociální věci"
+     "slug": "env",
+     "label": "Klima, příroda a energie"
     }
    ],
    "trace": [],
    "counts": {
-    "F": 17,
-    "A": 0,
-    "B": 2,
-    "N": 2,
+    "F": 19,
+    "A": 1,
+    "B": 1,
+    "N": 0,
     "X": 0
    },
    "ppl": [
@@ -34,7 +30,7 @@
      "party": "Piráti",
      "ind": false,
      "group": "GREEN_EFA",
-     "pos": "F"
+     "pos": "A"
     },
     {
      "id": 124713,
@@ -98,7 +94,7 @@
      "party": "ODS",
      "ind": false,
      "group": "ECR",
-     "pos": "N"
+     "pos": "F"
     },
     {
      "id": 197552,
@@ -178,7 +174,7 @@
      "party": "KSČM",
      "ind": false,
      "group": "PFE",
-     "pos": "N"
+     "pos": "F"
     },
     {
      "id": 197556,
@@ -194,15 +190,208 @@
      "party": "Ind.",
      "ind": true,
      "group": "NI",
-     "pos": "B"
+     "pos": "F"
     }
    ]
   },
   {
-   "id": 200049,
-   "date": "2026-11-12",
+   "id": 201499,
+   "date": "2026-11-26",
    "month": "2026-11",
-   "title": "Od prototypů k schopnostem – umožnění novým aktérům v oblasti obrany rozšířit své působení",
+   "title": "Snižování emisí metanu v odvětví energetiky: odložení některých povinností",
+   "kind": "final",
+   "kind_label": "závěrečné hlasování",
+   "result": "REJECTED",
+   "topics": [
+    {
+     "slug": "env",
+     "label": "Klima, příroda a energie"
+    }
+   ],
+   "trace": [],
+   "counts": {
+    "F": 1,
+    "A": 20,
+    "B": 0,
+    "N": 0,
+    "X": 0
+   },
+   "ppl": [
+    {
+     "id": 197549,
+     "name": "Markéta Gregorová",
+     "party": "Piráti",
+     "ind": false,
+     "group": "GREEN_EFA",
+     "pos": "F"
+    },
+    {
+     "id": 124713,
+     "name": "Tomáš Zdechovský",
+     "party": "KDU-ČSL",
+     "ind": false,
+     "group": "EPP",
+     "pos": "A"
+    },
+    {
+     "id": 256840,
+     "name": "Jan Farský",
+     "party": "STAN",
+     "ind": false,
+     "group": "EPP",
+     "pos": "A"
+    },
+    {
+     "id": 256847,
+     "name": "Danuše Nerudová",
+     "party": "STAN",
+     "ind": false,
+     "group": "EPP",
+     "pos": "A"
+    },
+    {
+     "id": 256846,
+     "name": "Ondřej Kolář",
+     "party": "TOP 09",
+     "ind": false,
+     "group": "EPP",
+     "pos": "A"
+    },
+    {
+     "id": 124701,
+     "name": "Luděk Niedermayer",
+     "party": "TOP 09",
+     "ind": false,
+     "group": "EPP",
+     "pos": "A"
+    },
+    {
+     "id": 256852,
+     "name": "Nikola Bartůšek",
+     "party": "Ind.",
+     "ind": true,
+     "group": "ECR",
+     "pos": "A"
+    },
+    {
+     "id": 256845,
+     "name": "Ondřej Krutílek",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "A"
+    },
+    {
+     "id": 197537,
+     "name": "Alexandr Vondra",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "A"
+    },
+    {
+     "id": 197552,
+     "name": "Veronika Vrecionová",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "A"
+    },
+    {
+     "id": 220840,
+     "name": "Jaroslav Bžoch",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 256853,
+     "name": "Klára Dostálová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 197528,
+     "name": "Ondřej Knotek",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 270261,
+     "name": "Jaroslav Knot",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 261038,
+     "name": "Tomáš Kubín",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 256843,
+     "name": "Jana Nagyová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 256844,
+     "name": "Jaroslava Pokorná Jermanová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 272024,
+     "name": "Antonín Staněk",
+     "party": "Motoristé",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 23699,
+     "name": "Kateřina Konečná",
+     "party": "KSČM",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 197556,
+     "name": "Ivan David",
+     "party": "SPD",
+     "ind": false,
+     "group": "ESN",
+     "pos": "A"
+    },
+    {
+     "id": 256851,
+     "name": "Ondřej Dostál",
+     "party": "Ind.",
+     "ind": true,
+     "group": "NI",
+     "pos": "A"
+    }
+   ]
+  },
+  {
+   "id": 201496,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Případ Paaty Burchuladzeho a politických vězňů za režimu strany Gruzínský sen",
    "kind": "final",
    "kind_label": "závěrečné hlasování",
    "result": "ADOPTED",
@@ -214,10 +403,203 @@
    ],
    "trace": [],
    "counts": {
-    "F": 17,
+    "F": 14,
+    "A": 7,
+    "B": 0,
+    "N": 0,
+    "X": 0
+   },
+   "ppl": [
+    {
+     "id": 197549,
+     "name": "Markéta Gregorová",
+     "party": "Piráti",
+     "ind": false,
+     "group": "GREEN_EFA",
+     "pos": "F"
+    },
+    {
+     "id": 124713,
+     "name": "Tomáš Zdechovský",
+     "party": "KDU-ČSL",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256840,
+     "name": "Jan Farský",
+     "party": "STAN",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256847,
+     "name": "Danuše Nerudová",
+     "party": "STAN",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256846,
+     "name": "Ondřej Kolář",
+     "party": "TOP 09",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 124701,
+     "name": "Luděk Niedermayer",
+     "party": "TOP 09",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256852,
+     "name": "Nikola Bartůšek",
+     "party": "Ind.",
+     "ind": true,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 256845,
+     "name": "Ondřej Krutílek",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 197537,
+     "name": "Alexandr Vondra",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 197552,
+     "name": "Veronika Vrecionová",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 220840,
+     "name": "Jaroslav Bžoch",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 256853,
+     "name": "Klára Dostálová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 197528,
+     "name": "Ondřej Knotek",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 270261,
+     "name": "Jaroslav Knot",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 261038,
+     "name": "Tomáš Kubín",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 256843,
+     "name": "Jana Nagyová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 256844,
+     "name": "Jaroslava Pokorná Jermanová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 272024,
+     "name": "Antonín Staněk",
+     "party": "Motoristé",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 23699,
+     "name": "Kateřina Konečná",
+     "party": "KSČM",
+     "ind": false,
+     "group": "PFE",
+     "pos": "A"
+    },
+    {
+     "id": 197556,
+     "name": "Ivan David",
+     "party": "SPD",
+     "ind": false,
+     "group": "ESN",
+     "pos": "A"
+    },
+    {
+     "id": 256851,
+     "name": "Ondřej Dostál",
+     "party": "Ind.",
+     "ind": true,
+     "group": "NI",
+     "pos": "A"
+    }
+   ]
+  },
+  {
+   "id": 201490,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Odsouzení prodemokratického aktivisty a bývalého zákonodárce Au Kam Sana v Macau",
+   "kind": "final",
+   "kind_label": "závěrečné hlasování",
+   "result": "ADOPTED",
+   "topics": [
+    {
+     "slug": "def",
+     "label": "Obrana a bezpečnost"
+    }
+   ],
+   "trace": [],
+   "counts": {
+    "F": 18,
     "A": 3,
     "B": 0,
-    "N": 1,
+    "N": 0,
     "X": 0
    },
    "ppl": [
@@ -291,7 +673,7 @@
      "party": "ODS",
      "ind": false,
      "group": "ECR",
-     "pos": "N"
+     "pos": "F"
     },
     {
      "id": 197552,
@@ -392,218 +774,17 @@
    ]
   },
   {
-   "id": 199983,
-   "date": "2026-11-12",
+   "id": 201482,
+   "date": "2026-11-26",
    "month": "2026-11",
-   "title": "Institucionální aspekty umělé inteligence v kontextu evropské integrace",
+   "title": "Case of Eritrean Swedish journalist Dawit Isaak, arbitrarily detained in Eritrea",
    "kind": "final",
    "kind_label": "závěrečné hlasování",
    "result": "ADOPTED",
    "topics": [
     {
-     "slug": "dig",
-     "label": "Digitální svět a věda"
-    },
-    {
-     "slug": "eco",
-     "label": "Průmysl a vnitřní trh"
-    }
-   ],
-   "trace": [],
-   "counts": {
-    "F": 6,
-    "A": 9,
-    "B": 5,
-    "N": 1,
-    "X": 0
-   },
-   "ppl": [
-    {
-     "id": 197549,
-     "name": "Markéta Gregorová",
-     "party": "Piráti",
-     "ind": false,
-     "group": "GREEN_EFA",
-     "pos": "F"
-    },
-    {
-     "id": 124713,
-     "name": "Tomáš Zdechovský",
-     "party": "KDU-ČSL",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256840,
-     "name": "Jan Farský",
-     "party": "STAN",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256847,
-     "name": "Danuše Nerudová",
-     "party": "STAN",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256846,
-     "name": "Ondřej Kolář",
-     "party": "TOP 09",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 124701,
-     "name": "Luděk Niedermayer",
-     "party": "TOP 09",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256852,
-     "name": "Nikola Bartůšek",
-     "party": "Ind.",
-     "ind": true,
-     "group": "ECR",
-     "pos": "B"
-    },
-    {
-     "id": 256845,
-     "name": "Ondřej Krutílek",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "B"
-    },
-    {
-     "id": 197537,
-     "name": "Alexandr Vondra",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "N"
-    },
-    {
-     "id": 197552,
-     "name": "Veronika Vrecionová",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "B"
-    },
-    {
-     "id": 220840,
-     "name": "Jaroslav Bžoch",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 256853,
-     "name": "Klára Dostálová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 197528,
-     "name": "Ondřej Knotek",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 270261,
-     "name": "Jaroslav Knot",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 261038,
-     "name": "Tomáš Kubín",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 256843,
-     "name": "Jana Nagyová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 256844,
-     "name": "Jaroslava Pokorná Jermanová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 272024,
-     "name": "Antonín Staněk",
-     "party": "Motoristé",
-     "ind": false,
-     "group": "PFE",
-     "pos": "A"
-    },
-    {
-     "id": 23699,
-     "name": "Kateřina Konečná",
-     "party": "KSČM",
-     "ind": false,
-     "group": "PFE",
-     "pos": "B"
-    },
-    {
-     "id": 197556,
-     "name": "Ivan David",
-     "party": "SPD",
-     "ind": false,
-     "group": "ESN",
-     "pos": "A"
-    },
-    {
-     "id": 256851,
-     "name": "Ondřej Dostál",
-     "party": "Ind.",
-     "ind": true,
-     "group": "NI",
-     "pos": "B"
-    }
-   ]
-  },
-  {
-   "id": 200011,
-   "date": "2026-11-12",
-   "month": "2026-11",
-   "title": "Politika EU na podporu zemědělsko-potravinářského odvětví",
-   "kind": "final",
-   "kind_label": "závěrečné hlasování",
-   "result": "ADOPTED",
-   "topics": [
-    {
-     "slug": "agr",
-     "label": "Zemědělství a potraviny"
-    },
-    {
-     "slug": "abr",
-     "label": "Vnější vztahy a obchod"
+     "slug": "def",
+     "label": "Obrana a bezpečnost"
     }
    ],
    "trace": [],
@@ -621,360 +802,167 @@
      "party": "Piráti",
      "ind": false,
      "group": "GREEN_EFA",
+     "pos": "F"
+    },
+    {
+     "id": 124713,
+     "name": "Tomáš Zdechovský",
+     "party": "KDU-ČSL",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256840,
+     "name": "Jan Farský",
+     "party": "STAN",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256847,
+     "name": "Danuše Nerudová",
+     "party": "STAN",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256846,
+     "name": "Ondřej Kolář",
+     "party": "TOP 09",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 124701,
+     "name": "Luděk Niedermayer",
+     "party": "TOP 09",
+     "ind": false,
+     "group": "EPP",
+     "pos": "F"
+    },
+    {
+     "id": 256852,
+     "name": "Nikola Bartůšek",
+     "party": "Ind.",
+     "ind": true,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 256845,
+     "name": "Ondřej Krutílek",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 197537,
+     "name": "Alexandr Vondra",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 197552,
+     "name": "Veronika Vrecionová",
+     "party": "ODS",
+     "ind": false,
+     "group": "ECR",
+     "pos": "F"
+    },
+    {
+     "id": 220840,
+     "name": "Jaroslav Bžoch",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 256853,
+     "name": "Klára Dostálová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 197528,
+     "name": "Ondřej Knotek",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 270261,
+     "name": "Jaroslav Knot",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 261038,
+     "name": "Tomáš Kubín",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 256843,
+     "name": "Jana Nagyová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 256844,
+     "name": "Jaroslava Pokorná Jermanová",
+     "party": "ANO",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 272024,
+     "name": "Antonín Staněk",
+     "party": "Motoristé",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 23699,
+     "name": "Kateřina Konečná",
+     "party": "KSČM",
+     "ind": false,
+     "group": "PFE",
+     "pos": "F"
+    },
+    {
+     "id": 197556,
+     "name": "Ivan David",
+     "party": "SPD",
+     "ind": false,
+     "group": "ESN",
+     "pos": "N"
+    },
+    {
+     "id": 256851,
+     "name": "Ondřej Dostál",
+     "party": "Ind.",
+     "ind": true,
+     "group": "NI",
      "pos": "A"
-    },
-    {
-     "id": 124713,
-     "name": "Tomáš Zdechovský",
-     "party": "KDU-ČSL",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256840,
-     "name": "Jan Farský",
-     "party": "STAN",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256847,
-     "name": "Danuše Nerudová",
-     "party": "STAN",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256846,
-     "name": "Ondřej Kolář",
-     "party": "TOP 09",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 124701,
-     "name": "Luděk Niedermayer",
-     "party": "TOP 09",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256852,
-     "name": "Nikola Bartůšek",
-     "party": "Ind.",
-     "ind": true,
-     "group": "ECR",
-     "pos": "F"
-    },
-    {
-     "id": 256845,
-     "name": "Ondřej Krutílek",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "F"
-    },
-    {
-     "id": 197537,
-     "name": "Alexandr Vondra",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "N"
-    },
-    {
-     "id": 197552,
-     "name": "Veronika Vrecionová",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "F"
-    },
-    {
-     "id": 220840,
-     "name": "Jaroslav Bžoch",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 256853,
-     "name": "Klára Dostálová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 197528,
-     "name": "Ondřej Knotek",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 270261,
-     "name": "Jaroslav Knot",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 261038,
-     "name": "Tomáš Kubín",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 256843,
-     "name": "Jana Nagyová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 256844,
-     "name": "Jaroslava Pokorná Jermanová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 272024,
-     "name": "Antonín Staněk",
-     "party": "Motoristé",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 23699,
-     "name": "Kateřina Konečná",
-     "party": "KSČM",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 197556,
-     "name": "Ivan David",
-     "party": "SPD",
-     "ind": false,
-     "group": "ESN",
-     "pos": "F"
-    },
-    {
-     "id": 256851,
-     "name": "Ondřej Dostál",
-     "party": "Ind.",
-     "ind": true,
-     "group": "NI",
-     "pos": "F"
-    }
-   ]
-  },
-  {
-   "id": 200032,
-   "date": "2026-11-12",
-   "month": "2026-11",
-   "title": "Evropský plán boje proti rakovině",
-   "kind": "final",
-   "kind_label": "závěrečné hlasování",
-   "result": "ADOPTED",
-   "topics": [
-    {
-     "slug": "soc",
-     "label": "Zdraví a sociální věci"
-    }
-   ],
-   "trace": [],
-   "counts": {
-    "F": 17,
-    "A": 0,
-    "B": 3,
-    "N": 1,
-    "X": 0
-   },
-   "ppl": [
-    {
-     "id": 197549,
-     "name": "Markéta Gregorová",
-     "party": "Piráti",
-     "ind": false,
-     "group": "GREEN_EFA",
-     "pos": "F"
-    },
-    {
-     "id": 124713,
-     "name": "Tomáš Zdechovský",
-     "party": "KDU-ČSL",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256840,
-     "name": "Jan Farský",
-     "party": "STAN",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256847,
-     "name": "Danuše Nerudová",
-     "party": "STAN",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256846,
-     "name": "Ondřej Kolář",
-     "party": "TOP 09",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 124701,
-     "name": "Luděk Niedermayer",
-     "party": "TOP 09",
-     "ind": false,
-     "group": "EPP",
-     "pos": "F"
-    },
-    {
-     "id": 256852,
-     "name": "Nikola Bartůšek",
-     "party": "Ind.",
-     "ind": true,
-     "group": "ECR",
-     "pos": "F"
-    },
-    {
-     "id": 256845,
-     "name": "Ondřej Krutílek",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "B"
-    },
-    {
-     "id": 197537,
-     "name": "Alexandr Vondra",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "N"
-    },
-    {
-     "id": 197552,
-     "name": "Veronika Vrecionová",
-     "party": "ODS",
-     "ind": false,
-     "group": "ECR",
-     "pos": "B"
-    },
-    {
-     "id": 220840,
-     "name": "Jaroslav Bžoch",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 256853,
-     "name": "Klára Dostálová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 197528,
-     "name": "Ondřej Knotek",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 270261,
-     "name": "Jaroslav Knot",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 261038,
-     "name": "Tomáš Kubín",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 256843,
-     "name": "Jana Nagyová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 256844,
-     "name": "Jaroslava Pokorná Jermanová",
-     "party": "ANO",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 272024,
-     "name": "Antonín Staněk",
-     "party": "Motoristé",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 23699,
-     "name": "Kateřina Konečná",
-     "party": "KSČM",
-     "ind": false,
-     "group": "PFE",
-     "pos": "F"
-    },
-    {
-     "id": 197556,
-     "name": "Ivan David",
-     "party": "SPD",
-     "ind": false,
-     "group": "ESN",
-     "pos": "B"
-    },
-    {
-     "id": 256851,
-     "name": "Ondřej Dostál",
-     "party": "Ind.",
-     "ind": true,
-     "group": "NI",
-     "pos": "F"
     }
    ]
   }
@@ -983,9 +971,9 @@
   "meps_active": 21,
   "parties": 9,
   "no_party": 2,
-  "votes_total": 6505,
+  "votes_total": 6685,
   "votes_from": "2024-07-17",
-  "data_day": "2026-11-21",
+  "data_day": "2026-11-28",
   "monthly": [
    {
     "month": "2024-07",
@@ -1089,15 +1077,15 @@
    },
    {
     "month": "2026-11",
-    "votes": 94
+    "votes": 274
    }
   ],
-  "united_final": 155,
-  "considered_final": 683,
-  "decisive": 34,
+  "united_final": 165,
+  "considered_final": 711,
+  "decisive": 37,
   "work": {
    "meps": 24,
-   "speeches": 861,
+   "speeches": 867,
    "questions": 481,
    "reports_lead": 41,
    "updated": "2026-11-27"

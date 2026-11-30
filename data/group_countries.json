@@ -4,10 +4,10 @@
   "name": "HowTheyVote.eu",
   "url": "https://github.com/HowTheyVote/data",
   "license": "ODbL",
-  "release": "2026-11-21"
+  "release": "2026-11-28"
  },
- "as_of": "2026-11-12",
- "vote_id": 200503,
+ "as_of": "2026-11-26",
+ "vote_id": 201525,
  "members": 720,
  "groups": {
   "ECR": {
@@ -377,8 +377,8 @@
    ]
   },
   "NI": {
-   "seats": 28,
-   "n_countries": 11,
+   "seats": 27,
+   "n_countries": 10,
    "by_country": [
     {
      "cc": "DE",
@@ -419,16 +419,12 @@
     {
      "cc": "PL",
      "n": 1
-    },
-    {
-     "cc": "SI",
-     "n": 1
     }
    ]
   },
   "PFE": {
-   "seats": 85,
-   "n_countries": 13,
+   "seats": 86,
+   "n_countries": 14,
    "by_country": [
     {
      "cc": "FR",
@@ -480,6 +476,10 @@
     },
     {
      "cc": "LV",
+     "n": 1
+    },
+    {
+     "cc": "SI",
      "n": 1
     }
    ]

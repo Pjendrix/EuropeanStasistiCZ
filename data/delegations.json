@@ -16,149 +16,149 @@
   "CZE": {
    "seats": 21,
    "unity": [
-    503,
-    6505
+    520,
+    6685
    ],
    "unity_final": [
-    155,
-    683
+    165,
+    711
    ],
    "decisive": {
-    "all": 34,
+    "all": 37,
     "final": 0
    },
    "close": {
-    "all": 159,
+    "all": 165,
     "final": 5
    }
   },
   "AUT": {
    "seats": 20,
    "unity": [
-    1150,
-    6505
+    1176,
+    6685
    ],
    "unity_final": [
-    203,
-    683
+    214,
+    711
    ],
    "decisive": {
-    "all": 14,
+    "all": 15,
     "final": 0
    },
    "close": {
-    "all": 159,
+    "all": 165,
     "final": 5
    }
   },
   "BEL": {
    "seats": 22,
    "unity": [
-    641,
-    6505
+    660,
+    6685
    ],
    "unity_final": [
-    203,
-    683
+    209,
+    711
    ],
    "decisive": {
     "all": 27,
     "final": 0
    },
    "close": {
-    "all": 159,
+    "all": 165,
     "final": 5
    }
   },
   "GRC": {
    "seats": 21,
    "unity": [
-    436,
-    6505
+    445,
+    6685
    ],
    "unity_final": [
-    121,
-    683
+    125,
+    711
    ],
    "decisive": {
     "all": 7,
     "final": 0
    },
    "close": {
-    "all": 159,
+    "all": 165,
     "final": 5
    }
   },
   "HUN": {
    "seats": 21,
    "unity": [
-    1891,
-    6335
+    1926,
+    6515
    ],
    "unity_final": [
-    274,
-    664
+    290,
+    692
    ],
    "decisive": {
-    "all": 25,
+    "all": 28,
     "final": 1
    },
    "close": {
-    "all": 159,
+    "all": 165,
     "final": 5
    }
   },
   "PRT": {
    "seats": 21,
    "unity": [
-    782,
-    6505
+    809,
+    6685
    ],
    "unity_final": [
-    200,
-    683
+    210,
+    711
    ],
    "decisive": {
     "all": 17,
     "final": 0
    },
    "close": {
-    "all": 159,
+    "all": 165,
     "final": 5
    }
   },
   "SWE": {
    "seats": 21,
    "unity": [
-    1468,
-    6505
+    1521,
+    6685
    ],
    "unity_final": [
-    242,
-    683
+    254,
+    711
    ],
    "decisive": {
-    "all": 18,
+    "all": 19,
     "final": 0
    },
    "close": {
-    "all": 159,
+    "all": 165,
     "final": 5
    }
   }
  },
  "peer_range": {
   "unity": {
-   "min": 0.067,
-   "max": 0.2985
+   "min": 0.0666,
+   "max": 0.2956
   },
   "unity_final": {
-   "min": 0.1772,
-   "max": 0.4127
+   "min": 0.1758,
+   "max": 0.4191
   },
   "decisive": {
    "min": 7,
-   "max": 27
+   "max": 28
   },
   "decisive_final": {
    "min": 0,
@@ -167,6 +167,6 @@
  },
  "definition": "Delegace s 20–22 poslanci (podle počtu poslanců u posledního hlasování v datech). Jednotnost: podíl hlasování, ve kterých všichni poslanci státu, kteří hlasovali pro nebo proti, byli na jedné straně (aspoň dva hlasující). Rozhodující: těsné hlasování (rozdíl pro/proti nejvýš 21), které by bez hlasů pro a proti poslanců státu dopadlo opačně; jen hlasování, jejichž oficiální výsledek odpovídá prosté většině. U všech států se berou poslanci, které HowTheyVote u hlasování vede.",
  "source": {
-  "release": "2026-11-21"
+  "release": "2026-11-28"
  }
 }

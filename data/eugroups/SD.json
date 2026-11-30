@@ -12,31 +12,31 @@
  "seats": 135,
  "n_countries": 25,
  "attendance": [
-  764764,
-  882215
+  786216,
+  906515
  ],
  "attendance_main": [
-  80784,
-  92640
+  84096,
+  96420
  ],
  "majority": [
-  720842,
-  744526
+  740189,
+  764751
  ],
  "majority_main": [
-  77536,
-  79070
+  80666,
+  82271
  ],
- "splits": 99,
- "considered": 6471,
+ "splits": 109,
+ "considered": 6651,
  "splits_main": 6,
- "considered_main": 681,
+ "considered_main": 709,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
    "url": "https://github.com/HowTheyVote/data",
    "license": "ODbL",
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "meps": {
    "name": "EP Open Data API v2",
@@ -47,8 +47,8 @@
  },
  "member_list": [],
  "countries": {
-  "as_of": "2026-11-12",
-  "vote_id": 200503,
+  "as_of": "2026-11-26",
+  "vote_id": 201525,
   "seats": 135,
   "n_countries": 25,
   "by_country": [
@@ -183,7 +183,7 @@
   "name": "HowTheyVote.eu",
   "url": "https://github.com/HowTheyVote/data",
   "license": "ODbL",
-  "release": "2026-11-21"
+  "release": "2026-11-28"
  },
  "chairs": [
   {
@@ -200,7 +200,7 @@
   "name": "EP Open Data API v2",
   "url": "https://data.europarl.europa.eu/api/v2/meps/show-current",
   "license": "CC BY 4.0",
-  "updated": "2026-11-26"
+  "updated": "2026-11-30"
  },
  "splits_list": [
   {
@@ -500,6 +500,81 @@
    ]
   },
   {
+   "id": 200888,
+   "date": "2026-11-24",
+   "month": "2026-11",
+   "title": "Víceletý plán pro lov populací žijících při dně v západním Středozemním moři ",
+   "reference": "A10-0279/2026",
+   "description": "Après le § 20 - Am 16",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 120,
+    "against": 438,
+    "abstention": 101,
+    "did_not_vote": 61
+   },
+   "cz": [
+    5,
+    15,
+    1,
+    0
+   ],
+   "amendment_number": "16",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Za odst. 20 - PN 16",
+   "gc": [
+    15,
+    16,
+    91,
+    13
+   ]
+  },
+  {
+   "id": 201130,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1 - alinéa 1 - point 3; Directive 2001/18/CE - Article 24 septies - paragraphe 1 - Am 131",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 314,
+    "against": 326,
+    "abstention": 21,
+    "did_not_vote": 59
+   },
+   "cz": [
+    2,
+    17,
+    2,
+    0
+   ],
+   "amendment_number": "131",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 1 - pododstavec 1 - bod 3; směrnice 2001/18/ES - článek 24 septies - odstavec 1 - PN 131",
+   "gc": [
+    58,
+    62,
+    1,
+    14
+   ]
+  },
+  {
    "id": 191407,
    "date": "2026-04-29",
    "month": "2026-04",
@@ -796,6 +871,44 @@
    ]
   },
   {
+   "id": 201126,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1 - alinéa 1 - point 3; Directive 2001/18/CE - Article 24 quater - Am 127",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 288,
+    "against": 339,
+    "abstention": 35,
+    "did_not_vote": 58
+   },
+   "cz": [
+    2,
+    18,
+    1,
+    0
+   ],
+   "amendment_number": "127",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 1 - pododstavec 1 - bod 3; směrnice 2001/18/ES - článek 24 quater - PN 127",
+   "gc": [
+    65,
+    57,
+    1,
+    12
+   ]
+  },
+  {
    "id": 195787,
    "date": "2026-07-09",
    "month": "2026-07",
@@ -867,6 +980,43 @@
     54,
     12,
     7
+   ]
+  },
+  {
+   "id": 200898,
+   "date": "2026-11-24",
+   "month": "2026-11",
+   "title": "Víceletý plán pro lov populací žijících při dně v západním Středozemním moři ",
+   "reference": "A10-0279/2026",
+   "description": "Après le considérant AD - Am 11",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 170,
+    "against": 375,
+    "abstention": 112,
+    "did_not_vote": 63
+   },
+   "cz": [
+    4,
+    16,
+    1,
+    0
+   ],
+   "amendment_number": "11",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Za bodem odůvodnění AD - PN 11",
+   "gc": [
+    15,
+    18,
+    91,
+    11
    ]
   },
   {
@@ -976,6 +1126,82 @@
     71,
     1,
     5
+   ]
+  },
+  {
+   "id": 201128,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1 - alinéa 1 - point 3; Directive 2001/18/CE - Article 24 quinquies - paragraphe 1 - Am 128",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 271,
+    "against": 357,
+    "abstention": 34,
+    "did_not_vote": 58
+   },
+   "cz": [
+    4,
+    17,
+    0,
+    0
+   ],
+   "amendment_number": "128",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 1 - pododstavec 1 - bod 3; směrnice 2001/18/ES - článek 24 quinquies - odstavec 1 - PN 128",
+   "gc": [
+    49,
+    60,
+    12,
+    14
+   ]
+  },
+  {
+   "id": 201132,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1, alinéa 1, point 3; Directive 2001/18/CE - Article 24 septies - paragraphe 2 - Am 132",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 293,
+    "against": 327,
+    "abstention": 30,
+    "did_not_vote": 70
+   },
+   "cz": [
+    2,
+    17,
+    2,
+    0
+   ],
+   "amendment_number": "132",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 1, pododstavec 1, bod 3; směrnice 2001/18/ES - článek 24 septies - odstavec 2 - PN 132",
+   "gc": [
+    49,
+    61,
+    10,
+    15
    ]
   },
   {
@@ -1389,6 +1615,43 @@
    ]
   },
   {
+   "id": 200896,
+   "date": "2026-11-24",
+   "month": "2026-11",
+   "title": "Víceletý plán pro lov populací žijících při dně v západním Středozemním moři ",
+   "reference": "A10-0279/2026",
+   "description": "Après le considérant AD - Am 6",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 184,
+    "against": 363,
+    "abstention": 112,
+    "did_not_vote": 61
+   },
+   "cz": [
+    2,
+    17,
+    1,
+    1
+   ],
+   "amendment_number": "6",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Za bodem odůvodnění AD - PN 6",
+   "gc": [
+    22,
+    16,
+    87,
+    10
+   ]
+  },
+  {
    "id": 191956,
    "date": "2026-04-30",
    "month": "2026-04",
@@ -1724,6 +1987,44 @@
    ]
   },
   {
+   "id": 201135,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1 - alinéa 1 - après le point 3 bis; Directive 2001/18/CE - après l'article 24 octies bis - Am 134",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 288,
+    "against": 330,
+    "abstention": 35,
+    "did_not_vote": 67
+   },
+   "cz": [
+    2,
+    17,
+    2,
+    0
+   ],
+   "amendment_number": "134",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": null,
+   "gc": [
+    38,
+    61,
+    20,
+    16
+   ]
+  },
+  {
    "id": 189595,
    "date": "2026-03-26",
    "month": "2026-03",
@@ -1758,306 +2059,6 @@
     13,
     75,
     26
-   ]
-  },
-  {
-   "id": 170084,
-   "date": "2024-10-23",
-   "month": "2024-10",
-   "title": "Souhrnný rozpočet Evropské unie na rozpočtový rok 2025 – všechny oddíly",
-   "reference": "A10-0008/2024",
-   "description": "Après le § 34 - Am 11",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 222,
-    "against": 310,
-    "abstention": 117,
-    "did_not_vote": 70
-   },
-   "cz": [
-    3,
-    7,
-    7,
-    4
-   ],
-   "amendment_number": "11",
-   "texts_adopted_reference": null,
-   "cats": [
-    "fin"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 34 - PN 11",
-   "gc": [
-    42,
-    69,
-    9,
-    16
-   ]
-  },
-  {
-   "id": 191957,
-   "date": "2026-04-30",
-   "month": "2026-04",
-   "title": "Jak zajistit udržitelnou budoucnost odvětví živočišné výroby v EU s ohledem na potřebu zajistit potravinové zabezpečení a odolnost zemědělců a na výzvy, které představují nemoci zvířat?",
-   "reference": "A10-0088/2026",
-   "description": "Après le § 18 - Am 3",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 226,
-    "against": 325,
-    "abstention": 28,
-    "did_not_vote": 140
-   },
-   "cz": [
-    14,
-    2,
-    4,
-    1
-   ],
-   "amendment_number": "3",
-   "texts_adopted_reference": "P10_TA(2026)0157",
-   "cats": [
-    "agr",
-    "abr"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 18 - PN 3",
-   "gc": [
-    42,
-    70,
-    0,
-    23
-   ]
-  },
-  {
-   "id": 170162,
-   "date": "2024-10-23",
-   "month": "2024-10",
-   "title": "Souhrnný rozpočet Evropské unie na rozpočtový rok 2025 – všechny oddíly",
-   "reference": "A10-0008/2024",
-   "description": "Après le § 63 - Am 64",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 154,
-    "against": 433,
-    "abstention": 65,
-    "did_not_vote": 67
-   },
-   "cz": [
-    2,
-    14,
-    2,
-    3
-   ],
-   "amendment_number": "64",
-   "texts_adopted_reference": null,
-   "cats": [
-    "fin"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 63 - PN 64",
-   "gc": [
-    45,
-    75,
-    4,
-    12
-   ]
-  },
-  {
-   "id": 188557,
-   "date": "2026-03-10",
-   "month": "2026-03",
-   "title": "Připravovaný akt o Evropském výzkumném prostoru ",
-   "reference": "B10-0156/2026",
-   "description": "Après le § 4 - Am 15",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 97,
-    "against": 436,
-    "abstention": 64,
-    "did_not_vote": 121
-   },
-   "cz": [
-    2,
-    17,
-    1,
-    1
-   ],
-   "amendment_number": "15",
-   "texts_adopted_reference": "P10_TA(2026)0068",
-   "cats": [
-    "dig"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 4 - PN 15",
-   "gc": [
-    32,
-    54,
-    25,
-    24
-   ]
-  },
-  {
-   "id": 176305,
-   "date": "2025-05-08",
-   "month": "2025-05",
-   "title": "Změna směrnice Rady 92/43/EHS, pokud jde o ochranný status vlka obecného (Canis lupus)",
-   "reference": "C10-0044/2025",
-   "description": "Rejet - Am 1= 2=",
-   "result": "REJECTED",
-   "is_main": true,
-   "counts": {
-    "for": 171,
-    "against": 365,
-    "abstention": 31,
-    "did_not_vote": 152
-   },
-   "cz": [
-    0,
-    15,
-    5,
-    1
-   ],
-   "amendment_number": "1=\n2=",
-   "texts_adopted_reference": null,
-   "cats": [
-    "env",
-    "agr"
-   ],
-   "vote_kind": "final",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Zamítnutí - PN 1= 2=",
-   "gc": [
-    60,
-    35,
-    11,
-    30
-   ]
-  },
-  {
-   "id": 169590,
-   "date": "2024-09-19",
-   "month": "2024-09",
-   "title": "Situace ve Venezuele",
-   "reference": "RC-B10-0023/2024",
-   "description": "§ 1",
-   "result": "ADOPTED",
-   "is_main": false,
-   "counts": {
-    "for": 318,
-    "against": 258,
-    "abstention": 25,
-    "did_not_vote": 117
-   },
-   "cz": [
-    11,
-    6,
-    0,
-    4
-   ],
-   "amendment_number": "§",
-   "texts_adopted_reference": "P10_TA(2024)0013",
-   "cats": [
-    "def"
-   ],
-   "vote_kind": "split_part",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Odst. 1",
-   "gc": [
-    57,
-    33,
-    16,
-    30
-   ]
-  },
-  {
-   "id": 195630,
-   "date": "2026-07-08",
-   "month": "2026-07",
-   "title": "Dopad turecké invaze z roku 1974 na kyperské ženy a dívky, zločiny spáchané tureckými silami a jejich důsledky pro genderovou rovnost",
-   "reference": "B10-0333/2026",
-   "description": "Après le § 19 - Am 14",
-   "result": "ADOPTED",
-   "is_main": false,
-   "counts": {
-    "for": 358,
-    "against": 166,
-    "abstention": 122,
-    "did_not_vote": 73
-   },
-   "cz": [
-    16,
-    1,
-    0,
-    4
-   ],
-   "amendment_number": "14",
-   "texts_adopted_reference": null,
-   "cats": [
-    "def",
-    "soc"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 19 - PN 14",
-   "gc": [
-    7,
-    4,
-    112,
-    12
-   ]
-  },
-  {
-   "id": 191959,
-   "date": "2026-04-30",
-   "month": "2026-04",
-   "title": "Jak zajistit udržitelnou budoucnost odvětví živočišné výroby v EU s ohledem na potřebu zajistit potravinové zabezpečení a odolnost zemědělců a na výzvy, které představují nemoci zvířat?",
-   "reference": "A10-0088/2026",
-   "description": "Après le § 37 - Am 5",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 175,
-    "against": 375,
-    "abstention": 33,
-    "did_not_vote": 136
-   },
-   "cz": [
-    8,
-    4,
-    8,
-    1
-   ],
-   "amendment_number": "5",
-   "texts_adopted_reference": "P10_TA(2026)0157",
-   "cats": [
-    "agr",
-    "abr"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 37 - PN 5",
-   "gc": [
-    40,
-    70,
-    0,
-    25
    ]
   }
  ],

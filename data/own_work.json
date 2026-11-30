@@ -1284,15 +1284,15 @@
      "count": 53,
      "voted": 1,
      "adopted": 0,
-     "no_vote": 18,
+     "no_vote": 17,
      "other": 0,
-     "superseded": 34
+     "superseded": 35
     },
     "joint_motion": {
      "count": 50,
-     "voted": 33,
-     "adopted": 33,
-     "no_vote": 17,
+     "voted": 34,
+     "adopted": 34,
+     "no_vote": 16,
      "other": 0
     },
     "question": {
@@ -1307,7 +1307,7 @@
     "shadow_adopted": 1,
     "shadow_adopted_legislative": 0,
     "shadow_pending": 4,
-    "resolutions_adopted": 33
+    "resolutions_adopted": 34
    },
    "roles": {
     "lead_reports": 1,
@@ -1387,9 +1387,9 @@
      "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0508_EN.html",
      "type": "joint_motion",
      "role": "AUTHOR",
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 201258,
+     "vote_date": "2026-11-25",
      "signatories_total": 14
     },
     {
@@ -1451,10 +1451,13 @@
      "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0508_EN.html",
      "type": "motion",
      "role": "AUTHOR",
-     "status": "no_vote",
+     "status": "superseded",
      "vote_id": null,
      "vote_date": null,
-     "signatories_total": 8
+     "signatories_total": 8,
+     "joint_motion": "RC-10-2026-0508",
+     "joint_result": "ADOPTED",
+     "joint_vote_id": 201258
     },
     {
      "id": "E-10-2026-003979",
@@ -3330,9 +3333,9 @@
    "summary": {
     "report": {
      "count": 7,
-     "voted": 1,
-     "adopted": 1,
-     "no_vote": 6,
+     "voted": 2,
+     "adopted": 2,
+     "no_vote": 5,
      "other": 0
     },
     "shadow_report": {
@@ -3352,15 +3355,15 @@
      "count": 73,
      "voted": 2,
      "adopted": 0,
-     "no_vote": 25,
+     "no_vote": 24,
      "other": 0,
-     "superseded": 46
+     "superseded": 47
     },
     "joint_motion": {
      "count": 70,
-     "voted": 47,
-     "adopted": 47,
-     "no_vote": 23,
+     "voted": 48,
+     "adopted": 48,
+     "no_vote": 22,
      "other": 0
     },
     "question": {
@@ -3369,13 +3372,13 @@
     }
    },
    "passed": {
-    "lead_adopted": 1,
+    "lead_adopted": 2,
     "lead_adopted_legislative": 0,
-    "lead_pending": 6,
+    "lead_pending": 5,
     "shadow_adopted": 3,
     "shadow_adopted_legislative": 0,
     "shadow_pending": 6,
-    "resolutions_adopted": 47
+    "resolutions_adopted": 48
    },
    "roles": {
     "lead_reports": 7,
@@ -3455,9 +3458,9 @@
      "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0508_EN.html",
      "type": "joint_motion",
      "role": "AUTHOR",
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 201258,
+     "vote_date": "2026-11-25",
      "signatories_total": 14
     },
     {
@@ -3519,10 +3522,13 @@
      "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0508_EN.html",
      "type": "motion",
      "role": "AUTHOR",
-     "status": "no_vote",
+     "status": "superseded",
      "vote_id": null,
      "vote_date": null,
-     "signatories_total": 8
+     "signatories_total": 8,
+     "joint_motion": "RC-10-2026-0508",
+     "joint_result": "ADOPTED",
+     "joint_vote_id": 201258
     },
     {
      "id": "A-10-2026-0288",
@@ -3535,9 +3541,9 @@
      "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0288_EN.html",
      "type": "report",
      "role": "RAPPORTEUR_CO",
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 200529,
+     "vote_date": "2026-11-24",
      "signatories_total": null,
      "process_type": null,
      "legislative": null
@@ -8720,8 +8726,8 @@
      "group": "PFE",
      "committee": null,
      "status": "ADOPTED",
-     "vote_id": 196438,
-     "vote_date": "2026-09-15",
+     "vote_id": 200575,
+     "vote_date": "2026-11-24",
      "report": "A10-0230/2026",
      "process_type": "COD",
      "legislative": true
@@ -10198,8 +10204,8 @@
      "group": "PFE",
      "committee": null,
      "status": "ADOPTED",
-     "vote_id": 183050,
-     "vote_date": "2026-01-20",
+     "vote_id": 200563,
+     "vote_date": "2026-11-25",
      "report": "A10-0272/2025",
      "process_type": "COD",
      "legislative": true
@@ -11625,8 +11631,8 @@
      "group": "ECR",
      "committee": null,
      "status": "ADOPTED",
-     "vote_id": 196438,
-     "vote_date": "2026-09-15",
+     "vote_id": 200575,
+     "vote_date": "2026-11-24",
      "report": "A10-0230/2026",
      "process_type": "COD",
      "legislative": true
@@ -15050,9 +15056,9 @@
     },
     "shadow_report": {
      "count": 18,
-     "voted": 12,
-     "adopted": 11,
-     "no_vote": 6,
+     "voted": 13,
+     "adopted": 12,
+     "no_vote": 5,
      "other": 0
     },
     "opinion": {
@@ -15065,15 +15071,15 @@
      "count": 37,
      "voted": 3,
      "adopted": 2,
-     "no_vote": 6,
+     "no_vote": 5,
      "other": 0,
-     "superseded": 28
+     "superseded": 29
     },
     "joint_motion": {
      "count": 17,
-     "voted": 15,
-     "adopted": 15,
-     "no_vote": 2,
+     "voted": 16,
+     "adopted": 16,
+     "no_vote": 1,
      "other": 0
     },
     "question": {
@@ -15085,10 +15091,10 @@
     "lead_adopted": 0,
     "lead_adopted_legislative": 0,
     "lead_pending": 3,
-    "shadow_adopted": 11,
-    "shadow_adopted_legislative": 8,
-    "shadow_pending": 6,
-    "resolutions_adopted": 17
+    "shadow_adopted": 12,
+    "shadow_adopted_legislative": 9,
+    "shadow_pending": 5,
+    "resolutions_adopted": 18
    },
    "roles": {
     "lead_reports": 3,
@@ -15120,9 +15126,9 @@
      "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0508_EN.html",
      "type": "joint_motion",
      "role": "AUTHOR",
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 201258,
+     "vote_date": "2026-11-25",
      "signatories_total": 14
     },
     {
@@ -15136,10 +15142,13 @@
      "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0509_EN.html",
      "type": "motion",
      "role": "AUTHOR",
-     "status": "no_vote",
+     "status": "superseded",
      "vote_id": null,
      "vote_date": null,
-     "signatories_total": 1
+     "signatories_total": 1,
+     "joint_motion": "RC-10-2026-0508",
+     "joint_result": "ADOPTED",
+     "joint_vote_id": 201258
     },
     {
      "id": "P-10-2026-004616",
@@ -16033,9 +16042,9 @@
      "role": "RAPPORTEUR_SHADOW",
      "group": "VERTS-ALE",
      "committee": null,
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 200541,
+     "vote_date": "2026-11-24",
      "report": "A10-0041/2026",
      "process_type": "COD",
      "legislative": true
@@ -17326,9 +17335,9 @@
     },
     "shadow_report": {
      "count": 3,
-     "voted": 1,
-     "adopted": 1,
-     "no_vote": 2,
+     "voted": 2,
+     "adopted": 2,
+     "no_vote": 1,
      "other": 0
     },
     "opinion": {
@@ -17361,9 +17370,9 @@
     "lead_adopted": 4,
     "lead_adopted_legislative": 4,
     "lead_pending": 7,
-    "shadow_adopted": 1,
-    "shadow_adopted_legislative": 1,
-    "shadow_pending": 2,
+    "shadow_adopted": 2,
+    "shadow_adopted_legislative": 2,
+    "shadow_pending": 1,
     "resolutions_adopted": 57
    },
    "roles": {
@@ -18558,9 +18567,9 @@
      "role": "RAPPORTEUR_SHADOW",
      "group": "ECR",
      "committee": null,
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 200577,
+     "vote_date": "2026-11-24",
      "report": "A10-0209/2026",
      "process_type": "COD",
      "legislative": true
@@ -23337,15 +23346,15 @@
      "count": 60,
      "voted": 1,
      "adopted": 0,
-     "no_vote": 12,
+     "no_vote": 11,
      "other": 0,
-     "superseded": 47
+     "superseded": 48
     },
     "joint_motion": {
      "count": 59,
-     "voted": 48,
-     "adopted": 48,
-     "no_vote": 11,
+     "voted": 49,
+     "adopted": 49,
+     "no_vote": 10,
      "other": 0
     },
     "question": {
@@ -23360,7 +23369,7 @@
     "shadow_adopted": 2,
     "shadow_adopted_legislative": 1,
     "shadow_pending": 0,
-    "resolutions_adopted": 48
+    "resolutions_adopted": 49
    },
    "roles": {
     "lead_reports": 0,
@@ -23392,9 +23401,9 @@
      "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0508_EN.html",
      "type": "joint_motion",
      "role": "AUTHOR",
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 201258,
+     "vote_date": "2026-11-25",
      "signatories_total": 14
     },
     {
@@ -23408,10 +23417,13 @@
      "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0508_EN.html",
      "type": "motion",
      "role": "AUTHOR",
-     "status": "no_vote",
+     "status": "superseded",
      "vote_id": null,
      "vote_date": null,
-     "signatories_total": 8
+     "signatories_total": 8,
+     "joint_motion": "RC-10-2026-0508",
+     "joint_result": "ADOPTED",
+     "joint_vote_id": 201258
     },
     {
      "id": "RC-10-2026-0497",
@@ -33518,15 +33530,15 @@
      "count": 35,
      "voted": 1,
      "adopted": 0,
-     "no_vote": 7,
+     "no_vote": 6,
      "other": 0,
-     "superseded": 27
+     "superseded": 28
     },
     "joint_motion": {
      "count": 35,
-     "voted": 27,
-     "adopted": 27,
-     "no_vote": 8,
+     "voted": 28,
+     "adopted": 28,
+     "no_vote": 7,
      "other": 0
     },
     "question": {
@@ -33541,7 +33553,7 @@
     "shadow_adopted": 0,
     "shadow_adopted_legislative": 0,
     "shadow_pending": 1,
-    "resolutions_adopted": 27
+    "resolutions_adopted": 28
    },
    "roles": {
     "lead_reports": 2,
@@ -33573,9 +33585,9 @@
      "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0508_EN.html",
      "type": "joint_motion",
      "role": "AUTHOR",
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 201258,
+     "vote_date": "2026-11-25",
      "signatories_total": 14
     },
     {
@@ -33589,10 +33601,13 @@
      "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0508_EN.html",
      "type": "motion",
      "role": "AUTHOR",
-     "status": "no_vote",
+     "status": "superseded",
      "vote_id": null,
      "vote_date": null,
-     "signatories_total": 8
+     "signatories_total": 8,
+     "joint_motion": "RC-10-2026-0508",
+     "joint_result": "ADOPTED",
+     "joint_vote_id": 201258
     },
     {
      "id": "RC-10-2026-0497",
@@ -34947,15 +34962,15 @@
      "count": 73,
      "voted": 1,
      "adopted": 0,
-     "no_vote": 21,
+     "no_vote": 20,
      "other": 0,
-     "superseded": 51
+     "superseded": 52
     },
     "joint_motion": {
      "count": 74,
-     "voted": 54,
-     "adopted": 54,
-     "no_vote": 20,
+     "voted": 55,
+     "adopted": 55,
+     "no_vote": 19,
      "other": 0
     },
     "question": {
@@ -34970,7 +34985,7 @@
     "shadow_adopted": 1,
     "shadow_adopted_legislative": 1,
     "shadow_pending": 0,
-    "resolutions_adopted": 54
+    "resolutions_adopted": 55
    },
    "roles": {
     "lead_reports": 2,
@@ -35050,9 +35065,9 @@
      "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0508_EN.html",
      "type": "joint_motion",
      "role": "AUTHOR",
-     "status": "no_vote",
-     "vote_id": null,
-     "vote_date": null,
+     "status": "ADOPTED",
+     "vote_id": 201258,
+     "vote_date": "2026-11-25",
      "signatories_total": 14
     },
     {
@@ -35114,10 +35129,13 @@
      "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0508_EN.html",
      "type": "motion",
      "role": "AUTHOR",
-     "status": "no_vote",
+     "status": "superseded",
      "vote_id": null,
      "vote_date": null,
-     "signatories_total": 8
+     "signatories_total": 8,
+     "joint_motion": "RC-10-2026-0508",
+     "joint_result": "ADOPTED",
+     "joint_vote_id": 201258
     },
     {
      "id": "RC-10-2026-0497",

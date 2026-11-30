@@ -12,31 +12,31 @@
  "seats": 78,
  "n_countries": 21,
  "attendance": [
-  436621,
-  495335
+  449684,
+  509375
  ],
  "attendance_main": [
-  46015,
-  52026
+  48025,
+  54210
  ],
  "majority": [
-  410972,
-  429883
+  423317,
+  442716
  ],
  "majority_main": [
-  42721,
-  44920
+  44619,
+  46881
  ],
- "splits": 176,
- "considered": 6500,
- "splits_main": 43,
- "considered_main": 680,
+ "splits": 178,
+ "considered": 6680,
+ "splits_main": 45,
+ "considered_main": 708,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
    "url": "https://github.com/HowTheyVote/data",
    "license": "ODbL",
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "meps": {
    "name": "EP Open Data API v2",
@@ -47,8 +47,8 @@
  },
  "member_list": [],
  "countries": {
-  "as_of": "2026-11-12",
-  "vote_id": 200503,
+  "as_of": "2026-11-26",
+  "vote_id": 201525,
   "seats": 78,
   "n_countries": 21,
   "by_country": [
@@ -163,7 +163,7 @@
   "name": "HowTheyVote.eu",
   "url": "https://github.com/HowTheyVote/data",
   "license": "ODbL",
-  "release": "2026-11-21"
+  "release": "2026-11-28"
  },
  "chairs": [
   {
@@ -180,7 +180,7 @@
   "name": "EP Open Data API v2",
   "url": "https://data.europarl.europa.eu/api/v2/meps/show-current",
   "license": "CC BY 4.0",
-  "updated": "2026-11-26"
+  "updated": "2026-11-30"
  },
  "splits_list": [
   {
@@ -1482,6 +1482,43 @@
    ]
   },
   {
+   "id": 201321,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Snižování emisí metanu v odvětví energetiky: odložení některých povinností",
+   "reference": "C10-0258/2026",
+   "description": "Accord provisoire - Am 34",
+   "result": "ADOPTED",
+   "is_main": true,
+   "counts": {
+    "for": 341,
+    "against": 224,
+    "abstention": 31,
+    "did_not_vote": 124
+   },
+   "cz": [
+    19,
+    1,
+    1,
+    0
+   ],
+   "amendment_number": "34",
+   "texts_adopted_reference": "P10_TA(2026)0409",
+   "cats": [
+    "env"
+   ],
+   "vote_kind": "provisional_agreement",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Prozatímní dohoda - PN 34",
+   "gc": [
+    24,
+    21,
+    21,
+    12
+   ]
+  },
+  {
    "id": 197199,
    "date": "2026-09-17",
    "month": "2026-09",
@@ -2002,43 +2039,6 @@
     36,
     0,
     9
-   ]
-  },
-  {
-   "id": 196483,
-   "date": "2026-09-16",
-   "month": "2026-09",
-   "title": "Námitka podle čl. 115 odst. 2 a 3 jednacího řádu týkající se obnovení povolení uvedení produktů, které obsahují geneticky modifikovanou kukuřici MON 87460, sestávají z ní nebo jsou z ní vyrobeny, na trh podle nařízení Evropského parlamentu a Rady (ES) č. 1829/2003 – D115874",
-   "reference": "B10-0381/2026",
-   "description": "Proposition de résolution",
-   "result": "ADOPTED",
-   "is_main": true,
-   "counts": {
-    "for": 433,
-    "against": 159,
-    "abstention": 10,
-    "did_not_vote": 115
-   },
-   "cz": [
-    3,
-    12,
-    0,
-    6
-   ],
-   "amendment_number": null,
-   "texts_adopted_reference": "P10_TA(2026)0308",
-   "cats": [
-    "agr"
-   ],
-   "vote_kind": "final",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Návrh usnesení",
-   "gc": [
-    35,
-    29,
-    2,
-    12
    ]
   }
  ],
@@ -2894,6 +2894,43 @@
    ]
   },
   {
+   "id": 201321,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Snižování emisí metanu v odvětví energetiky: odložení některých povinností",
+   "reference": "C10-0258/2026",
+   "description": "Accord provisoire - Am 34",
+   "result": "ADOPTED",
+   "is_main": true,
+   "counts": {
+    "for": 341,
+    "against": 224,
+    "abstention": 31,
+    "did_not_vote": 124
+   },
+   "cz": [
+    19,
+    1,
+    1,
+    0
+   ],
+   "amendment_number": "34",
+   "texts_adopted_reference": "P10_TA(2026)0409",
+   "cats": [
+    "env"
+   ],
+   "vote_kind": "provisional_agreement",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Prozatímní dohoda - PN 34",
+   "gc": [
+    24,
+    21,
+    21,
+    12
+   ]
+  },
+  {
    "id": 197199,
    "date": "2026-09-17",
    "month": "2026-09",
@@ -3637,6 +3674,43 @@
     18,
     4,
     14
+   ]
+  },
+  {
+   "id": 201445,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Zrychlení posuzování vlivů na životní prostředí",
+   "reference": "A10-0290/2026",
+   "description": "Proposition de la Commission",
+   "result": "ADOPTED",
+   "is_main": true,
+   "counts": {
+    "for": 367,
+    "against": 268,
+    "abstention": 25,
+    "did_not_vote": 60
+   },
+   "cz": [
+    19,
+    1,
+    1,
+    0
+   ],
+   "amendment_number": null,
+   "texts_adopted_reference": "P10_TA(2026)0394",
+   "cats": [
+    "env"
+   ],
+   "vote_kind": "final",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Návrh Komise",
+   "gc": [
+    21,
+    46,
+    7,
+    4
    ]
   }
  ]

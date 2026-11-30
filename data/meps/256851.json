@@ -100,7 +100,7 @@
    "name": "HowTheyVote.eu",
    "url": "https://github.com/HowTheyVote/data",
    "license": "ODbL",
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "meps": {
    "name": "EP Open Data API v2",
@@ -133,12 +133,12 @@
  },
  "total": {
   "attendance": [
-   5971,
-   6505
+   6150,
+   6685
   ],
   "attendance_main": [
-   641,
-   683
+   669,
+   711
   ],
   "group_loyalty": [
    0,
@@ -149,20 +149,20 @@
    0
   ],
   "cz_agreement": [
-   3029,
-   5759
+   3119,
+   5930
   ],
   "outcome": [
-   1517,
-   5099
+   1557,
+   5233
   ],
   "outcome_main": [
-   274,
-   519
+   287,
+   540
   ],
   "outcome_close": [
-   58,
-   109
+   59,
+   112
   ],
   "group_outcome": [
    0,
@@ -173,10 +173,10 @@
    0
   ],
   "positions": {
-   "FOR": 3504,
-   "AGAINST": 1595,
-   "ABSTENTION": 872,
-   "DID_NOT_VOTE": 534
+   "FOR": 3595,
+   "AGAINST": 1638,
+   "ABSTENTION": 917,
+   "DID_NOT_VOTE": 535
   }
  },
  "monthly": {
@@ -1382,12 +1382,12 @@
   },
   "2026-11": {
    "attendance": [
-    90,
-    94
+    269,
+    274
    ],
    "attendance_main": [
-    12,
-    12
+    40,
+    40
    ],
    "group_loyalty": [
     0,
@@ -1398,20 +1398,20 @@
     0
    ],
    "cz_agreement": [
-    48,
-    90
+    138,
+    261
    ],
    "outcome": [
-    23,
-    79
+    63,
+    213
    ],
    "outcome_main": [
-    5,
-    8
+    18,
+    29
    ],
    "outcome_close": [
-    0,
-    1
+    1,
+    4
    ],
    "group_outcome": [
     0,
@@ -1422,10 +1422,10 @@
     0
    ],
    "positions": {
-    "FOR": 48,
-    "AGAINST": 31,
-    "ABSTENTION": 11,
-    "DID_NOT_VOTE": 4
+    "FOR": 139,
+    "AGAINST": 74,
+    "ABSTENTION": 56,
+    "DID_NOT_VOTE": 5
    }
   }
  },
@@ -1454,8 +1454,8 @@
     "id": 6769,
     "short_label": "KSČM"
    },
-   "same": 4985,
-   "total": 5577
+   "same": 5082,
+   "total": 5754
   },
   {
    "id": 197556,
@@ -1481,8 +1481,8 @@
     "id": 6864,
     "short_label": "SPD"
    },
-   "same": 3441,
-   "total": 5514
+   "same": 3537,
+   "total": 5686
   },
   {
    "id": 256850,
@@ -1535,8 +1535,8 @@
     "id": 7034,
     "short_label": "Motoristé"
    },
-   "same": 2103,
-   "total": 3724
+   "same": 2208,
+   "total": 3903
   },
   {
    "id": 270261,
@@ -1562,8 +1562,8 @@
     "id": 6794,
     "short_label": "ANO"
    },
-   "same": 1836,
-   "total": 3465
+   "same": 1934,
+   "total": 3641
   },
   {
    "id": 197528,
@@ -1589,8 +1589,8 @@
     "id": 6794,
     "short_label": "ANO"
    },
-   "same": 2838,
-   "total": 5362
+   "same": 2937,
+   "total": 5540
   },
   {
    "id": 261038,
@@ -1616,8 +1616,8 @@
     "id": 6794,
     "short_label": "ANO"
    },
-   "same": 2973,
-   "total": 5626
+   "same": 3075,
+   "total": 5803
   },
   {
    "id": 256853,
@@ -1643,8 +1643,8 @@
     "id": 6794,
     "short_label": "ANO"
    },
-   "same": 2594,
-   "total": 4924
+   "same": 2694,
+   "total": 5103
   },
   {
    "id": 118949,
@@ -1674,33 +1674,6 @@
    "total": 1140
   },
   {
-   "id": 256852,
-   "name": "Nikola BARTŮŠEK",
-   "given_name": "Nikola",
-   "family_name": "Bartůšek",
-   "sort_label": "BARTUSEKN",
-   "gender": "FEMALE",
-   "photo_url": "https://www.europarl.europa.eu/mepphoto/256852.jpg",
-   "mandates": [
-    {
-     "start": "2024-07-16",
-     "end": null,
-     "mandate_id": "16898"
-    }
-   ],
-   "short_mandate": false,
-   "group": {
-    "code": "ECR",
-    "short_label": "ECR"
-   },
-   "party": {
-    "id": 6843,
-    "short_label": "Ind."
-   },
-   "same": 2815,
-   "total": 5445
-  },
-  {
    "id": 256844,
    "name": "Jaroslava POKORNÁ JERMANOVÁ",
    "given_name": "Jaroslava",
@@ -1724,8 +1697,8 @@
     "id": 6794,
     "short_label": "ANO"
    },
-   "same": 2698,
-   "total": 5228
+   "same": 2798,
+   "total": 5406
   },
   {
    "id": 220840,
@@ -1751,8 +1724,35 @@
     "id": 6794,
     "short_label": "ANO"
    },
-   "same": 2928,
-   "total": 5694
+   "same": 3027,
+   "total": 5871
+  },
+  {
+   "id": 256852,
+   "name": "Nikola BARTŮŠEK",
+   "given_name": "Nikola",
+   "family_name": "Bartůšek",
+   "sort_label": "BARTUSEKN",
+   "gender": "FEMALE",
+   "photo_url": "https://www.europarl.europa.eu/mepphoto/256852.jpg",
+   "mandates": [
+    {
+     "start": "2024-07-16",
+     "end": null,
+     "mandate_id": "16898"
+    }
+   ],
+   "short_mandate": false,
+   "group": {
+    "code": "ECR",
+    "short_label": "ECR"
+   },
+   "party": {
+    "id": 6843,
+    "short_label": "Ind."
+   },
+   "same": 2897,
+   "total": 5623
   },
   {
    "id": 256843,
@@ -1778,8 +1778,8 @@
     "id": 6794,
     "short_label": "ANO"
    },
-   "same": 2646,
-   "total": 5151
+   "same": 2745,
+   "total": 5329
   },
   {
    "id": 197537,
@@ -1805,35 +1805,8 @@
     "id": 6768,
     "short_label": "ODS"
    },
-   "same": 2528,
-   "total": 5515
-  },
-  {
-   "id": 256845,
-   "name": "Ondřej KRUTÍLEK",
-   "given_name": "Ondřej",
-   "family_name": "Krutílek",
-   "sort_label": "KRUTILEK",
-   "gender": "MALE",
-   "photo_url": "https://www.europarl.europa.eu/mepphoto/256845.jpg",
-   "mandates": [
-    {
-     "start": "2024-07-16",
-     "end": null,
-     "mandate_id": "16891"
-    }
-   ],
-   "short_mandate": false,
-   "group": {
-    "code": "ECR",
-    "short_label": "ECR"
-   },
-   "party": {
-    "id": 6768,
-    "short_label": "ODS"
-   },
-   "same": 2668,
-   "total": 5955
+   "same": 2601,
+   "total": 5694
   },
   {
    "id": 197552,
@@ -1859,8 +1832,35 @@
     "id": 6768,
     "short_label": "ODS"
    },
-   "same": 2505,
-   "total": 5592
+   "same": 2579,
+   "total": 5770
+  },
+  {
+   "id": 256845,
+   "name": "Ondřej KRUTÍLEK",
+   "given_name": "Ondřej",
+   "family_name": "Krutílek",
+   "sort_label": "KRUTILEK",
+   "gender": "MALE",
+   "photo_url": "https://www.europarl.europa.eu/mepphoto/256845.jpg",
+   "mandates": [
+    {
+     "start": "2024-07-16",
+     "end": null,
+     "mandate_id": "16891"
+    }
+   ],
+   "short_mandate": false,
+   "group": {
+    "code": "ECR",
+    "short_label": "ECR"
+   },
+   "party": {
+    "id": 6768,
+    "short_label": "ODS"
+   },
+   "same": 2741,
+   "total": 6134
   },
   {
    "id": 124713,
@@ -1886,8 +1886,8 @@
     "id": 6770,
     "short_label": "KDU-ČSL"
    },
-   "same": 1367,
-   "total": 5280
+   "same": 1407,
+   "total": 5457
   },
   {
    "id": 197549,
@@ -1913,8 +1913,8 @@
     "id": 6862,
     "short_label": "Piráti"
    },
-   "same": 1384,
-   "total": 5457
+   "same": 1414,
+   "total": 5636
   },
   {
    "id": 256847,
@@ -1940,8 +1940,8 @@
     "id": 6835,
     "short_label": "STAN"
    },
-   "same": 1393,
-   "total": 5803
+   "same": 1430,
+   "total": 5982
   },
   {
    "id": 256840,
@@ -1967,8 +1967,8 @@
     "id": 6835,
     "short_label": "STAN"
    },
-   "same": 1359,
-   "total": 5666
+   "same": 1395,
+   "total": 5845
   },
   {
    "id": 256846,
@@ -1994,8 +1994,8 @@
     "id": 6793,
     "short_label": "TOP 09"
    },
-   "same": 1320,
-   "total": 5720
+   "same": 1358,
+   "total": 5897
   },
   {
    "id": 124701,
@@ -2021,20 +2021,50 @@
     "id": 6793,
     "short_label": "TOP 09"
    },
-   "same": 1258,
-   "total": 5751
+   "same": 1296,
+   "total": 5929
   }
  ],
  "recent_main_votes": [
   {
-   "id": 200503,
-   "date": "2026-11-12",
+   "id": 201321,
+   "date": "2026-11-26",
    "month": "2026-11",
-   "title": "Ukrajinské děti násilně deportované do Ruska nebo žijící na Ruskem okupovaných územích Ukrajiny",
-   "reference": "RC-B10-0497/2026",
+   "title": "Snižování emisí metanu v odvětví energetiky: odložení některých povinností",
+   "reference": "C10-0258/2026",
+   "description": "Accord provisoire - Am 34",
+   "result": "ADOPTED",
+   "position": "FOR",
+   "group_code": "NI",
+   "vote_kind": "provisional_agreement",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Prozatímní dohoda - PN 34"
+  },
+  {
+   "id": 201499,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Snižování emisí metanu v odvětví energetiky: odložení některých povinností",
+   "reference": "C10-0258/2026",
+   "description": "Rejet - Am 33",
+   "result": "REJECTED",
+   "position": "AGAINST",
+   "group_code": "NI",
+   "vote_kind": "final",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Zamítnutí - PN 33"
+  },
+  {
+   "id": 201496,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Případ Paaty Burchuladzeho a politických vězňů za režimu strany Gruzínský sen",
+   "reference": "B10-0516/2026",
    "description": "Proposition de résolution (ensemble du texte)",
    "result": "ADOPTED",
-   "position": "ABSTENTION",
+   "position": "AGAINST",
    "group_code": "NI",
    "vote_kind": "final",
    "is_final": true,
@@ -2042,14 +2072,44 @@
    "description_cs": "Návrh usnesení (celý text)"
   },
   {
-   "id": 200049,
-   "date": "2026-11-12",
+   "id": 201490,
+   "date": "2026-11-26",
    "month": "2026-11",
-   "title": "Od prototypů k schopnostem – umožnění novým aktérům v oblasti obrany rozšířit své působení",
-   "reference": "A10-0268/2026",
-   "description": "Proposition de résolution",
+   "title": "Odsouzení prodemokratického aktivisty a bývalého zákonodárce Au Kam Sana v Macau",
+   "reference": "B10-0521/2026",
+   "description": "Proposition de résolution (ensemble du texte)",
    "result": "ADOPTED",
    "position": "AGAINST",
+   "group_code": "NI",
+   "vote_kind": "final",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Návrh usnesení (celý text)"
+  },
+  {
+   "id": 201482,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Case of Eritrean Swedish journalist Dawit Isaak, arbitrarily detained in Eritrea",
+   "reference": "B10-0515/2026",
+   "description": "Proposition de résolution (ensemble du texte)",
+   "result": "ADOPTED",
+   "position": "AGAINST",
+   "group_code": "NI",
+   "vote_kind": "final",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Návrh usnesení (celý text)"
+  },
+  {
+   "id": 201176,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Námitka podle čl. 115 odst. 2 a 3 jednacího řádu k návrhu prováděcího rozhodnutí Komise, kterým se mění prováděcí rozhodnutí (EU) 2016/2323, pokud jde o aktualizace evropského seznamu zařízení na recyklaci lodí (D117805)",
+   "reference": "B10-0505/2026",
+   "description": "Proposition de résolution",
+   "result": "ADOPTED",
+   "position": "ABSTENTION",
    "group_code": "NI",
    "vote_kind": "final",
    "is_final": true,
@@ -2057,11 +2117,41 @@
    "description_cs": "Návrh usnesení"
   },
   {
-   "id": 199983,
-   "date": "2026-11-12",
+   "id": 201258,
+   "date": "2026-11-25",
    "month": "2026-11",
-   "title": "Institucionální aspekty umělé inteligence v kontextu evropské integrace",
-   "reference": "A10-0280/2026",
+   "title": "Svoboda sdělovacích prostředků a právní stát v České republice: ohrožení nezávislosti veřejnoprávních sdělovacích prostředků",
+   "reference": "RC-B10-0508/2026",
+   "description": "Proposition de résolution (ensemble du texte)",
+   "result": "ADOPTED",
+   "position": "AGAINST",
+   "group_code": "NI",
+   "vote_kind": "final",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Návrh usnesení (celý text)"
+  },
+  {
+   "id": 200608,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Směrem ke strategii EU na ochranu a posílení mezinárodního soudního systému a jeho institucí, mechanismů a partnerů",
+   "reference": "A10-0281/2026",
+   "description": "Proposition de résolution (ensemble du texte)",
+   "result": "ADOPTED",
+   "position": "AGAINST",
+   "group_code": "NI",
+   "vote_kind": "final",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Návrh usnesení (celý text)"
+  },
+  {
+   "id": 200604,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Politické vztahy mezi EU a Sýrií",
+   "reference": "A10-0278/2026",
    "description": "Proposition de résolution (ensemble du texte)",
    "result": "ADOPTED",
    "position": "ABSTENTION",
@@ -2072,14 +2162,14 @@
    "description_cs": "Návrh usnesení (celý text)"
   },
   {
-   "id": 200011,
-   "date": "2026-11-12",
+   "id": 200572,
+   "date": "2026-11-25",
    "month": "2026-11",
-   "title": "Politika EU na podporu zemědělsko-potravinářského odvětví",
-   "reference": "A10-0269/2026",
+   "title": "Mechanismus přenesení daňové povinnosti pro DPH",
+   "reference": "A10-0300/2026",
    "description": "Proposition de résolution (ensemble du texte)",
    "result": "ADOPTED",
-   "position": "FOR",
+   "position": "ABSTENTION",
    "group_code": "NI",
    "vote_kind": "final",
    "is_final": true,
@@ -2087,29 +2177,14 @@
    "description_cs": "Návrh usnesení (celý text)"
   },
   {
-   "id": 200032,
-   "date": "2026-11-12",
+   "id": 200977,
+   "date": "2026-11-25",
    "month": "2026-11",
-   "title": "Evropský plán boje proti rakovině",
-   "reference": "A10-0261/2026",
-   "description": "Proposition de résolution (ensemble du texte)",
-   "result": "ADOPTED",
-   "position": "FOR",
-   "group_code": "NI",
-   "vote_kind": "final",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Návrh usnesení (celý text)"
-  },
-  {
-   "id": 199977,
-   "date": "2026-11-12",
-   "month": "2026-11",
-   "title": "Změna Rozhodnutí Rady (EU) 2021/1764 o přidružení zámořských zemí a území k Evropské unii včetně vztahů mezi Evropskou unií na jedné straně a Grónskem a Dánským královstvím na straně druhé ",
-   "reference": "A10-0275/2026",
+   "title": "Výzkumný a vzdělávací program Evropského společenství pro atomovou energii na období 2028–2032, který doplňuje rámcový program pro výzkum a inovace „Horizont Evropa“ a zajišťuje příspěvek Společenství k projektu ITER",
+   "reference": "A10-0293/2026",
    "description": "Proposition de la Commission au Conseil",
    "result": "ADOPTED",
-   "position": "ABSTENTION",
+   "position": "FOR",
    "group_code": "NI",
    "vote_kind": "final",
    "is_final": true,
@@ -2117,86 +2192,41 @@
    "description_cs": "Návrh Komise Radě"
   },
   {
-   "id": 199981,
-   "date": "2026-11-12",
+   "id": 200586,
+   "date": "2026-11-25",
    "month": "2026-11",
-   "title": "Změna nařízení (EU) 2019/1753, pokud jde o změny společného prováděcího řádu k Lisabonské dohodě o označeních původu a zeměpisných označeních přijaté Shromážděním Lisabonské unie dne 14. července 2025",
-   "reference": "A10-0211/2026",
-   "description": "Accord provisoire - Am 36",
+   "title": "Podvody v oblasti DPH: prodloužení doby použitelnosti volitelného mechanismu přenesení daňové povinnosti a mechanismu rychlé reakce",
+   "reference": "A10-0282/2026",
+   "description": "Proposition de la Commission au Conseil",
    "result": "ADOPTED",
    "position": "FOR",
-   "group_code": "NI",
-   "vote_kind": "provisional_agreement",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Prozatímní dohoda - PN 36"
-  },
-  {
-   "id": 199991,
-   "date": "2026-11-12",
-   "month": "2026-11",
-   "title": "Evropská agentura pro chemické látky a změna nařízení (ES) č. 1907/2006, (EU) č. 528/2012, (EU) č. 649/2012 a (EU) 2019/1021",
-   "reference": "A10-0093/2026",
-   "description": "Accord provisoire - Am 117",
-   "result": "ADOPTED",
-   "position": "AGAINST",
-   "group_code": "NI",
-   "vote_kind": "provisional_agreement",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Prozatímní dohoda - PN 117"
-  },
-  {
-   "id": 199985,
-   "date": "2026-11-12",
-   "month": "2026-11",
-   "title": "Změna směrnic (EU) 2009/65/ES, 2009/138/ES, 2011/61/EU, 2014/65/EU a (EU) 2016/97, pokud jde o pravidla Unie pro ochranu retailových investorů",
-   "reference": "A9-0162/2024",
-   "description": "Accord provisoire - Am 2",
-   "result": "REJECTED",
-   "position": "FOR",
-   "group_code": "NI",
-   "vote_kind": "provisional_agreement",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Prozatímní dohoda - PN 2"
-  },
-  {
-   "id": 199987,
-   "date": "2026-11-12",
-   "month": "2026-11",
-   "title": "Změna směrnice (EU) č. 1286/2014, pokud jde o modernizaci sdělení klíčových informací",
-   "reference": "A9-0160/2024",
-   "description": "Accord provisoire - Am 2",
-   "result": "ADOPTED",
-   "position": "FOR",
-   "group_code": "NI",
-   "vote_kind": "provisional_agreement",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Prozatímní dohoda - PN 2"
-  },
-  {
-   "id": 200101,
-   "date": "2026-11-12",
-   "month": "2026-11",
-   "title": "Mechanismus civilní ochrany Unie a podpora Unie pro připravenost a reakci na mimořádné situace v oblasti zdraví a zrušení rozhodnutí č. 1313/2013/EU (mechanismus civilní ochrany Unie)",
-   "reference": "A10-0271/2026",
-   "description": "Proposition de la Commission",
-   "result": "ADOPTED",
-   "position": "ABSTENTION",
    "group_code": "NI",
    "vote_kind": "final",
    "is_final": true,
    "inverted": false,
-   "description_cs": "Návrh Komise"
+   "description_cs": "Návrh Komise Radě"
   },
   {
-   "id": 199979,
-   "date": "2026-11-12",
+   "id": 200559,
+   "date": "2026-11-25",
    "month": "2026-11",
-   "title": "Pozměňovací návrhy k rozhodnutí Evropského parlamentu ze dne 28. září 2005 o přijetí statutu poslanců Evropského parlamentu, pokud jde o hlasování prostřednictvím zmocněnce",
-   "reference": "A10-0270/2026",
+   "title": "Uzavření širokého balíčku dohod o upevnění, prohloubení a rozšíření dvoustranných vztahů se Švýcarskou konfederací",
+   "reference": "A10-0236/2026",
+   "description": "Projet de décision du Conseil",
+   "result": "ADOPTED",
+   "position": "FOR",
+   "group_code": "NI",
+   "vote_kind": "final",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Návrh rozhodnutí Rady"
+  },
+  {
+   "id": 200558,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Průběžná zpráva s ohledem na postup souhlasu týkající se rozsáhlého balíčku dohod o upevnění, prohloubení a rozšíření dvoustranných vztahů se Švýcarskou konfederací",
+   "reference": "A10-0235/2026",
    "description": "Proposition de résolution (ensemble du texte)",
    "result": "ADOPTED",
    "position": "FOR",
@@ -2207,44 +2237,14 @@
    "description_cs": "Návrh usnesení (celý text)"
   },
   {
-   "id": 199517,
-   "date": "2026-10-22",
-   "month": "2026-10",
-   "title": "Eskalace ruských útoků v EU, zejména na nákladní dopravu v Černém moři, ohrožující lidské životy, regionální stabilitu a potravinové zabezpečení",
-   "reference": "RC-B10-0476/2026",
-   "description": "Proposition de résolution (ensemble du texte)",
-   "result": "ADOPTED",
-   "position": "AGAINST",
-   "group_code": "NI",
-   "vote_kind": "final",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Návrh usnesení (celý text)"
-  },
-  {
-   "id": 198292,
-   "date": "2026-10-22",
-   "month": "2026-10",
-   "title": "Politika soudržnosti ve východních příhraničních regionech EU: posílení územní odolnosti a přeshraniční spolupráce",
-   "reference": "A10-0264/2026",
-   "description": "Proposition de résolution",
-   "result": "ADOPTED",
-   "position": "ABSTENTION",
-   "group_code": "NI",
-   "vote_kind": "final",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Návrh usnesení"
-  },
-  {
-   "id": 199470,
-   "date": "2026-10-22",
-   "month": "2026-10",
-   "title": "Systém EU pro obchodování s emisemi: hodnoty referenční úrovně tepla a paliva na období 2026–2030",
-   "reference": "A10-0276/2026",
+   "id": 200637,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
    "description": "Proposition de la Commission",
    "result": "ADOPTED",
-   "position": "FOR",
+   "position": "ABSTENTION",
    "group_code": "NI",
    "vote_kind": "final",
    "is_final": true,
@@ -2253,24 +2253,24 @@
   }
  ],
  "group_periods": [],
- "votes_to": "2026-11-12",
+ "votes_to": "2026-11-26",
  "benchmarks": {
   "source": {
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "definition": "Medián EP a medián frakce: prostřední hodnota přes všechny poslance EP (nebo poslance dané frakce), kteří mají v datech HowTheyVote aspoň 100 hlasování. Počítá se stejně jako u českých poslanců (účast na hlasování, účast u závěrečných hlasování, hlasování s frakcí k datu hlasování), jen u poslanců jiných států se berou všechna hlasování, ve kterých je HowTheyVote vede. Poslanec s kratším mandátem se srovnává s mediánem počítaným jen z hlasování v době jeho mandátu. Pořadí poslanců v celém EP záměrně neuvádíme.",
   "min_votes": 100,
   "ep": {
-   "meps": 743,
+   "meps": 744,
    "attendance": 0.8993,
-   "attendance_main": 0.9048,
-   "group_loyalty": 0.9323
+   "attendance_main": 0.9058,
+   "group_loyalty": 0.933
   },
   "group_code": "NI",
   "group": {
-   "meps": 40,
-   "attendance": 0.9087,
-   "attendance_main": 0.9129,
+   "meps": 41,
+   "attendance": 0.9091,
+   "attendance_main": 0.9156,
    "group_loyalty": null
   },
   "window": null
@@ -2286,6 +2286,104 @@
   "recent_main": []
  },
  "decisive": [
+  {
+   "id": 201138,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1 - alinéa 1 - après le point 4 bis; Directive 2001/18/CE - Article 31, paragraphe 3, point b - Am 126",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 305,
+    "against": 312,
+    "abstention": 35,
+    "did_not_vote": 68
+   },
+   "cz": [
+    3,
+    17,
+    0,
+    1
+   ],
+   "amendment_number": "126",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 1 - pododstavec 1 - za bodem 4a; směrnice 2001/18/ES - článek 31, odstavec 3, písm. b - PN 126",
+   "position": "FOR"
+  },
+  {
+   "id": 201130,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1 - alinéa 1 - point 3; Directive 2001/18/CE - Article 24 septies - paragraphe 1 - Am 131",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 314,
+    "against": 326,
+    "abstention": 21,
+    "did_not_vote": 59
+   },
+   "cz": [
+    2,
+    17,
+    2,
+    0
+   ],
+   "amendment_number": "131",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 1 - pododstavec 1 - bod 3; směrnice 2001/18/ES - článek 24 septies - odstavec 1 - PN 131",
+   "position": "ABSTENTION"
+  },
+  {
+   "id": 201145,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změny jednacího řádu Parlamentu týkající se hlasování v zastoupení během těhotenství a bezprostředně po porodu",
+   "reference": "A10-0298/2026",
+   "description": "Article 193 bis, § 2 - Am 10/2",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 321,
+    "against": 325,
+    "abstention": 8,
+    "did_not_vote": 66
+   },
+   "cz": [
+    5,
+    14,
+    2,
+    0
+   ],
+   "amendment_number": "10",
+   "texts_adopted_reference": null,
+   "cats": [
+    "ins"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 193a, odst. 2 - PN 10, 2. část",
+   "position": "ABSTENTION"
+  },
   {
    "id": 199339,
    "date": "2026-10-21",
@@ -3393,12 +3491,12 @@
    "label": "Common foreign and security policy (CFSP)",
    "label_cs": "Společná zahraniční a bezpečnostní politika (SZBP)",
    "attendance": [
-    1465,
-    1617
+    1474,
+    1626
    ],
    "attendance_main": [
-    112,
-    126
+    116,
+    130
    ],
    "group_loyalty": [
     0,
@@ -3409,16 +3507,16 @@
     0
    ],
    "cz_agreement": [
-    493,
-    1402
+    496,
+    1411
    ],
    "outcome": [
-    285,
-    1199
+    286,
+    1206
    ],
    "outcome_main": [
     16,
-    78
+    82
    ],
    "outcome_close": [
     12,
@@ -3434,8 +3532,8 @@
    ],
    "positions": {
     "FOR": 708,
-    "AGAINST": 491,
-    "ABSTENTION": 266,
+    "AGAINST": 498,
+    "ABSTENTION": 268,
     "DID_NOT_VOTE": 152
    }
   },
@@ -3444,12 +3542,12 @@
    "label": "Budget of the Union",
    "label_cs": "Rozpočet Unie",
    "attendance": [
-    994,
-    1033
+    1016,
+    1055
    ],
    "attendance_main": [
-    94,
-    95
+    98,
+    99
    ],
    "group_loyalty": [
     0,
@@ -3460,16 +3558,16 @@
     0
    ],
    "cz_agreement": [
-    606,
-    967
+    617,
+    986
    ],
    "outcome": [
-    203,
-    918
+    205,
+    936
    ],
    "outcome_main": [
-    50,
-    85
+    51,
+    88
    ],
    "outcome_close": [
     10,
@@ -3484,9 +3582,9 @@
     0
    ],
    "positions": {
-    "FOR": 713,
-    "AGAINST": 205,
-    "ABSTENTION": 76,
+    "FOR": 716,
+    "AGAINST": 220,
+    "ABSTENTION": 80,
     "DID_NOT_VOTE": 39
    }
   },
@@ -3495,8 +3593,8 @@
    "label": "Social policy, social charter and protocol",
    "label_cs": "Sociální politika, sociální charta a protokol",
    "attendance": [
-    662,
-    728
+    664,
+    730
    ],
    "attendance_main": [
     30,
@@ -3511,12 +3609,12 @@
     0
    ],
    "cz_agreement": [
-    276,
-    640
+    277,
+    642
    ],
    "outcome": [
-    217,
-    500
+    218,
+    501
    ],
    "outcome_main": [
     10,
@@ -3535,9 +3633,9 @@
     0
    ],
    "positions": {
-    "FOR": 366,
+    "FOR": 367,
     "AGAINST": 134,
-    "ABSTENTION": 162,
+    "ABSTENTION": 163,
     "DID_NOT_VOTE": 66
    }
   },
@@ -3546,12 +3644,12 @@
    "label": "Environmental policy",
    "label_cs": "Politika životního prostředí",
    "attendance": [
-    638,
-    679
+    682,
+    724
    ],
    "attendance_main": [
-    78,
-    80
+    83,
+    85
    ],
    "group_loyalty": [
     0,
@@ -3562,20 +3660,20 @@
     0
    ],
    "cz_agreement": [
-    511,
-    627
+    532,
+    669
    ],
    "outcome": [
-    234,
-    569
+    250,
+    602
    ],
    "outcome_main": [
-    51,
-    66
+    54,
+    70
    ],
    "outcome_close": [
-    6,
-    9
+    7,
+    11
    ],
    "group_outcome": [
     0,
@@ -3586,10 +3684,10 @@
     0
    ],
    "positions": {
-    "FOR": 426,
-    "AGAINST": 143,
-    "ABSTENTION": 69,
-    "DID_NOT_VOTE": 41
+    "FOR": 452,
+    "AGAINST": 150,
+    "ABSTENTION": 80,
+    "DID_NOT_VOTE": 42
    }
   },
   {
@@ -3597,12 +3695,12 @@
    "label": "Relations with third countries",
    "label_cs": "Vztahy se třetími zeměmi",
    "attendance": [
-    479,
-    487
+    495,
+    503
    ],
    "attendance_main": [
-    48,
-    50
+    51,
+    53
    ],
    "group_loyalty": [
     0,
@@ -3613,16 +3711,16 @@
     0
    ],
    "cz_agreement": [
-    214,
-    466
+    225,
+    482
    ],
    "outcome": [
-    110,
-    383
+    112,
+    395
    ],
    "outcome_main": [
-    15,
-    37
+    17,
+    39
    ],
    "outcome_close": [
     8,
@@ -3637,9 +3735,9 @@
     0
    ],
    "positions": {
-    "FOR": 249,
-    "AGAINST": 134,
-    "ABSTENTION": 96,
+    "FOR": 259,
+    "AGAINST": 136,
+    "ABSTENTION": 100,
     "DID_NOT_VOTE": 8
    }
   },
@@ -3648,12 +3746,12 @@
    "label": "Common commercial policy in general",
    "label_cs": "Společná obchodní politika obecně",
    "attendance": [
-    322,
-    324
+    327,
+    329
    ],
    "attendance_main": [
-    59,
-    59
+    61,
+    61
    ],
    "group_loyalty": [
     0,
@@ -3664,16 +3762,16 @@
     0
    ],
    "cz_agreement": [
-    154,
-    313
+    156,
+    318
    ],
    "outcome": [
-    68,
-    265
+    70,
+    270
    ],
    "outcome_main": [
-    22,
-    46
+    24,
+    48
    ],
    "outcome_close": [
     4,
@@ -3688,8 +3786,8 @@
     0
    ],
    "positions": {
-    "FOR": 188,
-    "AGAINST": 77,
+    "FOR": 191,
+    "AGAINST": 79,
     "ABSTENTION": 57,
     "DID_NOT_VOTE": 2
    }
@@ -3750,12 +3848,12 @@
    "label": "Institutions of the Union",
    "label_cs": "Orgány Unie",
    "attendance": [
-    285,
-    288
+    289,
+    292
    ],
    "attendance_main": [
-    39,
-    40
+    40,
+    41
    ],
    "group_loyalty": [
     0,
@@ -3766,16 +3864,16 @@
     0
    ],
    "cz_agreement": [
-    140,
-    272
+    141,
+    276
    ],
    "outcome": [
-    63,
-    240
+    64,
+    242
    ],
    "outcome_main": [
-    14,
-    33
+    15,
+    34
    ],
    "outcome_close": [
     0,
@@ -3790,61 +3888,10 @@
     0
    ],
    "positions": {
-    "FOR": 141,
+    "FOR": 143,
     "AGAINST": 99,
-    "ABSTENTION": 45,
+    "ABSTENTION": 47,
     "DID_NOT_VOTE": 3
-   }
-  },
-  {
-   "code": "3.45",
-   "label": "Enterprise policy, inter-company cooperation",
-   "label_cs": "Podniková politika, spolupráce podniků",
-   "attendance": [
-    250,
-    254
-   ],
-   "attendance_main": [
-    20,
-    20
-   ],
-   "group_loyalty": [
-    0,
-    0
-   ],
-   "group_loyalty_main": [
-    0,
-    0
-   ],
-   "cz_agreement": [
-    193,
-    250
-   ],
-   "outcome": [
-    117,
-    233
-   ],
-   "outcome_main": [
-    11,
-    15
-   ],
-   "outcome_close": [
-    0,
-    2
-   ],
-   "group_outcome": [
-    0,
-    0
-   ],
-   "group_outcome_main": [
-    0,
-    0
-   ],
-   "positions": {
-    "FOR": 170,
-    "AGAINST": 63,
-    "ABSTENTION": 17,
-    "DID_NOT_VOTE": 4
    }
   },
   {
@@ -3852,12 +3899,12 @@
    "label": null,
    "label_cs": null,
    "attendance": [
-    231,
-    249
+    249,
+    267
    ],
    "attendance_main": [
-    31,
-    34
+    32,
+    35
    ],
    "group_loyalty": [
     0,
@@ -3868,16 +3915,16 @@
     0
    ],
    "cz_agreement": [
-    95,
-    218
+    112,
+    235
    ],
    "outcome": [
-    68,
-    206
+    69,
+    224
    ],
    "outcome_main": [
     14,
-    22
+    23
    ],
    "outcome_close": [
     1,
@@ -3892,36 +3939,87 @@
     0
    ],
    "positions": {
-    "FOR": 134,
-    "AGAINST": 72,
+    "FOR": 150,
+    "AGAINST": 74,
     "ABSTENTION": 25,
     "DID_NOT_VOTE": 18
+   }
+  },
+  {
+   "code": "3.45",
+   "label": "Enterprise policy, inter-company cooperation",
+   "label_cs": "Podniková politika, spolupráce podniků",
+   "attendance": [
+    254,
+    258
+   ],
+   "attendance_main": [
+    24,
+    24
+   ],
+   "group_loyalty": [
+    0,
+    0
+   ],
+   "group_loyalty_main": [
+    0,
+    0
+   ],
+   "cz_agreement": [
+    197,
+    254
+   ],
+   "outcome": [
+    121,
+    237
+   ],
+   "outcome_main": [
+    15,
+    19
+   ],
+   "outcome_close": [
+    0,
+    2
+   ],
+   "group_outcome": [
+    0,
+    0
+   ],
+   "group_outcome_main": [
+    0,
+    0
+   ],
+   "positions": {
+    "FOR": 174,
+    "AGAINST": 63,
+    "ABSTENTION": 17,
+    "DID_NOT_VOTE": 4
    }
   }
  ],
  "activity": {
-  "speeches": 69,
-  "speeches_minutes": 69.3,
-  "speeches_timed": 69,
-  "speech_items": 62,
+  "speeches": 71,
+  "speeches_minutes": 71.1,
+  "speeches_timed": 71,
+  "speech_items": 63,
   "written_statements": 0,
   "source": {
    "name": "EP Open Data API v2, /speeches",
    "url": "https://data.europarl.europa.eu/api/v2/speeches",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-11-26"
+  "updated": "2026-11-30"
  },
  "presence": {
-  "present": 121,
+  "present": 122,
   "excused": 0,
-  "days": 129,
+  "days": 130,
   "source": {
    "name": "EP Open Data API v2, /meetings (prezenční listiny)",
    "url": "https://data.europarl.europa.eu/api/v2/meetings",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-11-26"
+  "updated": "2026-11-30"
  },
  "amendments": {
   "committee": {

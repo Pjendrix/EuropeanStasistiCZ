@@ -14,68 +14,68 @@
  "members_now": 2,
  "total": {
   "attendance": [
-   12408,
-   13010
+   12768,
+   13370
   ],
   "attendance_main": [
-   1308,
-   1366
+   1364,
+   1422
   ],
   "group_loyalty": [
-   11122,
-   12408
+   11438,
+   12768
   ],
   "group_loyalty_main": [
-   1267,
-   1308
+   1321,
+   1364
   ],
   "cz_agreement": [
-   6227,
-   12037
+   6392,
+   12387
   ],
   "outcome": [
-   10889,
-   11821
+   11201,
+   12165
   ],
   "outcome_main": [
-   1214,
-   1281
+   1270,
+   1337
   ],
   "outcome_close": [
-   136,
-   254
+   142,
+   264
   ],
   "group_outcome": [
-   1726164,
-   1880841
+   1778562,
+   1936820
   ],
   "group_outcome_main": [
-   194480,
-   206680
+   203246,
+   215664
   ],
   "positions": {
-   "FOR": 5510,
-   "AGAINST": 6313,
-   "ABSTENTION": 585,
+   "FOR": 5694,
+   "AGAINST": 6473,
+   "ABSTENTION": 601,
    "DID_NOT_VOTE": 602
   }
  },
  "cohesion": [
-  5716,
-  5911
+  5892,
+  6091
  ],
  "cohesion_main": [
-  618,
-  626
+  646,
+  654
  ],
- "splits_count": 87,
+ "splits_count": 89,
  "splits_count_main": 3,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
    "url": "https://github.com/HowTheyVote/data",
    "license": "ODbL",
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "meps": {
    "name": "EP Open Data API v2",
@@ -141,49 +141,49 @@
    "end": null,
    "total": {
     "attendance": [
-     6182,
-     6505
+     6362,
+     6685
     ],
     "attendance_main": [
-     655,
-     683
+     683,
+     711
     ],
     "group_loyalty": [
-     5543,
-     6182
+     5701,
+     6362
     ],
     "group_loyalty_main": [
-     634,
-     655
+     661,
+     683
     ],
     "cz_agreement": [
-     3112,
-     5998
+     3194,
+     6173
     ],
     "outcome": [
-     5413,
-     5888
+     5569,
+     6061
     ],
     "outcome_main": [
-     606,
-     639
+     634,
+     667
     ],
     "outcome_close": [
-     66,
-     126
+     69,
+     131
     ],
     "group_outcome": [
-     859396,
-     935563
+     885751,
+     963720
     ],
     "group_outcome_main": [
-     97135,
-     102997
+     101518,
+     107489
     ],
     "positions": {
-     "FOR": 2758,
-     "AGAINST": 3131,
-     "ABSTENTION": 293,
+     "FOR": 2851,
+     "AGAINST": 3211,
+     "ABSTENTION": 300,
      "DID_NOT_VOTE": 323
     }
    }
@@ -222,49 +222,49 @@
    "end": null,
    "total": {
     "attendance": [
-     6226,
-     6505
+     6406,
+     6685
     ],
     "attendance_main": [
-     653,
-     683
+     681,
+     711
     ],
     "group_loyalty": [
-     5579,
-     6226
+     5737,
+     6406
     ],
     "group_loyalty_main": [
-     633,
-     653
+     660,
+     681
     ],
     "cz_agreement": [
-     3115,
-     6039
+     3198,
+     6214
     ],
     "outcome": [
-     5476,
-     5933
+     5632,
+     6104
     ],
     "outcome_main": [
-     608,
-     642
+     636,
+     670
     ],
     "outcome_close": [
-     70,
-     128
+     73,
+     133
     ],
     "group_outcome": [
-     866768,
-     945278
+     892811,
+     973100
     ],
     "group_outcome_main": [
-     97345,
-     103683
+     101728,
+     108175
     ],
     "positions": {
-     "FOR": 2752,
-     "AGAINST": 3182,
-     "ABSTENTION": 292,
+     "FOR": 2843,
+     "AGAINST": 3262,
+     "ABSTENTION": 301,
      "DID_NOT_VOTE": 279
     }
    }
@@ -305,6 +305,97 @@
   "updated": "2026-11-27"
  },
  "splits": [
+  {
+   "id": 201125,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "reference": "A10-0304/2026",
+   "description": "Article 1 - alinéa 1 - point 3; Directive 2001/18/CE - Article 24 quater - Am 122",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 234,
+    "against": 389,
+    "abstention": 30,
+    "did_not_vote": 67
+   },
+   "cz": [
+    3,
+    18,
+    0,
+    0
+   ],
+   "amendment_number": "122",
+   "texts_adopted_reference": null,
+   "cats": [
+    "agr",
+    "soc"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Článek 1 - pododstavec 1 - bod 3; směrnice 2001/18/ES - článek 24 quater - PN 122",
+   "positions": [
+    {
+     "member_id": 256840,
+     "position": "FOR",
+     "group_code": "EPP",
+     "national_party_id": 6835
+    },
+    {
+     "member_id": 256847,
+     "position": "AGAINST",
+     "group_code": "EPP",
+     "national_party_id": 6835
+    }
+   ]
+  },
+  {
+   "id": 200980,
+   "date": "2026-11-24",
+   "month": "2026-11",
+   "title": "Ochrana finančních zájmů Unie v rámci víceletého finančního rámce po roce 2027 prostřednictvím revize architektury boje proti podvodům",
+   "reference": "A10-0288/2026",
+   "description": "§ 28",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 133,
+    "against": 427,
+    "abstention": 101,
+    "did_not_vote": 59
+   },
+   "cz": [
+    5,
+    12,
+    4,
+    0
+   ],
+   "amendment_number": "§",
+   "texts_adopted_reference": null,
+   "cats": [
+    "fin"
+   ],
+   "vote_kind": "split_part",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Odst. 28",
+   "positions": [
+    {
+     "member_id": 256840,
+     "position": "FOR",
+     "group_code": "EPP",
+     "national_party_id": 6835
+    },
+    {
+     "member_id": 256847,
+     "position": "AGAINST",
+     "group_code": "EPP",
+     "national_party_id": 6835
+    }
+   ]
+  },
   {
    "id": 200502,
    "date": "2026-11-12",
@@ -1106,96 +1197,6 @@
    "is_final": false,
    "inverted": false,
    "description_cs": "Odst. 1, písm. f - PN 10",
-   "positions": [
-    {
-     "member_id": 256840,
-     "position": "FOR",
-     "group_code": "EPP",
-     "national_party_id": 6835
-    },
-    {
-     "member_id": 256847,
-     "position": "AGAINST",
-     "group_code": "EPP",
-     "national_party_id": 6835
-    }
-   ]
-  },
-  {
-   "id": 191654,
-   "date": "2026-04-29",
-   "month": "2026-04",
-   "title": "Situace v oblasti základních práv v Evropské unii v letech 2024 a 2025",
-   "reference": "A10-0042/2026",
-   "description": "§ 70/2",
-   "result": "ADOPTED",
-   "is_main": false,
-   "counts": {
-    "for": 336,
-    "against": 280,
-    "abstention": 17,
-    "did_not_vote": 86
-   },
-   "cz": [
-    4,
-    12,
-    4,
-    1
-   ],
-   "amendment_number": "§",
-   "texts_adopted_reference": null,
-   "cats": [
-    "civ"
-   ],
-   "vote_kind": "split_part",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Odst. 70, 2. část",
-   "positions": [
-    {
-     "member_id": 256840,
-     "position": "FOR",
-     "group_code": "EPP",
-     "national_party_id": 6835
-    },
-    {
-     "member_id": 256847,
-     "position": "AGAINST",
-     "group_code": "EPP",
-     "national_party_id": 6835
-    }
-   ]
-  },
-  {
-   "id": 191548,
-   "date": "2026-04-29",
-   "month": "2026-04",
-   "title": "Změna rozhodnutí (EU) 2015/1814, pokud jde o rezervu tržní stability pro budovy, silniční dopravu a další odvětví",
-   "reference": "A10-0098/2026",
-   "description": "Après le considérant 6 - Am 24",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 236,
-    "against": 392,
-    "abstention": 14,
-    "did_not_vote": 77
-   },
-   "cz": [
-    15,
-    5,
-    0,
-    1
-   ],
-   "amendment_number": "24",
-   "texts_adopted_reference": "P10_TA(2026)0139",
-   "cats": [
-    "env"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za bodem odůvodnění 6 - PN 24",
    "positions": [
     {
      "member_id": 256840,

@@ -12,31 +12,31 @@
  "seats": 45,
  "n_countries": 13,
  "attendance": [
-  251946,
-  297200
+  258811,
+  305300
  ],
  "attendance_main": [
-  26372,
-  31196
+  27415,
+  32456
  ],
  "majority": [
-  227883,
-  236813
+  234140,
+  243329
  ],
  "majority_main": [
-  21120,
-  22436
+  21973,
+  23316
  ],
- "splits": 253,
- "considered": 6447,
- "splits_main": 55,
- "considered_main": 656,
+ "splits": 261,
+ "considered": 6625,
+ "splits_main": 56,
+ "considered_main": 684,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
    "url": "https://github.com/HowTheyVote/data",
    "license": "ODbL",
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "meps": {
    "name": "EP Open Data API v2",
@@ -47,8 +47,8 @@
  },
  "member_list": [],
  "countries": {
-  "as_of": "2026-11-12",
-  "vote_id": 200503,
+  "as_of": "2026-11-26",
+  "vote_id": 201525,
   "seats": 45,
   "n_countries": 13,
   "by_country": [
@@ -123,7 +123,7 @@
   "name": "HowTheyVote.eu",
   "url": "https://github.com/HowTheyVote/data",
   "license": "ODbL",
-  "release": "2026-11-21"
+  "release": "2026-11-28"
  },
  "chairs": [
   {
@@ -149,9 +149,48 @@
   "name": "EP Open Data API v2",
   "url": "https://data.europarl.europa.eu/api/v2/meps/show-current",
   "license": "CC BY 4.0",
-  "updated": "2026-11-26"
+  "updated": "2026-11-30"
  },
  "splits_list": [
+  {
+   "id": 201348,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Zřízení Nástroje pro propojení Evropy na období 2028–2034, změna nařízení (EU) 2024/1679 a zrušení nařízení (EU) 2021/1153",
+   "reference": "A10-0301/2026",
+   "description": "Décision d'engager des négociations interinstitutionnelles",
+   "result": "ADOPTED",
+   "is_main": true,
+   "counts": {
+    "for": 451,
+    "against": 173,
+    "abstention": 38,
+    "did_not_vote": 58
+   },
+   "cz": [
+    14,
+    6,
+    1,
+    0
+   ],
+   "amendment_number": null,
+   "texts_adopted_reference": null,
+   "cats": [
+    "env",
+    "tra",
+    "dig"
+   ],
+   "vote_kind": "mandate",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Rozhodnutí zahájit jednání s Radou",
+   "gc": [
+    16,
+    16,
+    5,
+    8
+   ]
+  },
   {
    "id": 192335,
    "date": "2026-04-30",
@@ -632,6 +671,80 @@
     18,
     6,
     5
+   ]
+  },
+  {
+   "id": 201523,
+   "date": "2026-11-26",
+   "month": "2026-11",
+   "title": "Supporting EU cities’ candidacies to host a new United Nations pillar for the independent assessment and ethical governance of AI",
+   "reference": "RC-B10-0520/2026",
+   "description": "Considérant F - Am 12",
+   "result": "REJECTED",
+   "is_main": false,
+   "counts": {
+    "for": 201,
+    "against": 363,
+    "abstention": 23,
+    "did_not_vote": 133
+   },
+   "cz": [
+    14,
+    6,
+    1,
+    0
+   ],
+   "amendment_number": "12",
+   "texts_adopted_reference": null,
+   "cats": [
+    "dig"
+   ],
+   "vote_kind": "amendment",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Bod odůvodnění F - PN 12",
+   "gc": [
+    17,
+    16,
+    3,
+    9
+   ]
+  },
+  {
+   "id": 201118,
+   "date": "2026-11-25",
+   "month": "2026-11",
+   "title": "Průběžná zpráva s ohledem na postup souhlasu týkající se rozsáhlého balíčku dohod o upevnění, prohloubení a rozšíření dvoustranných vztahů se Švýcarskou konfederací",
+   "reference": "A10-0235/2026",
+   "description": "§ 126",
+   "result": "ADOPTED",
+   "is_main": false,
+   "counts": {
+    "for": 437,
+    "against": 190,
+    "abstention": 32,
+    "did_not_vote": 61
+   },
+   "cz": [
+    10,
+    2,
+    9,
+    0
+   ],
+   "amendment_number": "§",
+   "texts_adopted_reference": null,
+   "cats": [
+    "abr"
+   ],
+   "vote_kind": "split_part",
+   "is_final": false,
+   "inverted": false,
+   "description_cs": "Odst. 126",
+   "gc": [
+    17,
+    16,
+    6,
+    6
    ]
   },
   {
@@ -1899,118 +2012,6 @@
     4,
     4
    ]
-  },
-  {
-   "id": 172540,
-   "date": "2025-03-12",
-   "month": "2025-03",
-   "title": "Potřeba podpory EU pro spravedlivou transformaci a obnovu v Sýrii",
-   "reference": "RC-B10-0157/2025",
-   "description": "Après le § 5 - Am 11",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 247,
-    "against": 409,
-    "abstention": 7,
-    "did_not_vote": 56
-   },
-   "cz": [
-    14,
-    6,
-    0,
-    1
-   ],
-   "amendment_number": "11",
-   "texts_adopted_reference": "P10_TA(2025)0035",
-   "cats": [
-    "def",
-    "abr"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 5 - PN 11",
-   "gc": [
-    20,
-    17,
-    6,
-    3
-   ]
-  },
-  {
-   "id": 199490,
-   "date": "2026-10-22",
-   "month": "2026-10",
-   "title": "Eskalace ruských útoků v EU, zejména na nákladní dopravu v Černém moři, ohrožující lidské životy, regionální stabilitu a potravinové zabezpečení",
-   "reference": "RC-B10-0476/2026",
-   "description": "§ 1/2",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 216,
-    "against": 325,
-    "abstention": 34,
-    "did_not_vote": 144
-   },
-   "cz": [
-    7,
-    9,
-    2,
-    3
-   ],
-   "amendment_number": "§",
-   "texts_adopted_reference": null,
-   "cats": [
-    "def"
-   ],
-   "vote_kind": "split_part",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Odst. 1, 2. část",
-   "gc": [
-    11,
-    13,
-    12,
-    9
-   ]
-  },
-  {
-   "id": 178804,
-   "date": "2025-09-10",
-   "month": "2025-09",
-   "title": "Budoucnost zemědělství a společná zemědělská politika po roce 2027",
-   "reference": "A10-0143/2025",
-   "description": "Après le § 27 - Am 8",
-   "result": "REJECTED",
-   "is_main": false,
-   "counts": {
-    "for": 213,
-    "against": 366,
-    "abstention": 57,
-    "did_not_vote": 83
-   },
-   "cz": [
-    13,
-    8,
-    0,
-    0
-   ],
-   "amendment_number": "8",
-   "texts_adopted_reference": "P10_TA(2025)0189",
-   "cats": [
-    "agr"
-   ],
-   "vote_kind": "amendment",
-   "is_final": false,
-   "inverted": false,
-   "description_cs": "Za odst. 27 - PN 8",
-   "gc": [
-    11,
-    13,
-    7,
-    15
-   ]
   }
  ],
  "splits_list_main": [
@@ -2387,6 +2388,43 @@
     16,
     7,
     4
+   ]
+  },
+  {
+   "id": 200575,
+   "date": "2026-11-24",
+   "month": "2026-11",
+   "title": "Změna rozhodnutí (EU) 2015/1814, pokud jde o ukončení zneplatňování povolenek v rezervě tržní stability\n\n",
+   "reference": "A10-0230/2026",
+   "description": "Accord provisoire - Am 10",
+   "result": "ADOPTED",
+   "is_main": true,
+   "counts": {
+    "for": 403,
+    "against": 78,
+    "abstention": 146,
+    "did_not_vote": 93
+   },
+   "cz": [
+    15,
+    1,
+    4,
+    1
+   ],
+   "amendment_number": "10",
+   "texts_adopted_reference": "P10_TA(2026)0381",
+   "cats": [
+    "env"
+   ],
+   "vote_kind": "provisional_agreement",
+   "is_final": true,
+   "inverted": false,
+   "description_cs": "Prozatímní dohoda - PN 10",
+   "gc": [
+    10,
+    12,
+    15,
+    8
    ]
   },
   {
@@ -3840,43 +3878,6 @@
     11,
     6,
     5
-   ]
-  },
-  {
-   "id": 192528,
-   "date": "2026-05-21",
-   "month": "2026-05",
-   "title": "Víceletý plán pro Baltské moře a další postup",
-   "reference": "A10-0121/2026",
-   "description": "Proposition de résolution (ensemble du texte)",
-   "result": "ADOPTED",
-   "is_main": true,
-   "counts": {
-    "for": 337,
-    "against": 178,
-    "abstention": 44,
-    "did_not_vote": 158
-   },
-   "cz": [
-    4,
-    8,
-    5,
-    4
-   ],
-   "amendment_number": null,
-   "texts_adopted_reference": "P10_TA(2026)0189",
-   "cats": [
-    "agr"
-   ],
-   "vote_kind": "final",
-   "is_final": true,
-   "inverted": false,
-   "description_cs": "Návrh usnesení (celý text)",
-   "gc": [
-    20,
-    9,
-    8,
-    8
    ]
   }
  ]

@@ -2,65 +2,65 @@
  "min_votes": 100,
  "definition": "Medián EP a medián frakce: prostřední hodnota přes všechny poslance EP (nebo poslance dané frakce), kteří mají v datech HowTheyVote aspoň 100 hlasování. Počítá se stejně jako u českých poslanců (účast na hlasování, účast u závěrečných hlasování, hlasování s frakcí k datu hlasování), jen u poslanců jiných států se berou všechna hlasování, ve kterých je HowTheyVote vede. Poslanec s kratším mandátem se srovnává s mediánem počítaným jen z hlasování v době jeho mandátu. Pořadí poslanců v celém EP záměrně neuvádíme.",
  "ep": {
-  "meps": 743,
+  "meps": 744,
   "attendance": 0.8993,
-  "attendance_main": 0.9048,
-  "group_loyalty": 0.9323
+  "attendance_main": 0.9058,
+  "group_loyalty": 0.933
  },
  "groups": {
   "ECR": {
    "meps": 85,
-   "attendance": 0.9151,
-   "attendance_main": 0.9165,
-   "group_loyalty": 0.9076
+   "attendance": 0.9173,
+   "attendance_main": 0.9198,
+   "group_loyalty": 0.9042
   },
   "EPP": {
    "meps": 198,
-   "attendance": 0.8978,
-   "attendance_main": 0.9041,
+   "attendance": 0.8989,
+   "attendance_main": 0.9023,
    "group_loyalty": 0.9368
   },
   "ESN": {
    "meps": 28,
-   "attendance": 0.9126,
-   "attendance_main": 0.9107,
-   "group_loyalty": 0.9382
+   "attendance": 0.9108,
+   "attendance_main": 0.903,
+   "group_loyalty": 0.9372
   },
   "GREEN_EFA": {
    "meps": 54,
-   "attendance": 0.9173,
-   "attendance_main": 0.9195,
-   "group_loyalty": 0.9726
+   "attendance": 0.916,
+   "attendance_main": 0.9205,
+   "group_loyalty": 0.971
   },
   "GUE_NGL": {
    "meps": 48,
-   "attendance": 0.8843,
-   "attendance_main": 0.8814,
-   "group_loyalty": 0.9264
+   "attendance": 0.8854,
+   "attendance_main": 0.8741,
+   "group_loyalty": 0.9268
   },
   "NI": {
-   "meps": 40,
-   "attendance": 0.9087,
-   "attendance_main": 0.9129,
+   "meps": 41,
+   "attendance": 0.9091,
+   "attendance_main": 0.9156,
    "group_loyalty": null
   },
   "PFE": {
-   "meps": 96,
-   "attendance": 0.8909,
-   "attendance_main": 0.8946,
-   "group_loyalty": 0.8251
+   "meps": 97,
+   "attendance": 0.8933,
+   "attendance_main": 0.8945,
+   "group_loyalty": 0.827
   },
   "RENEW": {
    "meps": 81,
-   "attendance": 0.9033,
-   "attendance_main": 0.9092,
-   "group_loyalty": 0.9558
+   "attendance": 0.9029,
+   "attendance_main": 0.91,
+   "group_loyalty": 0.9567
   },
   "SD": {
    "meps": 139,
-   "attendance": 0.8924,
-   "attendance_main": 0.8946,
-   "group_loyalty": 0.9622
+   "attendance": 0.8902,
+   "attendance_main": 0.8931,
+   "group_loyalty": 0.9614
   }
  },
  "windows": {
@@ -271,209 +271,209 @@
   "2024-08-01_": {
    "from": "2024-08-01",
    "to": null,
-   "votes": 6481,
+   "votes": 6661,
    "min_votes": 100,
    "ep": {
-    "meps": 740,
-    "attendance": 0.8993,
-    "attendance_main": 0.9049,
-    "group_loyalty": 0.9324
+    "meps": 741,
+    "attendance": 0.8997,
+    "attendance_main": 0.9056,
+    "group_loyalty": 0.9332
    },
    "groups": {
     "ECR": {
      "meps": 85,
-     "attendance": 0.9151,
-     "attendance_main": 0.9164,
-     "group_loyalty": 0.9076
+     "attendance": 0.9173,
+     "attendance_main": 0.9197,
+     "group_loyalty": 0.9041
     },
     "EPP": {
      "meps": 197,
-     "attendance": 0.8977,
-     "attendance_main": 0.9032,
-     "group_loyalty": 0.936
+     "attendance": 0.8985,
+     "attendance_main": 0.9014,
+     "group_loyalty": 0.9365
     },
     "ESN": {
      "meps": 28,
-     "attendance": 0.9126,
-     "attendance_main": 0.9106,
-     "group_loyalty": 0.9381
+     "attendance": 0.9108,
+     "attendance_main": 0.9028,
+     "group_loyalty": 0.9371
     },
     "GREEN_EFA": {
      "meps": 54,
-     "attendance": 0.9171,
-     "attendance_main": 0.9194,
-     "group_loyalty": 0.9727
+     "attendance": 0.9157,
+     "attendance_main": 0.9204,
+     "group_loyalty": 0.971
     },
     "GUE_NGL": {
      "meps": 48,
-     "attendance": 0.8845,
-     "attendance_main": 0.8812,
-     "group_loyalty": 0.9281
+     "attendance": 0.8857,
+     "attendance_main": 0.8739,
+     "group_loyalty": 0.9283
     },
     "NI": {
-     "meps": 38,
-     "attendance": 0.8971,
-     "attendance_main": 0.909,
+     "meps": 39,
+     "attendance": 0.9081,
+     "attendance_main": 0.9141,
      "group_loyalty": null
     },
     "PFE": {
-     "meps": 94,
-     "attendance": 0.8913,
-     "attendance_main": 0.8974,
-     "group_loyalty": 0.8259
+     "meps": 95,
+     "attendance": 0.8954,
+     "attendance_main": 0.8958,
+     "group_loyalty": 0.8277
     },
     "RENEW": {
      "meps": 81,
-     "attendance": 0.9033,
-     "attendance_main": 0.9091,
-     "group_loyalty": 0.9558
+     "attendance": 0.9057,
+     "attendance_main": 0.9099,
+     "group_loyalty": 0.9567
     },
     "SD": {
      "meps": 139,
-     "attendance": 0.8935,
-     "attendance_main": 0.8944,
-     "group_loyalty": 0.9637
+     "attendance": 0.89,
+     "attendance_main": 0.893,
+     "group_loyalty": 0.9621
     }
    }
   },
   "2025-07-31_": {
    "from": "2025-07-31",
    "to": null,
-   "votes": 4411,
+   "votes": 4591,
    "min_votes": 100,
    "ep": {
-    "meps": 734,
-    "attendance": 0.8997,
-    "attendance_main": 0.9037,
-    "group_loyalty": 0.9337
+    "meps": 735,
+    "attendance": 0.9011,
+    "attendance_main": 0.9041,
+    "group_loyalty": 0.9338
    },
    "groups": {
     "ECR": {
      "meps": 84,
-     "attendance": 0.9074,
-     "attendance_main": 0.908,
-     "group_loyalty": 0.9029
+     "attendance": 0.9082,
+     "attendance_main": 0.9133,
+     "group_loyalty": 0.8984
     },
     "EPP": {
      "meps": 194,
-     "attendance": 0.9027,
-     "attendance_main": 0.9134,
-     "group_loyalty": 0.9341
+     "attendance": 0.9051,
+     "attendance_main": 0.9082,
+     "group_loyalty": 0.9352
     },
     "ESN": {
      "meps": 28,
-     "attendance": 0.9183,
-     "attendance_main": 0.9113,
-     "group_loyalty": 0.9367
+     "attendance": 0.9212,
+     "attendance_main": 0.9102,
+     "group_loyalty": 0.9353
     },
     "GREEN_EFA": {
      "meps": 54,
-     "attendance": 0.9212,
-     "attendance_main": 0.9091,
-     "group_loyalty": 0.9759
+     "attendance": 0.9217,
+     "attendance_main": 0.9112,
+     "group_loyalty": 0.9741
     },
     "GUE_NGL": {
      "meps": 48,
-     "attendance": 0.8788,
-     "attendance_main": 0.8745,
-     "group_loyalty": 0.9376
+     "attendance": 0.8828,
+     "attendance_main": 0.8816,
+     "group_loyalty": 0.9381
     },
     "NI": {
-     "meps": 33,
-     "attendance": 0.885,
-     "attendance_main": 0.9241,
+     "meps": 34,
+     "attendance": 0.9003,
+     "attendance_main": 0.9252,
      "group_loyalty": null
     },
     "PFE": {
-     "meps": 92,
-     "attendance": 0.8937,
-     "attendance_main": 0.9015,
-     "group_loyalty": 0.8414
+     "meps": 93,
+     "attendance": 0.8976,
+     "attendance_main": 0.8959,
+     "group_loyalty": 0.8427
     },
     "RENEW": {
      "meps": 79,
-     "attendance": 0.8987,
-     "attendance_main": 0.9091,
-     "group_loyalty": 0.9542
+     "attendance": 0.9026,
+     "attendance_main": 0.9061,
+     "group_loyalty": 0.9546
     },
     "SD": {
      "meps": 138,
-     "attendance": 0.898,
-     "attendance_main": 0.8929,
-     "group_loyalty": 0.9638
+     "attendance": 0.8931,
+     "attendance_main": 0.8939,
+     "group_loyalty": 0.9632
     }
    }
   },
   "2025-10-04_": {
    "from": "2025-10-04",
    "to": null,
-   "votes": 4206,
+   "votes": 4386,
    "min_votes": 100,
    "ep": {
-    "meps": 732,
+    "meps": 733,
     "attendance": 0.8992,
-    "attendance_main": 0.903,
-    "group_loyalty": 0.9337
+    "attendance_main": 0.9024,
+    "group_loyalty": 0.9338
    },
    "groups": {
     "ECR": {
      "meps": 84,
-     "attendance": 0.9073,
-     "attendance_main": 0.9076,
-     "group_loyalty": 0.9006
+     "attendance": 0.9107,
+     "attendance_main": 0.9121,
+     "group_loyalty": 0.8961
     },
     "EPP": {
      "meps": 194,
-     "attendance": 0.9093,
-     "attendance_main": 0.9157,
-     "group_loyalty": 0.9329
+     "attendance": 0.9101,
+     "attendance_main": 0.9132,
+     "group_loyalty": 0.9339
     },
     "ESN": {
      "meps": 28,
-     "attendance": 0.9148,
-     "attendance_main": 0.9053,
-     "group_loyalty": 0.937
+     "attendance": 0.9179,
+     "attendance_main": 0.9046,
+     "group_loyalty": 0.9355
     },
     "GREEN_EFA": {
      "meps": 54,
-     "attendance": 0.9213,
-     "attendance_main": 0.9203,
-     "group_loyalty": 0.9776
+     "attendance": 0.9237,
+     "attendance_main": 0.9219,
+     "group_loyalty": 0.9758
     },
     "GUE_NGL": {
      "meps": 47,
-     "attendance": 0.8785,
-     "attendance_main": 0.8845,
-     "group_loyalty": 0.9354
+     "attendance": 0.8824,
+     "attendance_main": 0.885,
+     "group_loyalty": 0.9365
     },
     "NI": {
-     "meps": 33,
-     "attendance": 0.8778,
-     "attendance_main": 0.9149,
+     "meps": 34,
+     "attendance": 0.8964,
+     "attendance_main": 0.9195,
      "group_loyalty": null
     },
     "PFE": {
-     "meps": 91,
-     "attendance": 0.8906,
-     "attendance_main": 0.8961,
-     "group_loyalty": 0.84
+     "meps": 92,
+     "attendance": 0.8963,
+     "attendance_main": 0.8861,
+     "group_loyalty": 0.8421
     },
     "RENEW": {
      "meps": 79,
-     "attendance": 0.8944,
-     "attendance_main": 0.903,
-     "group_loyalty": 0.954
+     "attendance": 0.8988,
+     "attendance_main": 0.9067,
+     "group_loyalty": 0.9542
     },
     "SD": {
      "meps": 138,
-     "attendance": 0.8965,
-     "attendance_main": 0.8915,
-     "group_loyalty": 0.9629
+     "attendance": 0.8963,
+     "attendance_main": 0.8937,
+     "group_loyalty": 0.9624
     }
    }
   }
  },
  "source": {
-  "release": "2026-11-21"
+  "release": "2026-11-28"
  }
 }

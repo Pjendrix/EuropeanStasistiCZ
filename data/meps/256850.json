@@ -91,7 +91,7 @@
    "name": "HowTheyVote.eu",
    "url": "https://github.com/HowTheyVote/data",
    "license": "ODbL",
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "meps": {
    "name": "EP Open Data API v2",
@@ -1593,10 +1593,10 @@
   }
  ],
  "group_periods": [],
- "votes_to": "2026-11-12",
+ "votes_to": "2026-11-26",
  "benchmarks": {
   "source": {
-   "release": "2026-11-21"
+   "release": "2026-11-28"
   },
   "definition": "Medián EP a medián frakce: prostřední hodnota přes všechny poslance EP (nebo poslance dané frakce), kteří mají v datech HowTheyVote aspoň 100 hlasování. Počítá se stejně jako u českých poslanců (účast na hlasování, účast u závěrečných hlasování, hlasování s frakcí k datu hlasování), jen u poslanců jiných států se berou všechna hlasování, ve kterých je HowTheyVote vede. Poslanec s kratším mandátem se srovnává s mediánem počítaným jen z hlasování v době jeho mandátu. Pořadí poslanců v celém EP záměrně neuvádíme.",
   "min_votes": 100,
@@ -3306,57 +3306,6 @@
    }
   },
   {
-   "code": "3.45",
-   "label": "Enterprise policy, inter-company cooperation",
-   "label_cs": "Podniková politika, spolupráce podniků",
-   "attendance": [
-    16,
-    34
-   ],
-   "attendance_main": [
-    4,
-    5
-   ],
-   "group_loyalty": [
-    15,
-    16
-   ],
-   "group_loyalty_main": [
-    4,
-    4
-   ],
-   "cz_agreement": [
-    15,
-    16
-   ],
-   "outcome": [
-    7,
-    16
-   ],
-   "outcome_main": [
-    4,
-    4
-   ],
-   "outcome_close": [
-    0,
-    0
-   ],
-   "group_outcome": [
-    456,
-    1224
-   ],
-   "group_outcome_main": [
-    293,
-    299
-   ],
-   "positions": {
-    "FOR": 14,
-    "AGAINST": 2,
-    "ABSTENTION": 0,
-    "DID_NOT_VOTE": 18
-   }
-  },
-  {
    "code": "3.30",
    "label": null,
    "label_cs": null,
@@ -3406,6 +3355,57 @@
     "ABSTENTION": 1,
     "DID_NOT_VOTE": 19
    }
+  },
+  {
+   "code": "3.45",
+   "label": "Enterprise policy, inter-company cooperation",
+   "label_cs": "Podniková politika, spolupráce podniků",
+   "attendance": [
+    16,
+    34
+   ],
+   "attendance_main": [
+    4,
+    5
+   ],
+   "group_loyalty": [
+    15,
+    16
+   ],
+   "group_loyalty_main": [
+    4,
+    4
+   ],
+   "cz_agreement": [
+    15,
+    16
+   ],
+   "outcome": [
+    7,
+    16
+   ],
+   "outcome_main": [
+    4,
+    4
+   ],
+   "outcome_close": [
+    0,
+    0
+   ],
+   "group_outcome": [
+    456,
+    1224
+   ],
+   "group_outcome_main": [
+    293,
+    299
+   ],
+   "positions": {
+    "FOR": 14,
+    "AGAINST": 2,
+    "ABSTENTION": 0,
+    "DID_NOT_VOTE": 18
+   }
   }
  ],
  "activity": {
@@ -3419,7 +3419,7 @@
    "url": "https://data.europarl.europa.eu/api/v2/speeches",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-11-26"
+  "updated": "2026-11-30"
  },
  "presence": {
   "present": 55,
@@ -3430,7 +3430,7 @@
    "url": "https://data.europarl.europa.eu/api/v2/meetings",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-11-26"
+  "updated": "2026-11-30"
  },
  "amendments": {
   "committee": {
