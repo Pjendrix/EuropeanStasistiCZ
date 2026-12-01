@@ -4,7 +4,7 @@
   "url": "https://data.europarl.europa.eu/api/v2",
   "license": "CC BY 4.0"
  },
- "updated": "2026-11-27",
+ "updated": "2026-12-01",
  "complete": true,
  "type_labels": {
   "report": "Zprávy (zpravodaj/ka)",
@@ -36,7 +36,7 @@
      "count": 2
     },
     "shadow_opinion": {
-     "count": 0
+     "count": 1
     },
     "motion": {
      "count": 4,
@@ -54,8 +54,8 @@
      "other": 0
     },
     "question": {
-     "count": 49,
-     "answered": 35
+     "count": 50,
+     "answered": 36
     }
    },
    "passed": {
@@ -71,14 +71,14 @@
     "lead_reports": 0,
     "lead_opinions": 2,
     "shadow_reports": 0,
-    "shadow_opinions": 0,
+    "shadow_opinions": 1,
     "motions_signed": 4,
     "delegation": {
      "tiers": {
       "lead_reports": null,
       "lead_opinions": "top",
       "shadow_reports": null,
-      "shadow_opinions": null
+      "shadow_opinions": "low"
      },
      "of": 21,
      "tiers_skipped": false,
@@ -86,6 +86,22 @@
     }
    },
    "items": [
+    {
+     "id": "P-10-2026-004917",
+     "label": "P-004917/2026",
+     "date": "2026-11-26",
+     "title": {
+      "cs": "Zahrnutí drátu z legované oceli do oblasti působnosti nařízení (EU) 2026/1384",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-004917_EN.html",
+     "type": "question",
+     "subtype": "question_priority",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "E-10-2026-004806",
      "label": "E-004806/2026",
@@ -101,6 +117,26 @@
      "status": "unanswered",
      "answer_date": null,
      "authors_total": 18
+    },
+    {
+     "id": "proc-2026-2079",
+     "label": "2026/2079(DEC)",
+     "date": "2026-11-17",
+     "title": {
+      "cs": "Udělení absolutoria za rok 2025: souhrnný rozpočet EU – Komise",
+      "en": "Discharge 2025: General budget of the EU - Commission"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2079(DEC)",
+     "type": "shadow_opinion",
+     "role": "RAPPORTEUR_SHADOW_OPINION",
+     "group": "PFE",
+     "committee": null,
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "DEC",
+     "legislative": false
     },
     {
      "id": "E-10-2026-004622",
@@ -178,8 +214,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-11-30",
      "authors_total": 1
     },
     {
@@ -8458,7 +8494,7 @@
      "other": 0
     },
     "question": {
-     "count": 78,
+     "count": 79,
      "answered": 64
     }
    },
@@ -8490,6 +8526,22 @@
     }
    },
    "items": [
+    {
+     "id": "P-10-2026-004917",
+     "label": "P-004917/2026",
+     "date": "2026-11-26",
+     "title": {
+      "cs": "Zahrnutí drátu z legované oceli do oblasti působnosti nařízení (EU) 2026/1384",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-004917_EN.html",
+     "type": "question",
+     "subtype": "question_priority",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "E-10-2026-004806",
      "label": "E-004806/2026",
@@ -10881,7 +10933,7 @@
      "other": 0
     },
     "question": {
-     "count": 28,
+     "count": 29,
      "answered": 25
     }
    },
@@ -11024,6 +11076,22 @@
      "vote_id": null,
      "vote_date": null,
      "signatories_total": 23
+    },
+    {
+     "id": "E-10-2026-004820",
+     "label": "E-004820/2026",
+     "date": "2026-11-20",
+     "title": {
+      "cs": "Zkušenosti z Inovačního fondu pro Banku pro dekarbonizaci průmyslu ve výši 100 miliard EUR",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004820_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 1
     },
     {
      "id": "E-10-2026-004806",
@@ -21937,7 +22005,7 @@
      "other": 0
     },
     "question": {
-     "count": 38,
+     "count": 39,
      "answered": 34
     }
    },
@@ -21969,6 +22037,22 @@
     }
    },
    "items": [
+    {
+     "id": "P-10-2026-004917",
+     "label": "P-004917/2026",
+     "date": "2026-11-26",
+     "title": {
+      "cs": "Zahrnutí drátu z legované oceli do oblasti působnosti nařízení (EU) 2026/1384",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-004917_EN.html",
+     "type": "question",
+     "subtype": "question_priority",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "A-10-2026-0287",
      "label": "A10-0287/2026",
@@ -23359,7 +23443,7 @@
     },
     "question": {
      "count": 30,
-     "answered": 27
+     "answered": 28
     }
    },
    "passed": {
@@ -23382,7 +23466,7 @@
       "lead_reports": null,
       "lead_opinions": null,
       "shadow_reports": "low",
-      "shadow_opinions": "mid"
+      "shadow_opinions": "low"
      },
      "of": 21,
      "tiers_skipped": false,
@@ -23628,8 +23712,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-11-27",
      "authors_total": 1
     },
     {
@@ -27461,7 +27545,7 @@
      "other": 0
     },
     "question": {
-     "count": 35,
+     "count": 36,
      "answered": 29
     }
    },
@@ -27493,6 +27577,22 @@
     }
    },
    "items": [
+    {
+     "id": "P-10-2026-004917",
+     "label": "P-004917/2026",
+     "date": "2026-11-26",
+     "title": {
+      "cs": "Zahrnutí drátu z legované oceli do oblasti působnosti nařízení (EU) 2026/1384",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-004917_EN.html",
+     "type": "question",
+     "subtype": "question_priority",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "E-10-2026-004585",
      "label": "E-004585/2026",
@@ -28540,7 +28640,7 @@
       "lead_reports": "mid",
       "lead_opinions": null,
       "shadow_reports": "top",
-      "shadow_opinions": "mid"
+      "shadow_opinions": "low"
      },
      "of": 21,
      "tiers_skipped": false,
@@ -43682,7 +43782,7 @@
      "other": 0
     },
     "question": {
-     "count": 52,
+     "count": 53,
      "answered": 49
     }
    },
@@ -43714,6 +43814,22 @@
     }
    },
    "items": [
+    {
+     "id": "P-10-2026-004917",
+     "label": "P-004917/2026",
+     "date": "2026-11-26",
+     "title": {
+      "cs": "Zahrnutí drátu z legované oceli do oblasti působnosti nařízení (EU) 2026/1384",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-004917_EN.html",
+     "type": "question",
+     "subtype": "question_priority",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "E-10-2026-004311",
      "label": "E-004311/2026",
@@ -45350,8 +45466,8 @@
      "other": 0
     },
     "question": {
-     "count": 34,
-     "answered": 28
+     "count": 35,
+     "answered": 29
     }
    },
    "passed": {
@@ -45382,6 +45498,22 @@
     }
    },
    "items": [
+    {
+     "id": "P-10-2026-004917",
+     "label": "P-004917/2026",
+     "date": "2026-11-26",
+     "title": {
+      "cs": "Zahrnutí drátu z legované oceli do oblasti působnosti nařízení (EU) 2026/1384",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-004917_EN.html",
+     "type": "question",
+     "subtype": "question_priority",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "E-10-2026-004806",
      "label": "E-004806/2026",
@@ -45462,8 +45594,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-01",
      "authors_total": 6
     },
     {

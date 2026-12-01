@@ -155,7 +155,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 868,
+ "mandate_days": 869,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -2151,7 +2151,7 @@
    "id": 201482,
    "date": "2026-11-26",
    "month": "2026-11",
-   "title": "Case of Eritrean Swedish journalist Dawit Isaak, arbitrarily detained in Eritrea",
+   "title": "Případ Dawita Isaaka, eritrejsko-švédského novináře svévolně zadržovaného v Eritreji",
    "reference": "B10-0515/2026",
    "description": "Proposition de résolution (ensemble du texte)",
    "result": "ADOPTED",
@@ -2367,7 +2367,7 @@
     "id": 201522,
     "date": "2026-11-26",
     "month": "2026-11",
-    "title": "Supporting EU cities’ candidacies to host a new United Nations pillar for the independent assessment and ethical governance of AI",
+    "title": "Podpora kandidatury měst v EU jako sídla nového pilíře OSN pro nezávislé posuzování a etické řízení umělé inteligence",
     "reference": "RC-B10-0520/2026",
     "description": "Considérant C - Am 8",
     "result": "REJECTED",
@@ -2402,7 +2402,7 @@
     "id": 201486,
     "date": "2026-11-26",
     "month": "2026-11",
-    "title": "Protiprávní memorandum o porozumění mezi Tureckem a Libyí a porušení Úmluvy OSN o mořském právu",
+    "title": "Protiprávní memorandum o porozumění mezi Tureckem a Libyí a porušení Úmluvy Organizace spojených národů o mořském právu",
     "reference": "RC-B10-0533/2026",
     "description": "Après le considérant J - Am 4",
     "result": "REJECTED",
@@ -2437,7 +2437,7 @@
     "id": 201485,
     "date": "2026-11-26",
     "month": "2026-11",
-    "title": "Protiprávní memorandum o porozumění mezi Tureckem a Libyí a porušení Úmluvy OSN o mořském právu",
+    "title": "Protiprávní memorandum o porozumění mezi Tureckem a Libyí a porušení Úmluvy Organizace spojených národů o mořském právu",
     "reference": "RC-B10-0533/2026",
     "description": "Après le § 12 - Am 3",
     "result": "REJECTED",
@@ -4884,11 +4884,11 @@
   "coverage": {
    "committee_to": "2026-11-26",
    "plenary_to": "2026-11-24",
-   "committee_docs": 1500,
+   "committee_docs": 1501,
    "committee_compromise": 35,
-   "committee_pending": 14
+   "committee_pending": 17
   },
-  "updated": "2026-11-27"
+  "updated": "2026-12-01"
  },
  "own_work": {
   "source": {
@@ -4896,7 +4896,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-11-27",
+  "updated": "2026-12-01",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4926,7 +4926,7 @@
     "count": 2
    },
    "shadow_opinion": {
-    "count": 0
+    "count": 1
    },
    "motion": {
     "count": 4,
@@ -4944,8 +4944,8 @@
     "other": 0
    },
    "question": {
-    "count": 49,
-    "answered": 35
+    "count": 50,
+    "answered": 36
    }
   },
   "passed": {
@@ -4961,14 +4961,14 @@
    "lead_reports": 0,
    "lead_opinions": 2,
    "shadow_reports": 0,
-   "shadow_opinions": 0,
+   "shadow_opinions": 1,
    "motions_signed": 4,
    "delegation": {
     "tiers": {
      "lead_reports": null,
      "lead_opinions": "top",
      "shadow_reports": null,
-     "shadow_opinions": null
+     "shadow_opinions": "low"
     },
     "of": 21,
     "tiers_skipped": false,
@@ -4976,6 +4976,22 @@
    }
   },
   "items": [
+   {
+    "id": "P-10-2026-004917",
+    "label": "P-004917/2026",
+    "date": "2026-11-26",
+    "title": {
+     "cs": "Zahrnutí drátu z legované oceli do oblasti působnosti nařízení (EU) 2026/1384",
+     "en": null
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/P-10-2026-004917_EN.html",
+    "type": "question",
+    "subtype": "question_priority",
+    "role": "AUTHOR",
+    "status": "unanswered",
+    "answer_date": null,
+    "authors_total": 8
+   },
    {
     "id": "E-10-2026-004806",
     "label": "E-004806/2026",
@@ -4991,6 +5007,26 @@
     "status": "unanswered",
     "answer_date": null,
     "authors_total": 18
+   },
+   {
+    "id": "proc-2026-2079",
+    "label": "2026/2079(DEC)",
+    "date": "2026-11-17",
+    "title": {
+     "cs": "Udělení absolutoria za rok 2025: souhrnný rozpočet EU – Komise",
+     "en": "Discharge 2025: General budget of the EU - Commission"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2079(DEC)",
+    "type": "shadow_opinion",
+    "role": "RAPPORTEUR_SHADOW_OPINION",
+    "group": "PFE",
+    "committee": null,
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "DEC",
+    "legislative": false
    },
    {
     "id": "E-10-2026-004622",
@@ -5068,8 +5104,8 @@
     "type": "question",
     "subtype": "question_written",
     "role": "AUTHOR",
-    "status": "unanswered",
-    "answer_date": null,
+    "status": "answered",
+    "answer_date": "2026-11-30",
     "authors_total": 1
    },
    {
