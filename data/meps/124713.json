@@ -4824,7 +4824,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4837,10 +4837,10 @@
   },
   "summary": {
    "report": {
-    "count": 7,
+    "count": 8,
     "voted": 2,
     "adopted": 2,
-    "no_vote": 5,
+    "no_vote": 6,
     "other": 0
    },
    "shadow_report": {
@@ -4879,14 +4879,14 @@
   "passed": {
    "lead_adopted": 2,
    "lead_adopted_legislative": 0,
-   "lead_pending": 5,
+   "lead_pending": 6,
    "shadow_adopted": 3,
    "shadow_adopted_legislative": 0,
    "shadow_pending": 6,
    "resolutions_adopted": 48
   },
   "roles": {
-   "lead_reports": 7,
+   "lead_reports": 8,
    "lead_opinions": 4,
    "shadow_reports": 10,
    "shadow_opinions": 13,
@@ -4904,6 +4904,24 @@
    }
   },
   "items": [
+   {
+    "id": "A-10-2026-0306",
+    "label": "A10-0306/2026",
+    "date": "2026-12-01",
+    "title": {
+     "cs": null,
+     "en": "REPORT on evaluating the successes achieved and lessons learned from EU enlargements since 2004 in the implementation of the EU budget"
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0306_EN.html",
+    "type": "report",
+    "role": "RAPPORTEUR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": null,
+    "process_type": null,
+    "legislative": null
+   },
    {
     "id": "RC-10-2026-0521",
     "label": null,

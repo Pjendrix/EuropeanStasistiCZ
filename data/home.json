@@ -1086,9 +1086,9 @@
   "work": {
    "meps": 24,
    "speeches": 867,
-   "questions": 483,
-   "reports_lead": 41,
-   "updated": "2026-12-01"
+   "questions": 484,
+   "reports_lead": 42,
+   "updated": "2026-12-04"
   }
  },
  "agenda": {
@@ -1120,6 +1120,7 @@
     "title_cs": "Směrnice o platebních službách na vnitřním trhu",
     "title_en": "Directive on payment services in the Internal Market",
     "docs": [
+     "A-10-2026-0323",
      "C-10-2026-0285"
     ],
     "legislative": true,
@@ -1133,6 +1134,7 @@
     "title_cs": "Nařízení o platebních službách na vnitřním trhu",
     "title_en": "Regulation on payment services in the Internal Market",
     "docs": [
+     "A-10-2026-0322",
      "C-10-2026-0284"
     ],
     "legislative": true,
@@ -1360,6 +1362,7 @@
     "title_cs": "Režim přístavní daně v nejvzdálenějších francouzských regionech",
     "title_en": "Dock dues scheme in the French outermost regions",
     "docs": [
+     "A-10-2026-0325",
      "C-10-2026-0253"
     ],
     "legislative": true,
@@ -1386,6 +1389,7 @@
     "title_cs": "Dohoda o Gibraltaru mezi EU a Spojeným královstvím",
     "title_en": "EU-UK agreement in respect of Gibraltar",
     "docs": [
+     "A-10-2026-0320",
      "C-10-2026-0186"
     ],
     "legislative": true,
@@ -1414,7 +1418,13 @@
     ],
     "legislative": false,
     "stage": null,
-    "cz": []
+    "cz": [
+     {
+      "mep_id": 124713,
+      "name": "Tomáš Zdechovský",
+      "role": "rapporteur"
+     }
+    ]
    },
    {
     "id": "MTG-PL-2026-12-16-OJ-ITM-V-32",
@@ -1422,7 +1432,9 @@
     "order": 37.0,
     "title_cs": "Zavedení mechanismu „book and claim“ v letecké dopravě",
     "title_en": "Introducing a book-and-claim mechanism for aviation",
-    "docs": [],
+    "docs": [
+     "A-10-2026-0318"
+    ],
     "legislative": false,
     "stage": null,
     "cz": []
@@ -1456,6 +1468,7 @@
     "title_cs": "Dohoda mezi EU a Koreou o digitálním obchodu",
     "title_en": "EU-Korea Digital Trade Agreement",
     "docs": [
+     "A-10-2026-0319",
      "C-10-2026-0143"
     ],
     "legislative": true,
@@ -1468,7 +1481,9 @@
     "order": 48.0,
     "title_cs": "Dohoda mezi EU a Koreou o digitálním obchodu (usnesení)",
     "title_en": "EU-Korea Digital Trade Agreement (Resolution)",
-    "docs": [],
+    "docs": [
+     "A-10-2026-0324"
+    ],
     "legislative": false,
     "stage": null,
     "cz": []
@@ -1510,13 +1525,13 @@
    }
   ],
   "picks": [
+   "MTG-PL-2026-12-16-OJ-ITM-V-46",
    "MTG-PL-2026-12-15-OJ-ITM-V-67",
-   "MTG-PL-2026-12-15-OJ-ITM-V-66",
-   "MTG-PL-2026-12-15-OJ-ITM-V-42"
+   "MTG-PL-2026-12-15-OJ-ITM-V-66"
   ],
   "status": "upcoming",
   "following": null,
-  "fetched": "2026-12-01",
+  "fetched": "2026-12-04",
   "source": {
    "name": "EP Open Data API v2",
    "url": "https://data.europarl.europa.eu/api/v2/meetings",

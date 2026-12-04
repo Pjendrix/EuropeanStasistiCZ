@@ -7,7 +7,7 @@
    "license": "CC BY 4.0"
   }
  ],
- "updated": "2026-12-01",
+ "updated": "2026-12-04",
  "session": {
   "from": "2026-12-14",
   "to": "2026-12-17",
@@ -33,13 +33,18 @@
     "title_cs": "Směrnice o platebních službách na vnitřním trhu",
     "title_en": "Directive on payment services in the Internal Market",
     "docs": [
+     "A-10-2026-0323",
      "C-10-2026-0285"
     ],
     "legislative": true,
     "stage": "RDG2",
     "stage_cs": "druhé čtení",
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "ECON",
+     "name": "Hospodářské a měnové věci",
+     "category": "fin"
+    },
     "cz": []
    },
    {
@@ -49,13 +54,18 @@
     "title_cs": "Nařízení o platebních službách na vnitřním trhu",
     "title_en": "Regulation on payment services in the Internal Market",
     "docs": [
+     "A-10-2026-0322",
      "C-10-2026-0284"
     ],
     "legislative": true,
     "stage": "RDG2",
     "stage_cs": "druhé čtení",
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "ECON",
+     "name": "Hospodářské a měnové věci",
+     "category": "fin"
+    },
     "cz": []
    },
    {
@@ -124,7 +134,11 @@
     "stage": "RDG1",
     "stage_cs": "první čtení",
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "ENVI",
+     "name": "Životní prostředí, klima a bezpečnost potravin",
+     "category": "env"
+    },
     "cz": []
    },
    {
@@ -141,7 +155,11 @@
     "stage": "RDG1",
     "stage_cs": "první čtení",
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "TRAN",
+     "name": "Doprava a cestovní ruch",
+     "category": "tra"
+    },
     "cz": []
    },
    {
@@ -370,13 +388,18 @@
     "title_cs": "Režim přístavní daně v nejvzdálenějších francouzských regionech",
     "title_en": "Dock dues scheme in the French outermost regions",
     "docs": [
+     "A-10-2026-0325",
      "C-10-2026-0253"
     ],
     "legislative": true,
     "stage": null,
     "stage_cs": null,
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "REGI",
+     "name": "Regionální rozvoj",
+     "category": "fin"
+    },
     "cz": []
    },
    {
@@ -402,13 +425,18 @@
     "title_cs": "Dohoda o Gibraltaru mezi EU a Spojeným královstvím",
     "title_en": "EU-UK agreement in respect of Gibraltar",
     "docs": [
+     "A-10-2026-0320",
      "C-10-2026-0186"
     ],
     "legislative": true,
     "stage": null,
     "stage_cs": null,
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "AFET",
+     "name": "Zahraniční věci",
+     "category": "abr"
+    },
     "cz": []
    },
    {
@@ -438,8 +466,19 @@
     "stage": null,
     "stage_cs": null,
     "procedure": null,
-    "committee": null,
-    "cz": []
+    "committee": {
+     "code": "CONT",
+     "name": "Kontrola rozpočtu",
+     "category": "fin"
+    },
+    "cz": [
+     {
+      "mep_id": 124713,
+      "name": "Tomáš Zdechovský",
+      "role": "rapporteur",
+      "role_cs": "zpravodaj/ka"
+     }
+    ]
    },
    {
     "id": "MTG-PL-2026-12-16-OJ-ITM-V-32",
@@ -447,12 +486,18 @@
     "order": 37.0,
     "title_cs": "Zavedení mechanismu „book and claim“ v letecké dopravě",
     "title_en": "Introducing a book-and-claim mechanism for aviation",
-    "docs": [],
+    "docs": [
+     "A-10-2026-0318"
+    ],
     "legislative": false,
     "stage": null,
     "stage_cs": null,
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "TRAN",
+     "name": "Doprava a cestovní ruch",
+     "category": "tra"
+    },
     "cz": []
    },
    {
@@ -490,13 +535,18 @@
     "title_cs": "Dohoda mezi EU a Koreou o digitálním obchodu",
     "title_en": "EU-Korea Digital Trade Agreement",
     "docs": [
+     "A-10-2026-0319",
      "C-10-2026-0143"
     ],
     "legislative": true,
     "stage": null,
     "stage_cs": null,
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "INTA",
+     "name": "Mezinárodní obchod",
+     "category": "abr"
+    },
     "cz": []
    },
    {
@@ -505,12 +555,18 @@
     "order": 48.0,
     "title_cs": "Dohoda mezi EU a Koreou o digitálním obchodu (usnesení)",
     "title_en": "EU-Korea Digital Trade Agreement (Resolution)",
-    "docs": [],
+    "docs": [
+     "A-10-2026-0324"
+    ],
     "legislative": false,
     "stage": null,
     "stage_cs": null,
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "INTA",
+     "name": "Mezinárodní obchod",
+     "category": "abr"
+    },
     "cz": []
    },
    {
@@ -540,7 +596,11 @@
     "stage": null,
     "stage_cs": null,
     "procedure": null,
-    "committee": null,
+    "committee": {
+     "code": "AFET",
+     "name": "Zahraniční věci",
+     "category": "abr"
+    },
     "cz": []
    },
    {
@@ -558,7 +618,7 @@
     "cz": []
    }
   ],
-  "fetched": "2026-12-01"
+  "fetched": "2026-12-04"
  },
  "active": [
   {
