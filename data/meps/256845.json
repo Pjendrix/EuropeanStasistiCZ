@@ -73,7 +73,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 875,
+ "mandate_days": 876,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4718,11 +4718,11 @@
  },
  "amendments": {
   "committee": {
-   "total": 1786,
-   "sole": 693,
+   "total": 1799,
+   "sole": 706,
    "on_behalf": 244,
    "dossiers": 48,
-   "docs": 160,
+   "docs": 162,
    "recent": [
     {
      "doc": "ITRE-AM-798605",
@@ -4745,6 +4745,16 @@
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798570/ITRE-AM-798570_en.pdf"
     },
     {
+     "doc": "ITRE-AM-798569",
+     "date": "2026-11-26",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0013(COD)",
+     "count": 9,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798569/ITRE-AM-798569_en.pdf"
+    },
+    {
      "doc": "ITRE-AM-798568",
      "date": "2026-11-26",
      "committees": [
@@ -4763,16 +4773,6 @@
      "procedure": "2026/0013(COD)",
      "count": 17,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798567/ITRE-AM-798567_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798566",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 30,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798566/ITRE-AM-798566_en.pdf"
     }
    ]
   },
@@ -4792,13 +4792,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-11-26",
-   "plenary_to": "2026-11-24",
-   "committee_docs": 1501,
+   "committee_to": "2026-12-01",
+   "plenary_to": "2026-12-08",
+   "committee_docs": 1513,
    "committee_compromise": 35,
-   "committee_pending": 17
+   "committee_pending": 9
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-08"
  },
  "own_work": {
   "source": {
@@ -4806,7 +4806,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",

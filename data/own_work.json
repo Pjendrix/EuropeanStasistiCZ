@@ -4,7 +4,7 @@
   "url": "https://data.europarl.europa.eu/api/v2",
   "license": "CC BY 4.0"
  },
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "complete": true,
  "type_labels": {
   "report": "Zprávy (zpravodaj/ka)",
@@ -10933,7 +10933,7 @@
      "count": 0
     },
     "shadow_opinion": {
-     "count": 11
+     "count": 12
     },
     "motion": {
      "count": 103,
@@ -10952,7 +10952,7 @@
     },
     "question": {
      "count": 29,
-     "answered": 25
+     "answered": 26
     }
    },
    "passed": {
@@ -10968,7 +10968,7 @@
     "lead_reports": 0,
     "lead_opinions": 0,
     "shadow_reports": 9,
-    "shadow_opinions": 11,
+    "shadow_opinions": 12,
     "motions_signed": 192,
     "delegation": {
      "tiers": {
@@ -10983,6 +10983,26 @@
     }
    },
    "items": [
+    {
+     "id": "proc-2026-2079",
+     "label": "2026/2079(DEC)",
+     "date": "2026-12-02",
+     "title": {
+      "cs": "Udělení absolutoria za rok 2025: souhrnný rozpočet EU – Komise",
+      "en": "Discharge 2025: General budget of the EU - Commission"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2079(DEC)",
+     "type": "shadow_opinion",
+     "role": "RAPPORTEUR_SHADOW_OPINION",
+     "group": "ECR",
+     "committee": null,
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "DEC",
+     "legislative": false
+    },
     {
      "id": "RC-10-2026-0521",
      "label": null,
@@ -11378,8 +11398,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-07",
      "authors_total": 1
     },
     {
@@ -11492,7 +11512,7 @@
      "label": "2026/0212(COD)",
      "date": "2026-09-08",
      "title": {
-      "cs": "Systém EU pro obchodování s emisemi a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
+      "cs": "Systém obchodování s emisemi EU a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
       "en": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation"
      },
      "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
@@ -17449,7 +17469,7 @@
     },
     "question": {
      "count": 22,
-     "answered": 20
+     "answered": 21
     }
    },
    "passed": {
@@ -17899,8 +17919,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-07",
      "authors_total": 1
     },
     {
@@ -38010,7 +38030,7 @@
      "label": "2026/0212(COD)",
      "date": "2024-11-20",
      "title": {
-      "cs": "Systém EU pro obchodování s emisemi a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
+      "cs": "Systém obchodování s emisemi EU a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
       "en": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation"
      },
      "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
@@ -42679,7 +42699,7 @@
      "count": 2
     },
     "shadow_opinion": {
-     "count": 7
+     "count": 8
     },
     "motion": {
      "count": 11,
@@ -42714,7 +42734,7 @@
     "lead_reports": 0,
     "lead_opinions": 2,
     "shadow_reports": 12,
-    "shadow_opinions": 7,
+    "shadow_opinions": 8,
     "motions_signed": 11,
     "delegation": {
      "tiers": {
@@ -42764,6 +42784,26 @@
      "report": null,
      "process_type": "NLE",
      "legislative": false
+    },
+    {
+     "id": "proc-2026-0114",
+     "label": "2026/0114(COD)",
+     "date": "2026-10-29",
+     "title": {
+      "cs": "Ochrana cestujících v železniční přepravě pomocí jednotných přepravních dokladů",
+      "en": "Protection of rail passengers with single tickets"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0114(COD)",
+     "type": "shadow_opinion",
+     "role": "RAPPORTEUR_SHADOW_OPINION",
+     "group": "PFE",
+     "committee": null,
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "COD",
+     "legislative": true
     },
     {
      "id": "E-10-2026-003766",
@@ -43816,7 +43856,7 @@
      "other": 0
     },
     "question": {
-     "count": 53,
+     "count": 54,
      "answered": 49
     }
    },
@@ -43848,6 +43888,22 @@
     }
    },
    "items": [
+    {
+     "id": "E-10-2026-004936",
+     "label": "E-004936/2026",
+     "date": "2026-11-27",
+     "title": {
+      "cs": "Možné přidružení Turecka k obrannému pilíři Evropského fondu pro konkurenceschopnost (ECF) a jeho způsobilost k financování z prostředků tohoto pilíře",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004936_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 13
+    },
     {
      "id": "P-10-2026-004917",
      "label": "P-004917/2026",

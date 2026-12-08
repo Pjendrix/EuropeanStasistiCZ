@@ -86,7 +86,7 @@
   "name_note": "EP uvádí „Klara DOSTALOVA“. Podoba jména podle registru kandidátů ČSÚ pro volby do EP 2024 (kandidátka č. 14, pořadí 1, zvolena). Zdroj: https://www.volby.cz/opendata/ep2024/EP2024reg20240609_csv.zip"
  },
  "short_mandate": false,
- "mandate_days": 875,
+ "mandate_days": 876,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4722,12 +4722,22 @@
  },
  "amendments": {
   "committee": {
-   "total": 1981,
-   "sole": 352,
+   "total": 1997,
+   "sole": 368,
    "on_behalf": 0,
-   "dossiers": 38,
-   "docs": 124,
+   "dossiers": 39,
+   "docs": 125,
    "recent": [
+    {
+     "doc": "IMCO-AM-797733",
+     "date": "2026-11-18",
+     "committees": [
+      "IMCO"
+     ],
+     "procedure": "2026/0191R(NLE)",
+     "count": 16,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/IMCO-AM-797733/IMCO-AM-797733_en.pdf"
+    },
     {
      "doc": "IMCO-AM-798603",
      "date": "2026-11-16",
@@ -4767,16 +4777,6 @@
      "procedure": "2025/0545(COD)",
      "count": 60,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797542/CJ13-AM-797542_en.pdf"
-    },
-    {
-     "doc": "CJ13-AM-797492",
-     "date": "2026-11-03",
-     "committees": [
-      "CJ13"
-     ],
-     "procedure": "2025/0545(COD)",
-     "count": 20,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797492/CJ13-AM-797492_en.pdf"
     }
    ]
   },
@@ -4796,13 +4796,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-11-26",
-   "plenary_to": "2026-11-24",
-   "committee_docs": 1501,
+   "committee_to": "2026-12-01",
+   "plenary_to": "2026-12-08",
+   "committee_docs": 1513,
    "committee_compromise": 35,
-   "committee_pending": 17
+   "committee_pending": 9
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-08"
  },
  "own_work": {
   "source": {
@@ -4810,7 +4810,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4840,7 +4840,7 @@
     "count": 2
    },
    "shadow_opinion": {
-    "count": 7
+    "count": 8
    },
    "motion": {
     "count": 11,
@@ -4875,7 +4875,7 @@
    "lead_reports": 0,
    "lead_opinions": 2,
    "shadow_reports": 12,
-   "shadow_opinions": 7,
+   "shadow_opinions": 8,
    "motions_signed": 11,
    "delegation": {
     "tiers": {
@@ -4925,6 +4925,26 @@
     "report": null,
     "process_type": "NLE",
     "legislative": false
+   },
+   {
+    "id": "proc-2026-0114",
+    "label": "2026/0114(COD)",
+    "date": "2026-10-29",
+    "title": {
+     "cs": "Ochrana cestujících v železniční přepravě pomocí jednotných přepravních dokladů",
+     "en": "Protection of rail passengers with single tickets"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0114(COD)",
+    "type": "shadow_opinion",
+    "role": "RAPPORTEUR_SHADOW_OPINION",
+    "group": "PFE",
+    "committee": null,
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "COD",
+    "legislative": true
    },
    {
     "id": "E-10-2026-003766",

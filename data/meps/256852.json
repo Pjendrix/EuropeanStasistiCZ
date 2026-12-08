@@ -154,7 +154,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 875,
+ "mandate_days": 876,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4827,12 +4827,22 @@
  },
  "amendments": {
   "committee": {
-   "total": 1032,
+   "total": 1042,
    "sole": 44,
    "on_behalf": 57,
-   "dossiers": 47,
-   "docs": 65,
+   "dossiers": 48,
+   "docs": 66,
    "recent": [
+    {
+     "doc": "EMPL-AM-798523",
+     "date": "2026-12-01",
+     "committees": [
+      "EMPL"
+     ],
+     "procedure": "2026/2090(DEC)",
+     "count": 10,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/EMPL-AM-798523/EMPL-AM-798523_en.pdf"
+    },
     {
      "doc": "AFET-AM-797718",
      "date": "2026-11-24",
@@ -4872,16 +4882,6 @@
      "procedure": "2025/2246(BUI)",
      "count": 12,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/EMPL-AM-782211/EMPL-AM-782211_en.pdf"
-    },
-    {
-     "doc": "EMPL-AM-781491",
-     "date": "2025-12-17",
-     "committees": [
-      "EMPL"
-     ],
-     "procedure": "2025/2183(INI)",
-     "count": 29,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/EMPL-AM-781491/EMPL-AM-781491_en.pdf"
     }
    ]
   },
@@ -4901,13 +4901,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-11-26",
-   "plenary_to": "2026-11-24",
-   "committee_docs": 1501,
+   "committee_to": "2026-12-01",
+   "plenary_to": "2026-12-08",
+   "committee_docs": 1513,
    "committee_compromise": 35,
-   "committee_pending": 17
+   "committee_pending": 9
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-08"
  },
  "own_work": {
   "source": {
@@ -4915,7 +4915,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",

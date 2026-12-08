@@ -83,7 +83,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 875,
+ "mandate_days": 876,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4803,13 +4803,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-11-26",
-   "plenary_to": "2026-11-24",
-   "committee_docs": 1501,
+   "committee_to": "2026-12-01",
+   "plenary_to": "2026-12-08",
+   "committee_docs": 1513,
    "committee_compromise": 35,
-   "committee_pending": 17
+   "committee_pending": 9
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-08"
  },
  "own_work": {
   "source": {
@@ -4817,7 +4817,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4847,7 +4847,7 @@
     "count": 0
    },
    "shadow_opinion": {
-    "count": 11
+    "count": 12
    },
    "motion": {
     "count": 103,
@@ -4866,7 +4866,7 @@
    },
    "question": {
     "count": 29,
-    "answered": 25
+    "answered": 26
    }
   },
   "passed": {
@@ -4882,7 +4882,7 @@
    "lead_reports": 0,
    "lead_opinions": 0,
    "shadow_reports": 9,
-   "shadow_opinions": 11,
+   "shadow_opinions": 12,
    "motions_signed": 192,
    "delegation": {
     "tiers": {
@@ -4897,6 +4897,26 @@
    }
   },
   "items": [
+   {
+    "id": "proc-2026-2079",
+    "label": "2026/2079(DEC)",
+    "date": "2026-12-02",
+    "title": {
+     "cs": "Udělení absolutoria za rok 2025: souhrnný rozpočet EU – Komise",
+     "en": "Discharge 2025: General budget of the EU - Commission"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2079(DEC)",
+    "type": "shadow_opinion",
+    "role": "RAPPORTEUR_SHADOW_OPINION",
+    "group": "ECR",
+    "committee": null,
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "DEC",
+    "legislative": false
+   },
    {
     "id": "RC-10-2026-0521",
     "label": null,
@@ -5292,8 +5312,8 @@
     "type": "question",
     "subtype": "question_written",
     "role": "AUTHOR",
-    "status": "unanswered",
-    "answer_date": null,
+    "status": "answered",
+    "answer_date": "2026-12-07",
     "authors_total": 1
    },
    {
@@ -5406,7 +5426,7 @@
     "label": "2026/0212(COD)",
     "date": "2026-09-08",
     "title": {
-     "cs": "Systém EU pro obchodování s emisemi a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
+     "cs": "Systém obchodování s emisemi EU a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
      "en": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation"
     },
     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",

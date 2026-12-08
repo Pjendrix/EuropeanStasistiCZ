@@ -7,7 +7,7 @@
    "license": "CC BY 4.0"
   }
  ],
- "updated": "2026-12-04",
+ "updated": "2026-12-08",
  "session": {
   "from": "2026-12-14",
   "to": "2026-12-17",
@@ -39,7 +39,12 @@
     "legislative": true,
     "stage": "RDG2",
     "stage_cs": "druhé čtení",
-    "procedure": null,
+    "procedure": {
+     "id": "2023-0209",
+     "label": null,
+     "type": null,
+     "url": null
+    },
     "committee": {
      "code": "ECON",
      "name": "Hospodářské a měnové věci",
@@ -60,7 +65,12 @@
     "legislative": true,
     "stage": "RDG2",
     "stage_cs": "druhé čtení",
-    "procedure": null,
+    "procedure": {
+     "id": "2023-0210",
+     "label": null,
+     "type": null,
+     "url": null
+    },
     "committee": {
      "code": "ECON",
      "name": "Hospodářské a měnové věci",
@@ -618,7 +628,7 @@
     "cz": []
    }
   ],
-  "fetched": "2026-12-04"
+  "fetched": "2026-12-08"
  },
  "active": [
   {
@@ -680,6 +690,371 @@
     "label": "zpráva předložena plénu"
    },
    "next_vote": "2026-12-15"
+  },
+  {
+   "procedure": "2025-0384",
+   "label": "2025/0384(COD)",
+   "type": "COD",
+   "title_cs": "Sledování a kontrola prekurzorů drog a zrušení nařízení (ES) č. 273/2004 a (ES) č. 111/2005",
+   "title_en": "Monitoring and controlling drug precursors and repealing Regulations (EC) No 273/2004 and (EC) No 111/2005",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0384(COD)",
+   "committee": {
+    "code": "INTA",
+    "name": "Mezinárodní obchod",
+    "category": "abr"
+   },
+   "cz": [
+    {
+     "mep_id": 220840,
+     "name": "Jaroslav Bžoch",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-02-12"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-11-04"
+    },
+    {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2026-11-09"
+    },
+    {
+     "key": "trilogue",
+     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
+     "label": "Plénum potvrdilo mandát k jednání s Radou",
+     "date": "2026-11-13"
+    },
+    {
+     "key": "trilogue",
+     "type": "INTERINSTITUTIONAL_NEGOTIATION",
+     "label": "Jednání s Radou (trialog)",
+     "date": "2026-11-18",
+     "date_to": "2026-12-07"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "trilogue",
+   "last_event": {
+    "date": "2026-12-07",
+    "type": "INTERINSTITUTIONAL_NEGOTIATION",
+    "label": "jednání s Radou (trialog)"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2025-0405",
+   "label": "2025/0405(COD)",
+   "type": "COD",
+   "title_cs": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
+   "title_en": "Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified micro-organisms and the processing of organs",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0405(COD)",
+   "committee": {
+    "code": "ENVI",
+    "name": "Životní prostředí, klima a bezpečnost potravin",
+    "category": "env"
+   },
+   "cz": [
+    {
+     "mep_id": 197528,
+     "name": "Ondřej Knotek",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-02-12"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-11-10"
+    },
+    {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2026-11-16",
+     "date_to": "2026-11-23"
+    },
+    {
+     "key": "trilogue",
+     "type": "PLENARY_REFER_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
+     "label": "Plénum vrátilo zprávu výboru k jednání s Radou",
+     "date": "2026-11-25"
+    },
+    {
+     "key": "trilogue",
+     "type": "INTERINSTITUTIONAL_NEGOTIATION",
+     "label": "Jednání s Radou (trialog)",
+     "date": "2026-12-07"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "trilogue",
+   "last_event": {
+    "date": "2026-12-07",
+    "type": "INTERINSTITUTIONAL_NEGOTIATION",
+    "label": "jednání s Radou (trialog)"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2025-0096",
+   "label": "2025/0096(COD)",
+   "type": "COD",
+   "title_cs": "Registrační doklady vozidel a údaje o registraci vozidel zaznamenané ve vnitrostátních registrech vozidel",
+   "title_en": "Registration documents for vehicles and vehicle registration data recorded in national vehicle registers",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0096(COD)",
+   "committee": {
+    "code": "TRAN",
+    "name": "Doprava a cestovní ruch",
+    "category": "tra"
+   },
+   "cz": [
+    {
+     "mep_id": 256853,
+     "name": "Klára Dostálová",
+     "role": "opinion",
+     "role_cs": "zpravodaj/ka stanoviska"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2025-07-10"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-04-08"
+    },
+    {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2026-04-14"
+    },
+    {
+     "key": "trilogue",
+     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
+     "label": "Plénum potvrdilo mandát k jednání s Radou",
+     "date": "2026-04-29"
+    },
+    {
+     "key": "trilogue",
+     "type": "INTERINSTITUTIONAL_NEGOTIATION",
+     "label": "Jednání s Radou (trialog)",
+     "date": "2026-07-02",
+     "date_to": "2026-12-02"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "trilogue",
+   "last_event": {
+    "date": "2026-12-02",
+    "type": "INTERINSTITUTIONAL_NEGOTIATION",
+    "label": "jednání s Radou (trialog)"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2025-0097",
+   "label": "2025/0097(COD)",
+   "type": "COD",
+   "title_cs": "Změna směrnice 2014/45/EU o pravidelných technických prohlídkách motorových vozidel a jejich přípojných vozidel a směrnice 2014/47/EU o silničních technických kontrolách užitkových vozidel provozovaných v Unii",
+   "title_en": "Amending Directive 2014/45/EU on periodic roadworthiness tests for motor vehicles and their trailers and Directive 2014/47/EU on the technical roadside inspection of the roadworthiness of commercial vehicles circulating in the Union",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0097(COD)",
+   "committee": {
+    "code": "TRAN",
+    "name": "Doprava a cestovní ruch",
+    "category": "tra"
+   },
+   "cz": [
+    {
+     "mep_id": 256845,
+     "name": "Ondřej Krutílek",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2025-07-10"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-05-05"
+    },
+    {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2026-05-08"
+    },
+    {
+     "key": "trilogue",
+     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
+     "label": "Plénum potvrdilo mandát k jednání s Radou",
+     "date": "2026-05-21"
+    },
+    {
+     "key": "trilogue",
+     "type": "INTERINSTITUTIONAL_NEGOTIATION",
+     "label": "Jednání s Radou (trialog)",
+     "date": "2026-07-02",
+     "date_to": "2026-12-02"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "trilogue",
+   "last_event": {
+    "date": "2026-12-02",
+    "type": "INTERINSTITUTIONAL_NEGOTIATION",
+    "label": "jednání s Radou (trialog)"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2024-0670",
+   "label": "2024/0670(COD)",
+   "type": "COD",
+   "title_cs": "Žádost o elektronické předkládání cestovních údajů („digitální cestovní aplikace EU“) a změna nařízení Evropského parlamentu a Rady (EU) 2016/399 a (EU) 2018/1726 a nařízení Rady (ES) č. 2252/2004, pokud jde o používání digitálních cestovních oprávnění",
+   "title_en": "Application for the electronic submission of travel data (“EU Digital Travel application”) and amending Regulations (EU) 2016/399 and (EU) 2018/1726 of the European Parliament and of the Council and Council Regulation (EC) No 2252/2004, as regards the use of digital travel credentials",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0670(COD)",
+   "committee": {
+    "code": "LIBE",
+    "name": "Občanské svobody, spravedlnost a vnitřní věci",
+    "category": "jus"
+   },
+   "cz": [
+    {
+     "mep_id": 197549,
+     "name": "Markéta Gregorová",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2024-11-25"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2025-12-03"
+    },
+    {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2025-12-10"
+    },
+    {
+     "key": "trilogue",
+     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
+     "label": "Plénum potvrdilo mandát k jednání s Radou",
+     "date": "2025-12-17"
+    },
+    {
+     "key": "trilogue",
+     "type": "INTERINSTITUTIONAL_NEGOTIATION",
+     "label": "Jednání s Radou (trialog)",
+     "date": "2025-12-18",
+     "date_to": "2026-12-01"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "trilogue",
+   "last_event": {
+    "date": "2026-12-01",
+    "type": "INTERINSTITUTIONAL_NEGOTIATION",
+    "label": "jednání s Radou (trialog)"
+   },
+   "next_vote": null
   },
   {
    "procedure": "2025-0399",
@@ -1039,73 +1414,6 @@
    "next_vote": null
   },
   {
-   "procedure": "2025-0405",
-   "label": "2025/0405(COD)",
-   "type": "COD",
-   "title_cs": "Změna směrnic 2001/18/ES a 2010/53/EU, pokud jde o uvádění geneticky modifikovaných mikroorganismů na trh a zpracování orgánů",
-   "title_en": "Amending Directives 2001/18/EC and 2010/53/EU as regards the placing on the market of genetically modified micro-organisms and the processing of organs",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0405(COD)",
-   "committee": {
-    "code": "ENVI",
-    "name": "Životní prostředí, klima a bezpečnost potravin",
-    "category": "env"
-   },
-   "cz": [
-    {
-     "mep_id": 197528,
-     "name": "Ondřej Knotek",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-02-12"
-    },
-    {
-     "key": "report",
-     "type": "COMMITTEE_ADOPTING_REPORT",
-     "label": "Hlasování ve výboru",
-     "date": "2026-11-10"
-    },
-    {
-     "key": "report",
-     "type": "TABLING_PLENARY",
-     "label": "Zpráva předložena plénu",
-     "date": "2026-11-16",
-     "date_to": "2026-11-23"
-    },
-    {
-     "key": "trilogue",
-     "type": "PLENARY_REFER_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
-     "label": "Plénum vrátilo zprávu výboru k jednání s Radou",
-     "date": "2026-11-25"
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "trilogue",
-   "last_event": {
-    "date": "2026-11-25",
-    "type": "PLENARY_AMEND",
-    "label": "plénum přijalo pozměňovací návrhy"
-   },
-   "next_vote": null
-  },
-  {
    "procedure": "2025-0540",
    "label": "2025/0540(COD)",
    "type": "COD",
@@ -1425,78 +1733,6 @@
    "reached": "trilogue",
    "last_event": {
     "date": "2026-11-19",
-    "type": "INTERINSTITUTIONAL_NEGOTIATION",
-    "label": "jednání s Radou (trialog)"
-   },
-   "next_vote": null
-  },
-  {
-   "procedure": "2025-0384",
-   "label": "2025/0384(COD)",
-   "type": "COD",
-   "title_cs": "Sledování a kontrola prekurzorů drog a zrušení nařízení (ES) č. 273/2004 a (ES) č. 111/2005",
-   "title_en": "Monitoring and controlling drug precursors and repealing Regulations (EC) No 273/2004 and (EC) No 111/2005",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0384(COD)",
-   "committee": {
-    "code": "INTA",
-    "name": "Mezinárodní obchod",
-    "category": "abr"
-   },
-   "cz": [
-    {
-     "mep_id": 220840,
-     "name": "Jaroslav Bžoch",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-02-12"
-    },
-    {
-     "key": "report",
-     "type": "COMMITTEE_ADOPTING_REPORT",
-     "label": "Hlasování ve výboru",
-     "date": "2026-11-04"
-    },
-    {
-     "key": "report",
-     "type": "TABLING_PLENARY",
-     "label": "Zpráva předložena plénu",
-     "date": "2026-11-09"
-    },
-    {
-     "key": "trilogue",
-     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
-     "label": "Plénum potvrdilo mandát k jednání s Radou",
-     "date": "2026-11-13"
-    },
-    {
-     "key": "trilogue",
-     "type": "INTERINSTITUTIONAL_NEGOTIATION",
-     "label": "Jednání s Radou (trialog)",
-     "date": "2026-11-18"
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "trilogue",
-   "last_event": {
-    "date": "2026-11-18",
     "type": "INTERINSTITUTIONAL_NEGOTIATION",
     "label": "jednání s Radou (trialog)"
    },
@@ -1922,79 +2158,6 @@
    "next_vote": null
   },
   {
-   "procedure": "2025-0097",
-   "label": "2025/0097(COD)",
-   "type": "COD",
-   "title_cs": "Změna směrnice 2014/45/EU o pravidelných technických prohlídkách motorových vozidel a jejich přípojných vozidel a směrnice 2014/47/EU o silničních technických kontrolách užitkových vozidel provozovaných v Unii",
-   "title_en": "Amending Directive 2014/45/EU on periodic roadworthiness tests for motor vehicles and their trailers and Directive 2014/47/EU on the technical roadside inspection of the roadworthiness of commercial vehicles circulating in the Union",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0097(COD)",
-   "committee": {
-    "code": "TRAN",
-    "name": "Doprava a cestovní ruch",
-    "category": "tra"
-   },
-   "cz": [
-    {
-     "mep_id": 256845,
-     "name": "Ondřej Krutílek",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2025-07-10"
-    },
-    {
-     "key": "report",
-     "type": "COMMITTEE_ADOPTING_REPORT",
-     "label": "Hlasování ve výboru",
-     "date": "2026-05-05"
-    },
-    {
-     "key": "report",
-     "type": "TABLING_PLENARY",
-     "label": "Zpráva předložena plénu",
-     "date": "2026-05-08"
-    },
-    {
-     "key": "trilogue",
-     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
-     "label": "Plénum potvrdilo mandát k jednání s Radou",
-     "date": "2026-05-21"
-    },
-    {
-     "key": "trilogue",
-     "type": "INTERINSTITUTIONAL_NEGOTIATION",
-     "label": "Jednání s Radou (trialog)",
-     "date": "2026-07-02",
-     "date_to": "2026-10-20"
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "trilogue",
-   "last_event": {
-    "date": "2026-10-20",
-    "type": "INTERINSTITUTIONAL_NEGOTIATION",
-    "label": "jednání s Radou (trialog)"
-   },
-   "next_vote": null
-  },
-  {
    "procedure": "2025-0847",
    "label": "2025/0847(COD)",
    "type": "COD",
@@ -2292,151 +2455,6 @@
    "next_vote": null
   },
   {
-   "procedure": "2025-0096",
-   "label": "2025/0096(COD)",
-   "type": "COD",
-   "title_cs": "Registrační doklady vozidel a údaje o registraci vozidel zaznamenané ve vnitrostátních registrech vozidel",
-   "title_en": "Registration documents for vehicles and vehicle registration data recorded in national vehicle registers",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0096(COD)",
-   "committee": {
-    "code": "TRAN",
-    "name": "Doprava a cestovní ruch",
-    "category": "tra"
-   },
-   "cz": [
-    {
-     "mep_id": 256853,
-     "name": "Klára Dostálová",
-     "role": "opinion",
-     "role_cs": "zpravodaj/ka stanoviska"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2025-07-10"
-    },
-    {
-     "key": "report",
-     "type": "COMMITTEE_ADOPTING_REPORT",
-     "label": "Hlasování ve výboru",
-     "date": "2026-04-08"
-    },
-    {
-     "key": "report",
-     "type": "TABLING_PLENARY",
-     "label": "Zpráva předložena plénu",
-     "date": "2026-04-14"
-    },
-    {
-     "key": "trilogue",
-     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
-     "label": "Plénum potvrdilo mandát k jednání s Radou",
-     "date": "2026-04-29"
-    },
-    {
-     "key": "trilogue",
-     "type": "INTERINSTITUTIONAL_NEGOTIATION",
-     "label": "Jednání s Radou (trialog)",
-     "date": "2026-07-02"
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "trilogue",
-   "last_event": {
-    "date": "2026-07-02",
-    "type": "INTERINSTITUTIONAL_NEGOTIATION",
-    "label": "jednání s Radou (trialog)"
-   },
-   "next_vote": null
-  },
-  {
-   "procedure": "2024-0670",
-   "label": "2024/0670(COD)",
-   "type": "COD",
-   "title_cs": "Žádost o elektronické předkládání cestovních údajů („digitální cestovní aplikace EU“) a změna nařízení Evropského parlamentu a Rady (EU) 2016/399 a (EU) 2018/1726 a nařízení Rady (ES) č. 2252/2004, pokud jde o používání digitálních cestovních oprávnění",
-   "title_en": "Application for the electronic submission of travel data (“EU Digital Travel application”) and amending Regulations (EU) 2016/399 and (EU) 2018/1726 of the European Parliament and of the Council and Council Regulation (EC) No 2252/2004, as regards the use of digital travel credentials",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2024/0670(COD)",
-   "committee": {
-    "code": "LIBE",
-    "name": "Občanské svobody, spravedlnost a vnitřní věci",
-    "category": "jus"
-   },
-   "cz": [
-    {
-     "mep_id": 197549,
-     "name": "Markéta Gregorová",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2024-11-25"
-    },
-    {
-     "key": "report",
-     "type": "COMMITTEE_ADOPTING_REPORT",
-     "label": "Hlasování ve výboru",
-     "date": "2025-12-03"
-    },
-    {
-     "key": "report",
-     "type": "TABLING_PLENARY",
-     "label": "Zpráva předložena plénu",
-     "date": "2025-12-10"
-    },
-    {
-     "key": "trilogue",
-     "type": "PLENARY_ENDORSE_COMMITTEE_INTERINSTITUTIONAL_NEGOTIATIONS",
-     "label": "Plénum potvrdilo mandát k jednání s Radou",
-     "date": "2025-12-17"
-    },
-    {
-     "key": "trilogue",
-     "type": "INTERINSTITUTIONAL_NEGOTIATION",
-     "label": "Jednání s Radou (trialog)",
-     "date": "2025-12-18",
-     "date_to": "2026-06-23"
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "trilogue",
-   "last_event": {
-    "date": "2026-06-23",
-    "type": "INTERINSTITUTIONAL_NEGOTIATION",
-    "label": "jednání s Radou (trialog)"
-   },
-   "next_vote": null
-  },
-  {
    "procedure": "2025-0581",
    "label": "2025/0581(CNS)",
    "type": "CNS",
@@ -2722,6 +2740,282 @@
    "next_vote": null
   },
   {
+   "procedure": "2025-0381",
+   "label": "2025/0381(COD)",
+   "type": "COD",
+   "title_cs": "Neodvolatelnost zúčtování a zrušení směrnice 98/26/ES a změna směrnice 2002/47/ES o dohodách o finančním zajištění",
+   "title_en": "Settlement finality and repealing Directive 98/26/EC and amending Directive 2002/47/EC on financial collateral arrangements",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0381(COD)",
+   "committee": {
+    "code": "ECON",
+    "name": "Hospodářské a měnové věci",
+    "category": "fin"
+   },
+   "cz": [
+    {
+     "mep_id": 270261,
+     "name": "Jaroslav Knot",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-02-12"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-12-07"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "report",
+   "last_event": {
+    "date": "2026-12-07",
+    "type": "COMMITTEE_ADOPTING_REPORT",
+    "label": "výbor přijal zprávu"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2025-0382",
+   "label": "2025/0382(COD)",
+   "type": "COD",
+   "title_cs": "Změna směrnic 2009/65/ES, 2011/61/EU a 2014/65/EU, pokud jde o další rozvoj integrace kapitálových trhů a dohledu nad nimi v rámci Unie",
+   "title_en": "Amending Directives 2009/65/EC, 2011/61/EU and 2014/65/EU as regards the further development of capital market integration and supervision within the Union",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0382(COD)",
+   "committee": {
+    "code": "ECON",
+    "name": "Hospodářské a měnové věci",
+    "category": "fin"
+   },
+   "cz": [
+    {
+     "mep_id": 270261,
+     "name": "Jaroslav Knot",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-01-19"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-12-07"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "report",
+   "last_event": {
+    "date": "2026-12-07",
+    "type": "COMMITTEE_ADOPTING_REPORT",
+    "label": "výbor přijal zprávu"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2025-0383",
+   "label": "2025/0383(COD)",
+   "type": "COD",
+   "title_cs": "Změna nařízení (EU) č. 1095/2010, 648/2012, 600/2014, 909/2014, 2015/2365, 2019/1156, 2021/23, 2022/858, 2023/1114, 1060/2009, 2016/1011, 2017/2402, 2023/2631 a 2024/3005, pokud jde o další rozvoj integrace kapitálových trhů a dohledu nad nimi v rámci Unie",
+   "title_en": "Amending Regulations (EU) No 1095/2010, No 648/2012, No 600/2014, No 909/2014, 2015/2365, 2019/1156, 2021/23, 2022/858, 2023/1114, No 1060/2009, 2016/1011, 2017/2402, 2023/2631 and 2024/3005 as regards the further development of capital market integration and supervision within the Union",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0383(COD)",
+   "committee": {
+    "code": "ECON",
+    "name": "Hospodářské a měnové věci",
+    "category": "fin"
+   },
+   "cz": [
+    {
+     "mep_id": 270261,
+     "name": "Jaroslav Knot",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-01-27"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-12-07"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "report",
+   "last_event": {
+    "date": "2026-12-07",
+    "type": "COMMITTEE_ADOPTING_REPORT",
+    "label": "výbor přijal zprávu"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2026-0210",
+   "label": "2026/0210(COD)",
+   "type": "COD",
+   "title_cs": "Námořní doprava: monitorování, vykazování a ověřování a soulad s revizemi systému EU pro obchodování s emisemi (ETS)",
+   "title_en": "Maritime transport: monitoring, reporting and verification and alignment with revisions of the EU Emissions Trading System",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0210(COD)",
+   "committee": {
+    "code": "ENVI",
+    "name": "Životní prostředí, klima a bezpečnost potravin",
+    "category": "env"
+   },
+   "cz": [
+    {
+     "mep_id": 197528,
+     "name": "Ondřej Knotek",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-09-17"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-12-07"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "report",
+   "last_event": {
+    "date": "2026-12-07",
+    "type": "COMMITTEE_ADOPTING_REPORT",
+    "label": "výbor přijal zprávu"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2026-0212",
+   "label": "2026/0212(COD)",
+   "type": "COD",
+   "title_cs": "Systém obchodování s emisemi EU a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
+   "title_en": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
+   "committee": {
+    "code": "ENVI",
+    "name": "Životní prostředí, klima a bezpečnost potravin",
+    "category": "env"
+   },
+   "cz": [
+    {
+     "mep_id": 197537,
+     "name": "Alexandr Vondra",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    },
+    {
+     "mep_id": 256847,
+     "name": "Danuše Nerudová",
+     "role": "opinion",
+     "role_cs": "zpravodaj/ka stanoviska"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-09-17"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-12-07"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "report",
+   "last_event": {
+    "date": "2026-12-07",
+    "type": "COMMITTEE_ADOPTING_REPORT",
+    "label": "výbor přijal zprávu"
+   },
+   "next_vote": null
+  },
+  {
    "procedure": "2025-0394",
    "label": "2025/0394(COD)",
    "type": "COD",
@@ -2755,6 +3049,12 @@
      "date": "2026-12-01"
     },
     {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2026-12-06"
+    },
+    {
      "key": "plenary",
      "type": null,
      "label": "Hlasování pléna",
@@ -2769,9 +3069,9 @@
    ],
    "reached": "report",
    "last_event": {
-    "date": "2026-12-01",
-    "type": "COMMITTEE_ADOPTING_REPORT",
-    "label": "výbor přijal zprávu"
+    "date": "2026-12-06",
+    "type": "TABLING_PLENARY",
+    "label": "zpráva předložena plénu"
    },
    "next_vote": null
   },
@@ -2809,6 +3109,12 @@
      "date": "2026-12-01"
     },
     {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2026-12-04"
+    },
+    {
      "key": "plenary",
      "type": null,
      "label": "Hlasování pléna",
@@ -2823,9 +3129,75 @@
    ],
    "reached": "report",
    "last_event": {
-    "date": "2026-12-01",
-    "type": "COMMITTEE_ADOPTING_REPORT",
-    "label": "výbor přijal zprávu"
+    "date": "2026-12-04",
+    "type": "TABLING_PLENARY",
+    "label": "zpráva předložena plénu"
+   },
+   "next_vote": null
+  },
+  {
+   "procedure": "2025-0420",
+   "label": "2025/0420(COD)",
+   "type": "COD",
+   "title_cs": "Změna nařízení (EU) 2019/631, pokud jde o výkonnostní normy pro emise CO2 pro nová lehká užitková vozidla a označování vozidel a zrušení směrnice 1999/94/ES",
+   "title_en": "Amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC",
+   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)",
+   "committee": {
+    "code": "ENVI",
+    "name": "Životní prostředí, klima a bezpečnost potravin",
+    "category": "env"
+   },
+   "cz": [
+    {
+     "mep_id": 197537,
+     "name": "Alexandr Vondra",
+     "role": "shadow",
+     "role_cs": "stínový/á zpravodaj/ka"
+    },
+    {
+     "mep_id": 256845,
+     "name": "Ondřej Krutílek",
+     "role": "shadow_opinion",
+     "role_cs": "stínový/á zpravodaj/ka stanoviska"
+    }
+   ],
+   "steps": [
+    {
+     "key": "committee",
+     "type": "REFERRAL",
+     "label": "Přiděleno výboru",
+     "date": "2026-02-09"
+    },
+    {
+     "key": "report",
+     "type": "COMMITTEE_ADOPTING_REPORT",
+     "label": "Hlasování ve výboru",
+     "date": "2026-11-04"
+    },
+    {
+     "key": "report",
+     "type": "TABLING_PLENARY",
+     "label": "Zpráva předložena plénu",
+     "date": "2026-11-23"
+    },
+    {
+     "key": "plenary",
+     "type": null,
+     "label": "Hlasování pléna",
+     "date": null
+    },
+    {
+     "key": "closed",
+     "type": null,
+     "label": "Podpis a vyhlášení",
+     "date": null
+    }
+   ],
+   "reached": "report",
+   "last_event": {
+    "date": "2026-11-23",
+    "type": "TABLING_PLENARY",
+    "label": "zpráva předložena plénu"
    },
    "next_vote": null
   },
@@ -3048,66 +3420,6 @@
    "next_vote": null
   },
   {
-   "procedure": "2025-0420",
-   "label": "2025/0420(COD)",
-   "type": "COD",
-   "title_cs": "Změna nařízení (EU) 2019/631, pokud jde o výkonnostní normy pro emise CO2 pro nová lehká užitková vozidla a označování vozidel a zrušení směrnice 1999/94/ES",
-   "title_en": "Amending Regulation (EU) 2019/631 as regards CO2 emission performance standards for new light duty vehicles and vehicle labelling and repealing Directive 1999/94/EC",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0420(COD)",
-   "committee": {
-    "code": "ENVI",
-    "name": "Životní prostředí, klima a bezpečnost potravin",
-    "category": "env"
-   },
-   "cz": [
-    {
-     "mep_id": 197537,
-     "name": "Alexandr Vondra",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    },
-    {
-     "mep_id": 256845,
-     "name": "Ondřej Krutílek",
-     "role": "shadow_opinion",
-     "role_cs": "stínový/á zpravodaj/ka stanoviska"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-02-09"
-    },
-    {
-     "key": "report",
-     "type": "COMMITTEE_ADOPTING_REPORT",
-     "label": "Hlasování ve výboru",
-     "date": "2026-11-04"
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "report",
-   "last_event": {
-    "date": "2026-11-04",
-    "type": "COMMITTEE_ADOPTING_REPORT",
-    "label": "výbor přijal zprávu"
-   },
-   "next_vote": null
-  },
-  {
    "procedure": "2025-0545",
    "label": "2025/0545(COD)",
    "type": "COD",
@@ -3167,7 +3479,7 @@
    ],
    "reached": "committee",
    "last_event": {
-    "date": "2026-11-26",
+    "date": "2026-11-30",
     "type": "COMMITTEE_TABLING_AMENDMENT",
     "label": "pozměňovací návrhy ve výboru"
    },
@@ -3224,120 +3536,6 @@
     "date": "2026-11-26",
     "type": "COMMITTEE_TABLING_AMENDMENT",
     "label": "pozměňovací návrhy ve výboru"
-   },
-   "next_vote": null
-  },
-  {
-   "procedure": "2026-0210",
-   "label": "2026/0210(COD)",
-   "type": "COD",
-   "title_cs": "Námořní doprava: monitorování, vykazování a ověřování a soulad s revizemi systému EU pro obchodování s emisemi (ETS)",
-   "title_en": "Maritime transport: monitoring, reporting and verification and alignment with revisions of the EU Emissions Trading System",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0210(COD)",
-   "committee": {
-    "code": "ENVI",
-    "name": "Životní prostředí, klima a bezpečnost potravin",
-    "category": "env"
-   },
-   "cz": [
-    {
-     "mep_id": 197528,
-     "name": "Ondřej Knotek",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-09-17"
-    },
-    {
-     "key": "report",
-     "type": null,
-     "label": "Hlasování ve výboru",
-     "date": null
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "committee",
-   "last_event": {
-    "date": "2026-11-23",
-    "type": "COMMITTEE_ADOPTING_OPINION",
-    "label": "výbor přijal stanovisko"
-   },
-   "next_vote": null
-  },
-  {
-   "procedure": "2026-0212",
-   "label": "2026/0212(COD)",
-   "type": "COD",
-   "title_cs": "Systém EU pro obchodování s emisemi a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
-   "title_en": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",
-   "committee": {
-    "code": "ENVI",
-    "name": "Životní prostředí, klima a bezpečnost potravin",
-    "category": "env"
-   },
-   "cz": [
-    {
-     "mep_id": 197537,
-     "name": "Alexandr Vondra",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    },
-    {
-     "mep_id": 256847,
-     "name": "Danuše Nerudová",
-     "role": "opinion",
-     "role_cs": "zpravodaj/ka stanoviska"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-09-17"
-    },
-    {
-     "key": "report",
-     "type": null,
-     "label": "Hlasování ve výboru",
-     "date": null
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "committee",
-   "last_event": {
-    "date": "2026-11-23",
-    "type": "COMMITTEE_ADOPTING_OPINION",
-    "label": "výbor přijal stanovisko"
    },
    "next_vote": null
   },
@@ -3413,6 +3611,12 @@
      "name": "Jana Nagyová",
      "role": "shadow",
      "role_cs": "stínový/á zpravodaj/ka"
+    },
+    {
+     "mep_id": 256853,
+     "name": "Klára Dostálová",
+     "role": "shadow_opinion",
+     "role_cs": "stínový/á zpravodaj/ka stanoviska"
     }
    ],
    "steps": [
@@ -3666,60 +3870,6 @@
    "reached": "committee",
    "last_event": {
     "date": "2026-11-10",
-    "type": "COMMITTEE_ADOPTING_OPINION",
-    "label": "výbor přijal stanovisko"
-   },
-   "next_vote": null
-  },
-  {
-   "procedure": "2025-0383",
-   "label": "2025/0383(COD)",
-   "type": "COD",
-   "title_cs": "Změna nařízení (EU) č. 1095/2010, 648/2012, 600/2014, 909/2014, 2015/2365, 2019/1156, 2021/23, 2022/858, 2023/1114, 1060/2009, 2016/1011, 2017/2402, 2023/2631 a 2024/3005, pokud jde o další rozvoj integrace kapitálových trhů a dohledu nad nimi v rámci Unie",
-   "title_en": "Amending Regulations (EU) No 1095/2010, No 648/2012, No 600/2014, No 909/2014, 2015/2365, 2019/1156, 2021/23, 2022/858, 2023/1114, No 1060/2009, 2016/1011, 2017/2402, 2023/2631 and 2024/3005 as regards the further development of capital market integration and supervision within the Union",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0383(COD)",
-   "committee": {
-    "code": "ECON",
-    "name": "Hospodářské a měnové věci",
-    "category": "fin"
-   },
-   "cz": [
-    {
-     "mep_id": 270261,
-     "name": "Jaroslav Knot",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-01-27"
-    },
-    {
-     "key": "report",
-     "type": null,
-     "label": "Hlasování ve výboru",
-     "date": null
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "committee",
-   "last_event": {
-    "date": "2026-11-04",
     "type": "COMMITTEE_ADOPTING_OPINION",
     "label": "výbor přijal stanovisko"
    },
@@ -4236,114 +4386,6 @@
    "reached": "committee",
    "last_event": {
     "date": "2026-07-28",
-    "type": "COMMITTEE_TABLING_AMENDMENT",
-    "label": "pozměňovací návrhy ve výboru"
-   },
-   "next_vote": null
-  },
-  {
-   "procedure": "2025-0382",
-   "label": "2025/0382(COD)",
-   "type": "COD",
-   "title_cs": "Změna směrnic 2009/65/ES, 2011/61/EU a 2014/65/EU, pokud jde o další rozvoj integrace kapitálových trhů a dohledu nad nimi v rámci Unie",
-   "title_en": "Amending Directives 2009/65/EC, 2011/61/EU and 2014/65/EU as regards the further development of capital market integration and supervision within the Union",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0382(COD)",
-   "committee": {
-    "code": "ECON",
-    "name": "Hospodářské a měnové věci",
-    "category": "fin"
-   },
-   "cz": [
-    {
-     "mep_id": 270261,
-     "name": "Jaroslav Knot",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-01-19"
-    },
-    {
-     "key": "report",
-     "type": null,
-     "label": "Hlasování ve výboru",
-     "date": null
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "committee",
-   "last_event": {
-    "date": "2026-07-27",
-    "type": "COMMITTEE_TABLING_AMENDMENT",
-    "label": "pozměňovací návrhy ve výboru"
-   },
-   "next_vote": null
-  },
-  {
-   "procedure": "2025-0381",
-   "label": "2025/0381(COD)",
-   "type": "COD",
-   "title_cs": "Neodvolatelnost zúčtování a zrušení směrnice 98/26/ES a změna směrnice 2002/47/ES o dohodách o finančním zajištění",
-   "title_en": "Settlement finality and repealing Directive 98/26/EC and amending Directive 2002/47/EC on financial collateral arrangements",
-   "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0381(COD)",
-   "committee": {
-    "code": "ECON",
-    "name": "Hospodářské a měnové věci",
-    "category": "fin"
-   },
-   "cz": [
-    {
-     "mep_id": 270261,
-     "name": "Jaroslav Knot",
-     "role": "shadow",
-     "role_cs": "stínový/á zpravodaj/ka"
-    }
-   ],
-   "steps": [
-    {
-     "key": "committee",
-     "type": "REFERRAL",
-     "label": "Přiděleno výboru",
-     "date": "2026-02-12"
-    },
-    {
-     "key": "report",
-     "type": null,
-     "label": "Hlasování ve výboru",
-     "date": null
-    },
-    {
-     "key": "plenary",
-     "type": null,
-     "label": "Hlasování pléna",
-     "date": null
-    },
-    {
-     "key": "closed",
-     "type": null,
-     "label": "Podpis a vyhlášení",
-     "date": null
-    }
-   ],
-   "reached": "committee",
-   "last_event": {
-    "date": "2026-07-20",
     "type": "COMMITTEE_TABLING_AMENDMENT",
     "label": "pozměňovací návrhy ve výboru"
    },

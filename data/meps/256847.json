@@ -104,7 +104,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 875,
+ "mandate_days": 876,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4742,12 +4742,22 @@
  },
  "amendments": {
   "committee": {
-   "total": 448,
-   "sole": 287,
+   "total": 450,
+   "sole": 289,
    "on_behalf": 0,
-   "dossiers": 42,
-   "docs": 82,
+   "dossiers": 43,
+   "docs": 83,
    "recent": [
+    {
+     "doc": "BUDG-AM-797637",
+     "date": "2026-12-01",
+     "committees": [
+      "BUDG"
+     ],
+     "procedure": "2026/2144(INI)",
+     "count": 2,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/BUDG-AM-797637/BUDG-AM-797637_en.pdf"
+    },
     {
      "doc": "BUDG-AM-797689",
      "date": "2026-11-13",
@@ -4787,16 +4797,6 @@
      "procedure": "2025/0545(COD)",
      "count": 3,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797489/CJ13-AM-797489_en.pdf"
-    },
-    {
-     "doc": "ENVI-AM-796499",
-     "date": "2026-10-21",
-     "committees": [
-      "ENVI"
-     ],
-     "procedure": "2026/0212(COD)",
-     "count": 1,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ENVI-AM-796499/ENVI-AM-796499_en.pdf"
     }
    ]
   },
@@ -4816,13 +4816,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-11-26",
-   "plenary_to": "2026-11-24",
-   "committee_docs": 1501,
+   "committee_to": "2026-12-01",
+   "plenary_to": "2026-12-08",
+   "committee_docs": 1513,
    "committee_compromise": 35,
-   "committee_pending": 17
+   "committee_pending": 9
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-08"
  },
  "own_work": {
   "source": {
@@ -4830,7 +4830,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -7796,7 +7796,7 @@
     "label": "2026/0212(COD)",
     "date": "2024-11-20",
     "title": {
-     "cs": "Systém EU pro obchodování s emisemi a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
+     "cs": "Systém obchodování s emisemi EU a rezerva tržní stability: konkurenceschopnost a nákladově efektivní dekarbonizace",
      "en": "EU Emissions Trading System and market stability reserve: competitiveness and cost-effective decarbonisation"
     },
     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0212(COD)",

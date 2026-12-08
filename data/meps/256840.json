@@ -74,7 +74,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 875,
+ "mandate_days": 876,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4715,11 +4715,11 @@
  },
  "amendments": {
   "committee": {
-   "total": 1424,
+   "total": 1550,
    "sole": 201,
    "on_behalf": 0,
    "dossiers": 35,
-   "docs": 110,
+   "docs": 115,
    "recent": [
     {
      "doc": "ITRE-AM-798605",
@@ -4732,6 +4732,16 @@
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798605/ITRE-AM-798605_en.pdf"
     },
     {
+     "doc": "ITRE-AM-798571",
+     "date": "2026-11-26",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0013(COD)",
+     "count": 21,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798571/ITRE-AM-798571_en.pdf"
+    },
+    {
      "doc": "ITRE-AM-798570",
      "date": "2026-11-26",
      "committees": [
@@ -4742,6 +4752,16 @@
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798570/ITRE-AM-798570_en.pdf"
     },
     {
+     "doc": "ITRE-AM-798569",
+     "date": "2026-11-26",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0013(COD)",
+     "count": 25,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798569/ITRE-AM-798569_en.pdf"
+    },
+    {
      "doc": "ITRE-AM-798568",
      "date": "2026-11-26",
      "committees": [
@@ -4750,26 +4770,6 @@
      "procedure": "2026/0013(COD)",
      "count": 28,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798568/ITRE-AM-798568_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798567",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 26,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798567/ITRE-AM-798567_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798566",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 10,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798566/ITRE-AM-798566_en.pdf"
     }
    ]
   },
@@ -4789,13 +4789,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-11-26",
-   "plenary_to": "2026-11-24",
-   "committee_docs": 1501,
+   "committee_to": "2026-12-01",
+   "plenary_to": "2026-12-08",
+   "committee_docs": 1513,
    "committee_compromise": 35,
-   "committee_pending": 17
+   "committee_pending": 9
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-08"
  },
  "own_work": {
   "source": {
@@ -4803,7 +4803,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-04",
+  "updated": "2026-12-08",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
