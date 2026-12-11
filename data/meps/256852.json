@@ -154,7 +154,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 878,
+ "mandate_days": 879,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4915,7 +4915,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-08",
+  "updated": "2026-12-11",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4948,10 +4948,10 @@
     "count": 6
    },
    "motion": {
-    "count": 62,
+    "count": 63,
     "voted": 5,
     "adopted": 0,
-    "no_vote": 48,
+    "no_vote": 49,
     "other": 0,
     "superseded": 9
    },
@@ -4963,7 +4963,7 @@
     "other": 0
    },
    "question": {
-    "count": 78,
+    "count": 79,
     "answered": 65
    }
   },
@@ -4981,7 +4981,7 @@
    "lead_opinions": 0,
    "shadow_reports": 7,
    "shadow_opinions": 6,
-   "motions_signed": 75,
+   "motions_signed": 76,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
@@ -4995,6 +4995,22 @@
    }
   },
   "items": [
+   {
+    "id": "B-10-2026-0564",
+    "label": null,
+    "date": "2026-12-09",
+    "title": {
+     "cs": "NÁVRH USNESENÍ k rozsudku Mezinárodního soudního dvora ve věci Myanmaru",
+     "en": null
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0564_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 9
+   },
    {
     "id": "RC-10-2026-0521",
     "label": null,
@@ -5042,6 +5058,22 @@
     "vote_id": null,
     "vote_date": null,
     "signatories_total": 75
+   },
+   {
+    "id": "E-10-2026-004858",
+    "label": "E-004858/2026",
+    "date": "2026-11-24",
+    "title": {
+     "cs": "Pokračování předvstupního financování pro Turecko",
+     "en": null
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004858_EN.html",
+    "type": "question",
+    "subtype": "question_written",
+    "role": "AUTHOR",
+    "status": "unanswered",
+    "answer_date": null,
+    "authors_total": 18
    },
    {
     "id": "E-10-2026-004807",
