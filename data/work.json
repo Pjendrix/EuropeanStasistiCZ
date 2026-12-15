@@ -4,7 +4,7 @@
   "url": "https://data.europarl.europa.eu/api/v2",
   "license": "CC BY 4.0"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "complete": true,
  "meps": [
   {
@@ -41,14 +41,14 @@
    "lead_reports": 0,
    "lead_opinions": 2,
    "shadow_reports": 0,
-   "shadow_opinions": 1,
+   "shadow_opinions": 2,
    "motions_signed": 4,
    "delegation": {
     "tiers": {
      "lead_reports": null,
      "lead_opinions": "top",
      "shadow_reports": null,
-     "shadow_opinions": "low"
+     "shadow_opinions": "mid"
     },
     "of": 21,
     "tiers_skipped": false,
@@ -68,7 +68,7 @@
     "days": 130
    },
    "amendments": 839,
-   "amendments_cosigned": 4
+   "amendments_cosigned": 10
   },
   {
    "id": 118949,
@@ -158,7 +158,7 @@
    "lead_opinions": 0,
    "shadow_reports": 5,
    "shadow_opinions": 0,
-   "motions_signed": 103,
+   "motions_signed": 106,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
@@ -228,7 +228,7 @@
    "lead_opinions": 4,
    "shadow_reports": 10,
    "shadow_opinions": 13,
-   "motions_signed": 143,
+   "motions_signed": 146,
    "delegation": {
     "tiers": {
      "lead_reports": "top",
@@ -373,8 +373,8 @@
     "excused": 0,
     "days": 130
    },
-   "amendments": 3555,
-   "amendments_cosigned": 166
+   "amendments": 3577,
+   "amendments_cosigned": 173
   },
   {
    "id": 197537,
@@ -410,8 +410,8 @@
    "lead_reports": 0,
    "lead_opinions": 0,
    "shadow_reports": 9,
-   "shadow_opinions": 12,
-   "motions_signed": 193,
+   "shadow_opinions": 13,
+   "motions_signed": 195,
    "delegation": {
     "tiers": {
      "lead_reports": null,
@@ -443,7 +443,7 @@
     "excused": 2,
     "days": 130
    },
-   "amendments": 1841,
+   "amendments": 1876,
    "amendments_cosigned": 23
   },
   {
@@ -709,7 +709,7 @@
     "days": 130
    },
    "amendments": 1931,
-   "amendments_cosigned": 167
+   "amendments_cosigned": 174
   },
   {
    "id": 256840,
@@ -746,7 +746,7 @@
    "lead_opinions": 0,
    "shadow_reports": 2,
    "shadow_opinions": 1,
-   "motions_signed": 119,
+   "motions_signed": 122,
    "delegation": {
     "tiers": {
      "lead_reports": null,
@@ -834,8 +834,8 @@
     "excused": 4,
     "days": 130
    },
-   "amendments": 2836,
-   "amendments_cosigned": 162
+   "amendments": 2858,
+   "amendments_cosigned": 169
   },
   {
    "id": 256844,
@@ -898,7 +898,7 @@
     "days": 130
    },
    "amendments": 1053,
-   "amendments_cosigned": 153
+   "amendments_cosigned": 160
   },
   {
    "id": 256845,
@@ -960,7 +960,7 @@
     "excused": 0,
     "days": 130
    },
-   "amendments": 1799,
+   "amendments": 1813,
    "amendments_cosigned": 18
   },
   {
@@ -1055,13 +1055,13 @@
    "lead_pending": 1,
    "shadow_adopted": 1,
    "shadow_adopted_legislative": 1,
-   "shadow_pending": 0,
+   "shadow_pending": 1,
    "resolutions_adopted": 55,
    "lead_reports": 2,
    "lead_opinions": 7,
-   "shadow_reports": 1,
+   "shadow_reports": 2,
    "shadow_opinions": 4,
-   "motions_signed": 147,
+   "motions_signed": 150,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
@@ -1087,7 +1087,7 @@
     "days": 130
    },
    "amendments": 450,
-   "amendments_cosigned": 16
+   "amendments_cosigned": 17
   },
   {
    "id": 256850,
@@ -1240,7 +1240,7 @@
    "lead_opinions": 0,
    "shadow_reports": 7,
    "shadow_opinions": 6,
-   "motions_signed": 76,
+   "motions_signed": 79,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
@@ -1265,8 +1265,8 @@
     "excused": 0,
     "days": 130
    },
-   "amendments": 1042,
-   "amendments_cosigned": 130
+   "amendments": 1087,
+   "amendments_cosigned": 133
   },
   {
    "id": 256853,
@@ -1302,7 +1302,7 @@
    "lead_reports": 0,
    "lead_opinions": 2,
    "shadow_reports": 12,
-   "shadow_opinions": 8,
+   "shadow_opinions": 9,
    "motions_signed": 11,
    "delegation": {
     "tiers": {
@@ -1336,7 +1336,7 @@
     "days": 130
    },
    "amendments": 1997,
-   "amendments_cosigned": 166
+   "amendments_cosigned": 173
   },
   {
    "id": 261038,
@@ -1367,17 +1367,17 @@
    "lead_pending": 0,
    "shadow_adopted": 3,
    "shadow_adopted_legislative": 2,
-   "shadow_pending": 9,
+   "shadow_pending": 10,
    "resolutions_adopted": 0,
    "lead_reports": 2,
-   "lead_opinions": 0,
-   "shadow_reports": 12,
+   "lead_opinions": 1,
+   "shadow_reports": 13,
    "shadow_opinions": 5,
    "motions_signed": 5,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
-     "lead_opinions": null,
+     "lead_opinions": "mid",
      "shadow_reports": "top",
      "shadow_opinions": "mid"
     },
@@ -1398,8 +1398,8 @@
     "excused": 0,
     "days": 126
    },
-   "amendments": 2584,
-   "amendments_cosigned": 158
+   "amendments": 2624,
+   "amendments_cosigned": 165
   },
   {
    "id": 270261,
@@ -1430,11 +1430,11 @@
    "lead_pending": 0,
    "shadow_adopted": 0,
    "shadow_adopted_legislative": 0,
-   "shadow_pending": 3,
+   "shadow_pending": 4,
    "resolutions_adopted": 0,
    "lead_reports": 0,
    "lead_opinions": 0,
-   "shadow_reports": 3,
+   "shadow_reports": 4,
    "shadow_opinions": 0,
    "motions_signed": 8,
    "delegation": {
@@ -1462,7 +1462,7 @@
     "days": 72
    },
    "amendments": 533,
-   "amendments_cosigned": 66
+   "amendments_cosigned": 73
   },
   {
    "id": 272024,
@@ -1524,8 +1524,8 @@
     "excused": 0,
     "days": 68
    },
-   "amendments": 1363,
-   "amendments_cosigned": 85
+   "amendments": 1445,
+   "amendments_cosigned": 92
   }
  ],
  "activity_source": {
@@ -1550,11 +1550,11 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   }
  },
  "presence_source": {

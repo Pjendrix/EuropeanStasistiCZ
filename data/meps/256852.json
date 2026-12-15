@@ -154,7 +154,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 882,
+ "mandate_days": 883,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4827,12 +4827,42 @@
  },
  "amendments": {
   "committee": {
-   "total": 1042,
+   "total": 1087,
    "sole": 44,
    "on_behalf": 57,
-   "dossiers": 48,
-   "docs": 66,
+   "dossiers": 51,
+   "docs": 69,
    "recent": [
+    {
+     "doc": "EMPL-AM-798794",
+     "date": "2026-12-09",
+     "committees": [
+      "EMPL"
+     ],
+     "procedure": "2026/2143(INI)",
+     "count": 21,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/EMPL-AM-798794/EMPL-AM-798794_en.pdf"
+    },
+    {
+     "doc": "CULT-AM-798793",
+     "date": "2026-12-08",
+     "committees": [
+      "CULT"
+     ],
+     "procedure": "2026/2026(INI)",
+     "count": 10,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CULT-AM-798793/CULT-AM-798793_en.pdf"
+    },
+    {
+     "doc": "AFET-AM-798552",
+     "date": "2026-12-08",
+     "committees": [
+      "AFET"
+     ],
+     "procedure": "2026/2045(INI)",
+     "count": 14,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/AFET-AM-798552/AFET-AM-798552_en.pdf"
+    },
     {
      "doc": "EMPL-AM-798523",
      "date": "2026-12-01",
@@ -4852,41 +4882,11 @@
      "procedure": "2026/2046(INI)",
      "count": 6,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/AFET-AM-797718/AFET-AM-797718_en.pdf"
-    },
-    {
-     "doc": "BUDG-AM-797623",
-     "date": "2026-11-11",
-     "committees": [
-      "BUDG"
-     ],
-     "procedure": "2025/2215(INI)",
-     "count": 2,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/BUDG-AM-797623/BUDG-AM-797623_en.pdf"
-    },
-    {
-     "doc": "EMPL-AM-782214",
-     "date": "2026-01-27",
-     "committees": [
-      "EMPL"
-     ],
-     "procedure": "2025/0571R(APP)",
-     "count": 38,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/EMPL-AM-782214/EMPL-AM-782214_en.pdf"
-    },
-    {
-     "doc": "EMPL-AM-782211",
-     "date": "2026-01-13",
-     "committees": [
-      "EMPL"
-     ],
-     "procedure": "2025/2246(BUI)",
-     "count": 12,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/EMPL-AM-782211/EMPL-AM-782211_en.pdf"
     }
    ]
   },
   "plenary": {
-   "cosigned": 130
+   "cosigned": 133
   },
   "source": {
    "committee": {
@@ -4901,13 +4901,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
  },
  "own_work": {
   "source": {
@@ -4915,7 +4915,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4948,10 +4948,10 @@
     "count": 6
    },
    "motion": {
-    "count": 63,
+    "count": 66,
     "voted": 5,
     "adopted": 0,
-    "no_vote": 49,
+    "no_vote": 52,
     "other": 0,
     "superseded": 9
    },
@@ -4981,7 +4981,7 @@
    "lead_opinions": 0,
    "shadow_reports": 7,
    "shadow_opinions": 6,
-   "motions_signed": 76,
+   "motions_signed": 79,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
@@ -4995,6 +4995,54 @@
    }
   },
   "items": [
+   {
+    "id": "B-10-2026-0592",
+    "label": "B10-0592/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0592_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 20
+   },
+   {
+    "id": "B-10-2026-0584",
+    "label": "B10-0584/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion"
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0584_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 14
+   },
+   {
+    "id": "B-10-2026-0575",
+    "label": "B10-0575/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0575_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 15
+   },
    {
     "id": "B-10-2026-0564",
     "label": null,

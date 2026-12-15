@@ -94,7 +94,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 882,
+ "mandate_days": 883,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4810,13 +4810,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
  },
  "own_work": {
   "source": {
@@ -4824,7 +4824,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4857,10 +4857,10 @@
     "count": 13
    },
    "motion": {
-    "count": 73,
+    "count": 76,
     "voted": 2,
     "adopted": 0,
-    "no_vote": 24,
+    "no_vote": 27,
     "other": 0,
     "superseded": 47
    },
@@ -4873,7 +4873,7 @@
    },
    "question": {
     "count": 120,
-    "answered": 109
+    "answered": 110
    }
   },
   "passed": {
@@ -4890,7 +4890,7 @@
    "lead_opinions": 4,
    "shadow_reports": 10,
    "shadow_opinions": 13,
-   "motions_signed": 143,
+   "motions_signed": 146,
    "delegation": {
     "tiers": {
      "lead_reports": "top",
@@ -4904,6 +4904,54 @@
    }
   },
   "items": [
+   {
+    "id": "B-10-2026-0591",
+    "label": "B10-0591/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION on the continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0591_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 29
+   },
+   {
+    "id": "B-10-2026-0583",
+    "label": "B10-0583/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion"
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0583_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 22
+   },
+   {
+    "id": "B-10-2026-0576",
+    "label": "B10-0576/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0576_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 24
+   },
    {
     "id": "A-10-2026-0306",
     "label": "A10-0306/2026",
@@ -5320,8 +5368,8 @@
     "type": "question",
     "subtype": "question_written",
     "role": "AUTHOR",
-    "status": "unanswered",
-    "answer_date": null,
+    "status": "answered",
+    "answer_date": "2026-12-14",
     "authors_total": 1
    },
    {

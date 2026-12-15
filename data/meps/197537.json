@@ -83,7 +83,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 882,
+ "mandate_days": 883,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4729,12 +4729,32 @@
  },
  "amendments": {
   "committee": {
-   "total": 1841,
+   "total": 1876,
    "sole": 318,
    "on_behalf": 407,
-   "dossiers": 53,
-   "docs": 119,
+   "dossiers": 55,
+   "docs": 121,
    "recent": [
+    {
+     "doc": "ENVI-AM-798713",
+     "date": "2026-12-04",
+     "committees": [
+      "ENVI"
+     ],
+     "procedure": "2026/2090(DEC)",
+     "count": 20,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ENVI-AM-798713/ENVI-AM-798713_en.pdf"
+    },
+    {
+     "doc": "ENVI-AM-798712",
+     "date": "2026-12-04",
+     "committees": [
+      "ENVI"
+     ],
+     "procedure": "2026/2079(DEC)",
+     "count": 15,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ENVI-AM-798712/ENVI-AM-798712_en.pdf"
+    },
     {
      "doc": "ENVI-AM-796499",
      "date": "2026-10-21",
@@ -4764,26 +4784,6 @@
      "procedure": "2026/0212(COD)",
      "count": 9,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ENVI-AM-796250/ENVI-AM-796250_en.pdf"
-    },
-    {
-     "doc": "ENVI-AM-796496",
-     "date": "2026-10-20",
-     "committees": [
-      "ENVI"
-     ],
-     "procedure": "2026/0212(COD)",
-     "count": 31,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ENVI-AM-796496/ENVI-AM-796496_en.pdf"
-    },
-    {
-     "doc": "ENVI-AM-796495",
-     "date": "2026-10-20",
-     "committees": [
-      "ENVI"
-     ],
-     "procedure": "2026/0212(COD)",
-     "count": 22,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ENVI-AM-796495/ENVI-AM-796495_en.pdf"
     }
    ]
   },
@@ -4803,13 +4803,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
  },
  "own_work": {
   "source": {
@@ -4817,7 +4817,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4847,13 +4847,13 @@
     "count": 0
    },
    "shadow_opinion": {
-    "count": 12
+    "count": 13
    },
    "motion": {
-    "count": 104,
+    "count": 106,
     "voted": 0,
     "adopted": 0,
-    "no_vote": 34,
+    "no_vote": 36,
     "other": 0,
     "superseded": 70
    },
@@ -4882,8 +4882,8 @@
    "lead_reports": 0,
    "lead_opinions": 0,
    "shadow_reports": 9,
-   "shadow_opinions": 12,
-   "motions_signed": 193,
+   "shadow_opinions": 13,
+   "motions_signed": 195,
    "delegation": {
     "tiers": {
      "lead_reports": null,
@@ -4897,6 +4897,38 @@
    }
   },
   "items": [
+   {
+    "id": "B-10-2026-0592",
+    "label": "B10-0592/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0592_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 20
+   },
+   {
+    "id": "B-10-2026-0575",
+    "label": "B10-0575/2026",
+    "date": "2026-12-14",
+    "title": {
+     "cs": null,
+     "en": "MOTION FOR A RESOLUTION The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0575_EN.html",
+    "type": "motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 15
+   },
    {
     "id": "B-10-2026-0564",
     "label": null,
@@ -4912,6 +4944,26 @@
     "vote_id": null,
     "vote_date": null,
     "signatories_total": 9
+   },
+   {
+    "id": "proc-2026-2090",
+    "label": "2026/2090(DEC)",
+    "date": "2026-12-02",
+    "title": {
+     "cs": "Udělení absolutoria za rozpočtový rok 2025: souhrnný rozpočet EU – agentury",
+     "en": "Discharge 2025: General budget of the EU - Agencies"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2090(DEC)",
+    "type": "shadow_opinion",
+    "role": "RAPPORTEUR_SHADOW_OPINION",
+    "group": "ECR",
+    "committee": null,
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "DEC",
+    "legislative": false
    },
    {
     "id": "proc-2026-2079",

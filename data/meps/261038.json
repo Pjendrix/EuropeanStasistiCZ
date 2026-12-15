@@ -125,7 +125,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 866,
+ "mandate_days": 867,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4718,12 +4718,42 @@
  },
  "amendments": {
   "committee": {
-   "total": 2584,
+   "total": 2624,
    "sole": 84,
    "on_behalf": 5,
-   "dossiers": 83,
-   "docs": 213,
+   "dossiers": 85,
+   "docs": 216,
    "recent": [
+    {
+     "doc": "ECON-AM-798771",
+     "date": "2026-12-08",
+     "committees": [
+      "ECON"
+     ],
+     "procedure": "2026/2123(INI)",
+     "count": 18,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ECON-AM-798771/ECON-AM-798771_en.pdf"
+    },
+    {
+     "doc": "ITRE-AM-798762",
+     "date": "2026-12-07",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0139(COD)",
+     "count": 6,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798762/ITRE-AM-798762_en.pdf"
+    },
+    {
+     "doc": "ITRE-AM-798662",
+     "date": "2026-12-07",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0139(COD)",
+     "count": 16,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798662/ITRE-AM-798662_en.pdf"
+    },
     {
      "doc": "ECON-AM-797378",
      "date": "2026-11-17",
@@ -4743,41 +4773,11 @@
      "procedure": "2025/0545(COD)",
      "count": 60,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797542/CJ13-AM-797542_en.pdf"
-    },
-    {
-     "doc": "CJ13-AM-797492",
-     "date": "2026-11-03",
-     "committees": [
-      "CJ13"
-     ],
-     "procedure": "2025/0545(COD)",
-     "count": 20,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797492/CJ13-AM-797492_en.pdf"
-    },
-    {
-     "doc": "CJ13-AM-797491",
-     "date": "2026-11-03",
-     "committees": [
-      "CJ13"
-     ],
-     "procedure": "2025/0545(COD)",
-     "count": 19,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797491/CJ13-AM-797491_en.pdf"
-    },
-    {
-     "doc": "CJ13-AM-797490",
-     "date": "2026-11-03",
-     "committees": [
-      "CJ13"
-     ],
-     "procedure": "2025/0545(COD)",
-     "count": 12,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797490/CJ13-AM-797490_en.pdf"
     }
    ]
   },
   "plenary": {
-   "cosigned": 158
+   "cosigned": 165
   },
   "source": {
    "committee": {
@@ -4792,13 +4792,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
  },
  "own_work": {
   "source": {
@@ -4806,7 +4806,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4826,14 +4826,14 @@
     "other": 0
    },
    "shadow_report": {
-    "count": 12,
+    "count": 13,
     "voted": 3,
     "adopted": 3,
-    "no_vote": 9,
+    "no_vote": 10,
     "other": 0
    },
    "opinion": {
-    "count": 0
+    "count": 1
    },
    "shadow_opinion": {
     "count": 5
@@ -4864,19 +4864,19 @@
    "lead_pending": 0,
    "shadow_adopted": 3,
    "shadow_adopted_legislative": 2,
-   "shadow_pending": 9,
+   "shadow_pending": 10,
    "resolutions_adopted": 0
   },
   "roles": {
    "lead_reports": 2,
-   "lead_opinions": 0,
-   "shadow_reports": 12,
+   "lead_opinions": 1,
+   "shadow_reports": 13,
    "shadow_opinions": 5,
    "motions_signed": 5,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
-     "lead_opinions": null,
+     "lead_opinions": "mid",
      "shadow_reports": "top",
      "shadow_opinions": "mid"
     },
@@ -4935,6 +4935,26 @@
     "authors_total": 8
    },
    {
+    "id": "proc-2026-0277",
+    "label": "2026/0277(NLE)",
+    "date": "2026-11-04",
+    "title": {
+     "cs": "Dohoda o volném obchodu mezi EU a Indií",
+     "en": "EU-India Free Trade Agreement"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0277(NLE)",
+    "type": "opinion",
+    "role": "RAPPORTEUR_OPINION",
+    "group": "PFE",
+    "committee": "AGRI",
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "NLE",
+    "legislative": false
+   },
+   {
     "id": "E-10-2026-004311",
     "label": "E-004311/2026",
     "date": "2026-10-21",
@@ -4985,6 +5005,26 @@
     "report": null,
     "process_type": "INI",
     "legislative": false
+   },
+   {
+    "id": "proc-2026-0163",
+    "label": "2026/0163(CNS)",
+    "date": "2026-09-23",
+    "title": {
+     "cs": "Zjednodušení unijního rámce pro přímé zdanění",
+     "en": "Simplification of the Union framework on direct taxation"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0163(CNS)",
+    "type": "shadow_report",
+    "role": "RAPPORTEUR_SHADOW",
+    "group": "PFE",
+    "committee": null,
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "CNS",
+    "legislative": true
    },
    {
     "id": "P-10-2026-002375",

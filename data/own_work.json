@@ -4,7 +4,7 @@
   "url": "https://data.europarl.europa.eu/api/v2",
   "license": "CC BY 4.0"
  },
- "updated": "2026-12-11",
+ "updated": "2026-12-15",
  "complete": true,
  "type_labels": {
   "report": "Zprávy (zpravodaj/ka)",
@@ -36,7 +36,7 @@
      "count": 2
     },
     "shadow_opinion": {
-     "count": 1
+     "count": 2
     },
     "motion": {
      "count": 4,
@@ -71,14 +71,14 @@
     "lead_reports": 0,
     "lead_opinions": 2,
     "shadow_reports": 0,
-    "shadow_opinions": 1,
+    "shadow_opinions": 2,
     "motions_signed": 4,
     "delegation": {
      "tiers": {
       "lead_reports": null,
       "lead_opinions": "top",
       "shadow_reports": null,
-      "shadow_opinions": "low"
+      "shadow_opinions": "mid"
      },
      "of": 21,
      "tiers_skipped": false,
@@ -117,6 +117,26 @@
      "status": "unanswered",
      "answer_date": null,
      "authors_total": 18
+    },
+    {
+     "id": "proc-2026-2090",
+     "label": "2026/2090(DEC)",
+     "date": "2026-11-17",
+     "title": {
+      "cs": "Udělení absolutoria za rozpočtový rok 2025: souhrnný rozpočet EU – agentury",
+      "en": "Discharge 2025: General budget of the EU - Agencies"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2090(DEC)",
+     "type": "shadow_opinion",
+     "role": "RAPPORTEUR_SHADOW_OPINION",
+     "group": "PFE",
+     "committee": null,
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "DEC",
+     "legislative": false
     },
     {
      "id": "proc-2026-2079",
@@ -1317,10 +1337,10 @@
      "count": 0
     },
     "motion": {
-     "count": 53,
+     "count": 56,
      "voted": 1,
      "adopted": 0,
-     "no_vote": 17,
+     "no_vote": 20,
      "other": 0,
      "superseded": 35
     },
@@ -1333,7 +1353,7 @@
     },
     "question": {
      "count": 8,
-     "answered": 7
+     "answered": 8
     }
    },
    "passed": {
@@ -1350,7 +1370,7 @@
     "lead_opinions": 0,
     "shadow_reports": 5,
     "shadow_opinions": 0,
-    "motions_signed": 103,
+    "motions_signed": 106,
     "delegation": {
      "tiers": {
       "lead_reports": "mid",
@@ -1364,6 +1384,54 @@
     }
    },
    "items": [
+    {
+     "id": "B-10-2026-0591",
+     "label": "B10-0591/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0591_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 29
+    },
+    {
+     "id": "B-10-2026-0583",
+     "label": "B10-0583/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0583_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 22
+    },
+    {
+     "id": "B-10-2026-0576",
+     "label": "B10-0576/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0576_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 24
+    },
     {
      "id": "RC-10-2026-0521",
      "label": null,
@@ -1507,8 +1575,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-15",
      "authors_total": 1
     },
     {
@@ -3388,10 +3456,10 @@
      "count": 13
     },
     "motion": {
-     "count": 73,
+     "count": 76,
      "voted": 2,
      "adopted": 0,
-     "no_vote": 24,
+     "no_vote": 27,
      "other": 0,
      "superseded": 47
     },
@@ -3404,7 +3472,7 @@
     },
     "question": {
      "count": 120,
-     "answered": 109
+     "answered": 110
     }
    },
    "passed": {
@@ -3421,7 +3489,7 @@
     "lead_opinions": 4,
     "shadow_reports": 10,
     "shadow_opinions": 13,
-    "motions_signed": 143,
+    "motions_signed": 146,
     "delegation": {
      "tiers": {
       "lead_reports": "top",
@@ -3435,6 +3503,54 @@
     }
    },
    "items": [
+    {
+     "id": "B-10-2026-0591",
+     "label": "B10-0591/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0591_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 29
+    },
+    {
+     "id": "B-10-2026-0583",
+     "label": "B10-0583/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0583_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 22
+    },
+    {
+     "id": "B-10-2026-0576",
+     "label": "B10-0576/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0576_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 24
+    },
     {
      "id": "A-10-2026-0306",
      "label": "A10-0306/2026",
@@ -3851,8 +3967,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-14",
      "authors_total": 1
     },
     {
@@ -10933,13 +11049,13 @@
      "count": 0
     },
     "shadow_opinion": {
-     "count": 12
+     "count": 13
     },
     "motion": {
-     "count": 104,
+     "count": 106,
      "voted": 0,
      "adopted": 0,
-     "no_vote": 34,
+     "no_vote": 36,
      "other": 0,
      "superseded": 70
     },
@@ -10968,8 +11084,8 @@
     "lead_reports": 0,
     "lead_opinions": 0,
     "shadow_reports": 9,
-    "shadow_opinions": 12,
-    "motions_signed": 193,
+    "shadow_opinions": 13,
+    "motions_signed": 195,
     "delegation": {
      "tiers": {
       "lead_reports": null,
@@ -10983,6 +11099,38 @@
     }
    },
    "items": [
+    {
+     "id": "B-10-2026-0592",
+     "label": "B10-0592/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0592_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 20
+    },
+    {
+     "id": "B-10-2026-0575",
+     "label": "B10-0575/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0575_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 15
+    },
     {
      "id": "B-10-2026-0564",
      "label": null,
@@ -10998,6 +11146,26 @@
      "vote_id": null,
      "vote_date": null,
      "signatories_total": 9
+    },
+    {
+     "id": "proc-2026-2090",
+     "label": "2026/2090(DEC)",
+     "date": "2026-12-02",
+     "title": {
+      "cs": "Udělení absolutoria za rozpočtový rok 2025: souhrnný rozpočet EU – agentury",
+      "en": "Discharge 2025: General budget of the EU - Agencies"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2090(DEC)",
+     "type": "shadow_opinion",
+     "role": "RAPPORTEUR_SHADOW_OPINION",
+     "group": "ECR",
+     "committee": null,
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "DEC",
+     "legislative": false
     },
     {
      "id": "proc-2026-2079",
@@ -15205,7 +15373,7 @@
      "other": 0
     },
     "question": {
-     "count": 46,
+     "count": 47,
      "answered": 40
     }
    },
@@ -15237,6 +15405,22 @@
     }
    },
    "items": [
+    {
+     "id": "E-10-2026-004992",
+     "label": "E-004992/2026",
+     "date": "2026-12-02",
+     "title": {
+      "cs": "Úvěrová politika skupiny EIB, financování odvětví obrany nebo dvojího užití",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004992_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "RC-10-2026-0508",
      "label": null,
@@ -17517,6 +17701,26 @@
    },
    "items": [
     {
+     "id": "proc-2026-0182",
+     "label": "2026/0182(NLE)",
+     "date": "2026-11-25",
+     "title": {
+      "cs": "Dohoda o komplexním hospodářském partnerství mezi EU a Indonésií",
+      "en": "EU–Indonesia Comprehensive Economic Partnership Agreement"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0182(NLE)",
+     "type": "opinion",
+     "role": "RAPPORTEUR_OPINION",
+     "group": "ECR",
+     "committee": "AGRI",
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "NLE",
+     "legislative": false
+    },
+    {
      "id": "RC-10-2026-0533",
      "label": null,
      "date": "2026-11-24",
@@ -17854,26 +18058,6 @@
      "joint_motion": "RC-10-2026-0441",
      "joint_result": "ADOPTED",
      "joint_vote_id": 198216
-    },
-    {
-     "id": "proc-2026-0182",
-     "label": "2026/0182(NLE)",
-     "date": "2026-10-02",
-     "title": {
-      "cs": "Dohoda o komplexním hospodářském partnerství mezi EU a Indonésií",
-      "en": "EU–Indonesia Comprehensive Economic Partnership Agreement"
-     },
-     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0182(NLE)",
-     "type": "opinion",
-     "role": "RAPPORTEUR_OPINION",
-     "group": "ECR",
-     "committee": "AGRI",
-     "status": null,
-     "vote_id": null,
-     "vote_date": null,
-     "report": null,
-     "process_type": "NLE",
-     "legislative": false
     },
     {
      "id": "RC-10-2026-0404",
@@ -22059,7 +22243,7 @@
      "other": 0
     },
     "question": {
-     "count": 39,
+     "count": 40,
      "answered": 34
     }
    },
@@ -22091,6 +22275,22 @@
     }
    },
    "items": [
+    {
+     "id": "E-10-2026-005007",
+     "label": "E-005007/2026",
+     "date": "2026-12-02",
+     "title": {
+      "cs": "Kontrola evropských hranic: hodnocení zranitelnosti",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-005007_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 25
+    },
     {
      "id": "P-10-2026-004917",
      "label": "P-004917/2026",
@@ -23481,10 +23681,10 @@
      "count": 1
     },
     "motion": {
-     "count": 60,
+     "count": 63,
      "voted": 1,
      "adopted": 0,
-     "no_vote": 11,
+     "no_vote": 14,
      "other": 0,
      "superseded": 48
     },
@@ -23496,7 +23696,7 @@
      "other": 0
     },
     "question": {
-     "count": 30,
+     "count": 31,
      "answered": 29
     }
    },
@@ -23514,7 +23714,7 @@
     "lead_opinions": 0,
     "shadow_reports": 2,
     "shadow_opinions": 1,
-    "motions_signed": 119,
+    "motions_signed": 122,
     "delegation": {
      "tiers": {
       "lead_reports": null,
@@ -23528,6 +23728,70 @@
     }
    },
    "items": [
+    {
+     "id": "B-10-2026-0591",
+     "label": "B10-0591/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0591_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 29
+    },
+    {
+     "id": "B-10-2026-0583",
+     "label": "B10-0583/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0583_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 22
+    },
+    {
+     "id": "B-10-2026-0576",
+     "label": "B10-0576/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0576_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 24
+    },
+    {
+     "id": "E-10-2026-004992",
+     "label": "E-004992/2026",
+     "date": "2026-12-02",
+     "title": {
+      "cs": "Úvěrová politika skupiny EIB, financování odvětví obrany nebo dvojího užití",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004992_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "RC-10-2026-0508",
      "label": null,
@@ -35132,10 +35396,10 @@
      "other": 0
     },
     "shadow_report": {
-     "count": 1,
+     "count": 2,
      "voted": 1,
      "adopted": 1,
-     "no_vote": 0,
+     "no_vote": 1,
      "other": 0
     },
     "opinion": {
@@ -35145,10 +35409,10 @@
      "count": 4
     },
     "motion": {
-     "count": 73,
+     "count": 76,
      "voted": 1,
      "adopted": 0,
-     "no_vote": 20,
+     "no_vote": 23,
      "other": 0,
      "superseded": 52
     },
@@ -35160,7 +35424,7 @@
      "other": 0
     },
     "question": {
-     "count": 31,
+     "count": 32,
      "answered": 28
     }
    },
@@ -35170,15 +35434,15 @@
     "lead_pending": 1,
     "shadow_adopted": 1,
     "shadow_adopted_legislative": 1,
-    "shadow_pending": 0,
+    "shadow_pending": 1,
     "resolutions_adopted": 55
    },
    "roles": {
     "lead_reports": 2,
     "lead_opinions": 7,
-    "shadow_reports": 1,
+    "shadow_reports": 2,
     "shadow_opinions": 4,
-    "motions_signed": 147,
+    "motions_signed": 150,
     "delegation": {
      "tiers": {
       "lead_reports": "mid",
@@ -35192,6 +35456,70 @@
     }
    },
    "items": [
+    {
+     "id": "B-10-2026-0591",
+     "label": "B10-0591/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0591_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 29
+    },
+    {
+     "id": "B-10-2026-0583",
+     "label": "B10-0583/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0583_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 22
+    },
+    {
+     "id": "B-10-2026-0576",
+     "label": "B10-0576/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on the crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0576_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 24
+    },
+    {
+     "id": "E-10-2026-004992",
+     "label": "E-004992/2026",
+     "date": "2026-12-02",
+     "title": {
+      "cs": "Úvěrová politika skupiny EIB, financování odvětví obrany nebo dvojího užití",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004992_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 8
+    },
     {
      "id": "RC-10-2026-0521",
      "label": null,
@@ -35389,6 +35717,26 @@
      "status": "unanswered",
      "answer_date": null,
      "authors_total": 1
+    },
+    {
+     "id": "proc-2026-0163",
+     "label": "2026/0163(CNS)",
+     "date": "2026-10-21",
+     "title": {
+      "cs": "Zjednodušení unijního rámce pro přímé zdanění",
+      "en": "Simplification of the Union framework on direct taxation"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0163(CNS)",
+     "type": "shadow_report",
+     "role": "RAPPORTEUR_SHADOW",
+     "group": "PPE",
+     "committee": null,
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "CNS",
+     "legislative": true
     },
     {
      "id": "RC-10-2026-0452",
@@ -39925,10 +40273,10 @@
      "count": 6
     },
     "motion": {
-     "count": 63,
+     "count": 66,
      "voted": 5,
      "adopted": 0,
-     "no_vote": 49,
+     "no_vote": 52,
      "other": 0,
      "superseded": 9
     },
@@ -39958,7 +40306,7 @@
     "lead_opinions": 0,
     "shadow_reports": 7,
     "shadow_opinions": 6,
-    "motions_signed": 76,
+    "motions_signed": 79,
     "delegation": {
      "tiers": {
       "lead_reports": "mid",
@@ -39972,6 +40320,54 @@
     }
    },
    "items": [
+    {
+     "id": "B-10-2026-0592",
+     "label": "B10-0592/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION The continued restriction of women's rights and the institutionalisation of child marriage in Afghanistan through the application of Decree 18 "
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0592_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 20
+    },
+    {
+     "id": "B-10-2026-0584",
+     "label": "B10-0584/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION on Israeli settler attacks on churches in the West Bank and violations of freedom of religion"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0584_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 14
+    },
+    {
+     "id": "B-10-2026-0575",
+     "label": "B10-0575/2026",
+     "date": "2026-12-14",
+     "title": {
+      "cs": null,
+      "en": "MOTION FOR A RESOLUTION The crackdown on press freedom and freedom of expression in Tunisia, particularly the cases of Sonia Dahmani, Zied el-Heni, Mourad Zghidi, Borhen Bsaies and Mohamed Yousfi"
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/B-10-2026-0575_EN.html",
+     "type": "motion",
+     "role": "AUTHOR",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "signatories_total": 15
+    },
     {
      "id": "B-10-2026-0564",
      "label": null,
@@ -42779,7 +43175,7 @@
      "count": 2
     },
     "shadow_opinion": {
-     "count": 8
+     "count": 9
     },
     "motion": {
      "count": 11,
@@ -42814,7 +43210,7 @@
     "lead_reports": 0,
     "lead_opinions": 2,
     "shadow_reports": 12,
-    "shadow_opinions": 8,
+    "shadow_opinions": 9,
     "motions_signed": 11,
     "delegation": {
      "tiers": {
@@ -42874,6 +43270,26 @@
       "en": "Protection of rail passengers with single tickets"
      },
      "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0114(COD)",
+     "type": "shadow_opinion",
+     "role": "RAPPORTEUR_SHADOW_OPINION",
+     "group": "PFE",
+     "committee": null,
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "COD",
+     "legislative": true
+    },
+    {
+     "id": "proc-2026-0113",
+     "label": "2026/0113(COD)",
+     "date": "2026-10-29",
+     "title": {
+      "cs": "Multimodální rezervace",
+      "en": "Multimodal booking"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0113(COD)",
      "type": "shadow_opinion",
      "role": "RAPPORTEUR_SHADOW_OPINION",
      "group": "PFE",
@@ -42957,7 +43373,7 @@
      "status": "no_vote",
      "vote_id": null,
      "vote_date": null,
-     "report": null,
+     "report": "A10-0349/2026",
      "process_type": "COD",
      "legislative": true
     },
@@ -43908,14 +44324,14 @@
      "other": 0
     },
     "shadow_report": {
-     "count": 12,
+     "count": 13,
      "voted": 3,
      "adopted": 3,
-     "no_vote": 9,
+     "no_vote": 10,
      "other": 0
     },
     "opinion": {
-     "count": 0
+     "count": 1
     },
     "shadow_opinion": {
      "count": 5
@@ -43946,19 +44362,19 @@
     "lead_pending": 0,
     "shadow_adopted": 3,
     "shadow_adopted_legislative": 2,
-    "shadow_pending": 9,
+    "shadow_pending": 10,
     "resolutions_adopted": 0
    },
    "roles": {
     "lead_reports": 2,
-    "lead_opinions": 0,
-    "shadow_reports": 12,
+    "lead_opinions": 1,
+    "shadow_reports": 13,
     "shadow_opinions": 5,
     "motions_signed": 5,
     "delegation": {
      "tiers": {
       "lead_reports": "mid",
-      "lead_opinions": null,
+      "lead_opinions": "mid",
       "shadow_reports": "top",
       "shadow_opinions": "mid"
      },
@@ -44017,6 +44433,26 @@
      "authors_total": 8
     },
     {
+     "id": "proc-2026-0277",
+     "label": "2026/0277(NLE)",
+     "date": "2026-11-04",
+     "title": {
+      "cs": "Dohoda o volném obchodu mezi EU a Indií",
+      "en": "EU-India Free Trade Agreement"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0277(NLE)",
+     "type": "opinion",
+     "role": "RAPPORTEUR_OPINION",
+     "group": "PFE",
+     "committee": "AGRI",
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "NLE",
+     "legislative": false
+    },
+    {
      "id": "E-10-2026-004311",
      "label": "E-004311/2026",
      "date": "2026-10-21",
@@ -44067,6 +44503,26 @@
      "report": null,
      "process_type": "INI",
      "legislative": false
+    },
+    {
+     "id": "proc-2026-0163",
+     "label": "2026/0163(CNS)",
+     "date": "2026-09-23",
+     "title": {
+      "cs": "Zjednodušení unijního rámce pro přímé zdanění",
+      "en": "Simplification of the Union framework on direct taxation"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0163(CNS)",
+     "type": "shadow_report",
+     "role": "RAPPORTEUR_SHADOW",
+     "group": "PFE",
+     "committee": null,
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "CNS",
+     "legislative": true
     },
     {
      "id": "P-10-2026-002375",
@@ -45316,10 +45772,10 @@
      "other": 0
     },
     "shadow_report": {
-     "count": 3,
+     "count": 4,
      "voted": 0,
      "adopted": 0,
-     "no_vote": 3,
+     "no_vote": 4,
      "other": 0
     },
     "opinion": {
@@ -45354,13 +45810,13 @@
     "lead_pending": 0,
     "shadow_adopted": 0,
     "shadow_adopted_legislative": 0,
-    "shadow_pending": 3,
+    "shadow_pending": 4,
     "resolutions_adopted": 0
    },
    "roles": {
     "lead_reports": 0,
     "lead_opinions": 0,
-    "shadow_reports": 3,
+    "shadow_reports": 4,
     "shadow_opinions": 0,
     "motions_signed": 8,
     "delegation": {
@@ -45376,6 +45832,26 @@
     }
    },
    "items": [
+    {
+     "id": "proc-2026-2122",
+     "label": "2026/2122(INI)",
+     "date": "2026-11-16",
+     "title": {
+      "cs": "Bankovní unie – výroční zpráva 2026",
+      "en": "Banking Union – annual report 2026"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2122(INI)",
+     "type": "shadow_report",
+     "role": "RAPPORTEUR_SHADOW",
+     "group": "PFE",
+     "committee": null,
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "INI",
+     "legislative": false
+    },
     {
      "id": "B-10-2026-0373",
      "label": null,
@@ -45652,7 +46128,7 @@
      "other": 0
     },
     "question": {
-     "count": 36,
+     "count": 37,
      "answered": 29
     }
    },
@@ -45684,6 +46160,22 @@
     }
    },
    "items": [
+    {
+     "id": "E-10-2026-005007",
+     "label": "E-005007/2026",
+     "date": "2026-12-02",
+     "title": {
+      "cs": "Kontrola evropských hranic: hodnocení zranitelnosti",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-005007_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 25
+    },
     {
      "id": "P-10-2026-004917",
      "label": "P-004917/2026",

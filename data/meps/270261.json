@@ -85,7 +85,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 502,
+ "mandate_days": 503,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -3628,7 +3628,7 @@
    ]
   },
   "plenary": {
-   "cosigned": 66
+   "cosigned": 73
   },
   "source": {
    "committee": {
@@ -3643,13 +3643,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
  },
  "own_work": {
   "source": {
@@ -3657,7 +3657,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -3677,10 +3677,10 @@
     "other": 0
    },
    "shadow_report": {
-    "count": 3,
+    "count": 4,
     "voted": 0,
     "adopted": 0,
-    "no_vote": 3,
+    "no_vote": 4,
     "other": 0
    },
    "opinion": {
@@ -3715,13 +3715,13 @@
    "lead_pending": 0,
    "shadow_adopted": 0,
    "shadow_adopted_legislative": 0,
-   "shadow_pending": 3,
+   "shadow_pending": 4,
    "resolutions_adopted": 0
   },
   "roles": {
    "lead_reports": 0,
    "lead_opinions": 0,
-   "shadow_reports": 3,
+   "shadow_reports": 4,
    "shadow_opinions": 0,
    "motions_signed": 8,
    "delegation": {
@@ -3737,6 +3737,26 @@
    }
   },
   "items": [
+   {
+    "id": "proc-2026-2122",
+    "label": "2026/2122(INI)",
+    "date": "2026-11-16",
+    "title": {
+     "cs": "Bankovní unie – výroční zpráva 2026",
+     "en": "Banking Union – annual report 2026"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2122(INI)",
+    "type": "shadow_report",
+    "role": "RAPPORTEUR_SHADOW",
+    "group": "PFE",
+    "committee": null,
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "INI",
+    "legislative": false
+   },
    {
     "id": "B-10-2026-0373",
     "label": null,

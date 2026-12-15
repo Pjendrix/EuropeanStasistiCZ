@@ -86,7 +86,7 @@
   "name_note": "EP uvádí „Klara DOSTALOVA“. Podoba jména podle registru kandidátů ČSÚ pro volby do EP 2024 (kandidátka č. 14, pořadí 1, zvolena). Zdroj: https://www.volby.cz/opendata/ep2024/EP2024reg20240609_csv.zip"
  },
  "short_mandate": false,
- "mandate_days": 882,
+ "mandate_days": 883,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4781,7 +4781,7 @@
    ]
   },
   "plenary": {
-   "cosigned": 166
+   "cosigned": 173
   },
   "source": {
    "committee": {
@@ -4796,13 +4796,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
  },
  "own_work": {
   "source": {
@@ -4810,7 +4810,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4840,7 +4840,7 @@
     "count": 2
    },
    "shadow_opinion": {
-    "count": 8
+    "count": 9
    },
    "motion": {
     "count": 11,
@@ -4875,7 +4875,7 @@
    "lead_reports": 0,
    "lead_opinions": 2,
    "shadow_reports": 12,
-   "shadow_opinions": 8,
+   "shadow_opinions": 9,
    "motions_signed": 11,
    "delegation": {
     "tiers": {
@@ -4935,6 +4935,26 @@
      "en": "Protection of rail passengers with single tickets"
     },
     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0114(COD)",
+    "type": "shadow_opinion",
+    "role": "RAPPORTEUR_SHADOW_OPINION",
+    "group": "PFE",
+    "committee": null,
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "COD",
+    "legislative": true
+   },
+   {
+    "id": "proc-2026-0113",
+    "label": "2026/0113(COD)",
+    "date": "2026-10-29",
+    "title": {
+     "cs": "Multimodální rezervace",
+     "en": "Multimodal booking"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0113(COD)",
     "type": "shadow_opinion",
     "role": "RAPPORTEUR_SHADOW_OPINION",
     "group": "PFE",
@@ -5018,7 +5038,7 @@
     "status": "no_vote",
     "vote_id": null,
     "vote_date": null,
-    "report": null,
+    "report": "A10-0349/2026",
     "process_type": "COD",
     "legislative": true
    },

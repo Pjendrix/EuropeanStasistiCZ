@@ -155,7 +155,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 882,
+ "mandate_days": 883,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4867,7 +4867,7 @@
    ]
   },
   "plenary": {
-   "cosigned": 4
+   "cosigned": 10
   },
   "source": {
    "committee": {
@@ -4882,13 +4882,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-01",
-   "plenary_to": "2026-12-08",
-   "committee_docs": 1513,
+   "committee_to": "2026-12-14",
+   "plenary_to": "2026-12-15",
+   "committee_docs": 1529,
    "committee_compromise": 35,
-   "committee_pending": 9
+   "committee_pending": 21
   },
-  "updated": "2026-12-08"
+  "updated": "2026-12-15"
  },
  "own_work": {
   "source": {
@@ -4896,7 +4896,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-11",
+  "updated": "2026-12-15",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4926,7 +4926,7 @@
     "count": 2
    },
    "shadow_opinion": {
-    "count": 1
+    "count": 2
    },
    "motion": {
     "count": 4,
@@ -4961,14 +4961,14 @@
    "lead_reports": 0,
    "lead_opinions": 2,
    "shadow_reports": 0,
-   "shadow_opinions": 1,
+   "shadow_opinions": 2,
    "motions_signed": 4,
    "delegation": {
     "tiers": {
      "lead_reports": null,
      "lead_opinions": "top",
      "shadow_reports": null,
-     "shadow_opinions": "low"
+     "shadow_opinions": "mid"
     },
     "of": 21,
     "tiers_skipped": false,
@@ -5007,6 +5007,26 @@
     "status": "unanswered",
     "answer_date": null,
     "authors_total": 18
+   },
+   {
+    "id": "proc-2026-2090",
+    "label": "2026/2090(DEC)",
+    "date": "2026-11-17",
+    "title": {
+     "cs": "Udělení absolutoria za rozpočtový rok 2025: souhrnný rozpočet EU – agentury",
+     "en": "Discharge 2025: General budget of the EU - Agencies"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2090(DEC)",
+    "type": "shadow_opinion",
+    "role": "RAPPORTEUR_SHADOW_OPINION",
+    "group": "PFE",
+    "committee": null,
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "DEC",
+    "legislative": false
    },
    {
     "id": "proc-2026-2079",
