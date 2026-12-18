@@ -125,7 +125,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 869,
+ "mandate_days": 870,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4718,11 +4718,11 @@
  },
  "amendments": {
   "committee": {
-   "total": 2624,
+   "total": 2647,
    "sole": 84,
    "on_behalf": 5,
    "dossiers": 85,
-   "docs": 216,
+   "docs": 217,
    "recent": [
     {
      "doc": "ECON-AM-798771",
@@ -4733,6 +4733,16 @@
      "procedure": "2026/2123(INI)",
      "count": 18,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ECON-AM-798771/ECON-AM-798771_en.pdf"
+    },
+    {
+     "doc": "ITRE-AM-798763",
+     "date": "2026-12-07",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0139(COD)",
+     "count": 23,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798763/ITRE-AM-798763_en.pdf"
     },
     {
      "doc": "ITRE-AM-798762",
@@ -4763,16 +4773,6 @@
      "procedure": "2026/0168(CNS)",
      "count": 8,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ECON-AM-797378/ECON-AM-797378_en.pdf"
-    },
-    {
-     "doc": "CJ13-AM-797542",
-     "date": "2026-11-04",
-     "committees": [
-      "CJ13"
-     ],
-     "procedure": "2025/0545(COD)",
-     "count": 60,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/CJ13-AM-797542/CJ13-AM-797542_en.pdf"
     }
    ]
   },
@@ -4792,13 +4792,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-14",
-   "plenary_to": "2026-12-15",
-   "committee_docs": 1529,
+   "committee_to": "2026-12-17",
+   "plenary_to": "2026-12-16",
+   "committee_docs": 1538,
    "committee_compromise": 35,
-   "committee_pending": 21
+   "committee_pending": 19
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-18"
  },
  "own_work": {
   "source": {
@@ -4806,7 +4806,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",

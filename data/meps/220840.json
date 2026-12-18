@@ -95,7 +95,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 885,
+ "mandate_days": 886,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4731,12 +4731,32 @@
  },
  "amendments": {
   "committee": {
-   "total": 1931,
+   "total": 1951,
    "sole": 56,
    "on_behalf": 13,
-   "dossiers": 59,
-   "docs": 138,
+   "dossiers": 60,
+   "docs": 140,
    "recent": [
+    {
+     "doc": "LIBE-AM-799746",
+     "date": "2026-12-17",
+     "committees": [
+      "LIBE"
+     ],
+     "procedure": "2026/2079(DEC)",
+     "count": 7,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/LIBE-AM-799746/LIBE-AM-799746_en.pdf"
+    },
+    {
+     "doc": "LIBE-AM-799744",
+     "date": "2026-12-17",
+     "committees": [
+      "LIBE"
+     ],
+     "procedure": "2026/2090(DEC)",
+     "count": 13,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/LIBE-AM-799744/LIBE-AM-799744_en.pdf"
+    },
     {
      "doc": "ITRE-AM-798567",
      "date": "2026-11-26",
@@ -4766,26 +4786,6 @@
      "procedure": "2026/0013(COD)",
      "count": 1,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798565/ITRE-AM-798565_en.pdf"
-    },
-    {
-     "doc": "AFET-AM-798575",
-     "date": "2026-11-25",
-     "committees": [
-      "AFET"
-     ],
-     "procedure": "2026/2079(DEC)",
-     "count": 8,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/AFET-AM-798575/AFET-AM-798575_en.pdf"
-    },
-    {
-     "doc": "IMCO-AM-798603",
-     "date": "2026-11-16",
-     "committees": [
-      "IMCO"
-     ],
-     "procedure": "2026/0113(COD)",
-     "count": 23,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/IMCO-AM-798603/IMCO-AM-798603_en.pdf"
     }
    ]
   },
@@ -4805,13 +4805,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-14",
-   "plenary_to": "2026-12-15",
-   "committee_docs": 1529,
+   "committee_to": "2026-12-17",
+   "plenary_to": "2026-12-16",
+   "committee_docs": 1538,
    "committee_compromise": 35,
-   "committee_pending": 21
+   "committee_pending": 19
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-18"
  },
  "own_work": {
   "source": {
@@ -4819,7 +4819,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",

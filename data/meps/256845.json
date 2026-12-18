@@ -73,7 +73,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 885,
+ "mandate_days": 886,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4718,12 +4718,32 @@
  },
  "amendments": {
   "committee": {
-   "total": 1813,
-   "sole": 720,
+   "total": 1870,
+   "sole": 777,
    "on_behalf": 244,
-   "dossiers": 49,
-   "docs": 164,
+   "dossiers": 50,
+   "docs": 166,
    "recent": [
+    {
+     "doc": "TRAN-AM-798777",
+     "date": "2026-12-08",
+     "committees": [
+      "TRAN"
+     ],
+     "procedure": "2026/0115(COD)",
+     "count": 33,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/TRAN-AM-798777/TRAN-AM-798777_en.pdf"
+    },
+    {
+     "doc": "ITRE-AM-798763",
+     "date": "2026-12-07",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0139(COD)",
+     "count": 24,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798763/ITRE-AM-798763_en.pdf"
+    },
     {
      "doc": "ITRE-AM-798762",
      "date": "2026-12-07",
@@ -4753,26 +4773,6 @@
      "procedure": "2026/0013(COD)",
      "count": 1,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798605/ITRE-AM-798605_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798570",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 12,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798570/ITRE-AM-798570_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798569",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 9,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798569/ITRE-AM-798569_en.pdf"
     }
    ]
   },
@@ -4792,13 +4792,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-14",
-   "plenary_to": "2026-12-15",
-   "committee_docs": 1529,
+   "committee_to": "2026-12-17",
+   "plenary_to": "2026-12-16",
+   "committee_docs": 1538,
    "committee_compromise": 35,
-   "committee_pending": 21
+   "committee_pending": 19
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-18"
  },
  "own_work": {
   "source": {
@@ -4806,7 +4806,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4854,8 +4854,8 @@
     "other": 0
    },
    "question": {
-    "count": 89,
-    "answered": 81
+    "count": 90,
+    "answered": 82
    }
   },
   "passed": {
@@ -5026,9 +5026,25 @@
     "type": "question",
     "subtype": "question_priority",
     "role": "AUTHOR",
+    "status": "answered",
+    "answer_date": "2026-12-16",
+    "authors_total": 30
+   },
+   {
+    "id": "E-10-2026-004586",
+    "label": "E-004586/2026",
+    "date": "2026-11-09",
+    "title": {
+     "cs": "Účast ruské propagandistky Valentyny Lysycji na veřejných kulturních akcích v celé Evropě, včetně akce financované EU",
+     "en": null
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004586_EN.html",
+    "type": "question",
+    "subtype": "question_written",
+    "role": "AUTHOR",
     "status": "unanswered",
     "answer_date": null,
-    "authors_total": 30
+    "authors_total": 16
    },
    {
     "id": "RC-10-2026-0482",

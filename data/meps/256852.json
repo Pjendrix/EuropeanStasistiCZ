@@ -154,7 +154,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 885,
+ "mandate_days": 886,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4827,12 +4827,22 @@
  },
  "amendments": {
   "committee": {
-   "total": 1087,
-   "sole": 44,
+   "total": 1090,
+   "sole": 47,
    "on_behalf": 57,
    "dossiers": 51,
-   "docs": 69,
+   "docs": 70,
    "recent": [
+    {
+     "doc": "LIBE-AM-799744",
+     "date": "2026-12-17",
+     "committees": [
+      "LIBE"
+     ],
+     "procedure": "2026/2090(DEC)",
+     "count": 3,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/LIBE-AM-799744/LIBE-AM-799744_en.pdf"
+    },
     {
      "doc": "EMPL-AM-798794",
      "date": "2026-12-09",
@@ -4872,16 +4882,6 @@
      "procedure": "2026/2090(DEC)",
      "count": 10,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/EMPL-AM-798523/EMPL-AM-798523_en.pdf"
-    },
-    {
-     "doc": "AFET-AM-797718",
-     "date": "2026-11-24",
-     "committees": [
-      "AFET"
-     ],
-     "procedure": "2026/2046(INI)",
-     "count": 6,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/AFET-AM-797718/AFET-AM-797718_en.pdf"
     }
    ]
   },
@@ -4901,13 +4901,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-14",
-   "plenary_to": "2026-12-15",
-   "committee_docs": 1529,
+   "committee_to": "2026-12-17",
+   "plenary_to": "2026-12-16",
+   "committee_docs": 1538,
    "committee_compromise": 35,
-   "committee_pending": 21
+   "committee_pending": 19
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-18"
  },
  "own_work": {
   "source": {
@@ -4915,7 +4915,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4956,10 +4956,10 @@
     "superseded": 9
    },
    "joint_motion": {
-    "count": 13,
+    "count": 14,
     "voted": 8,
     "adopted": 8,
-    "no_vote": 5,
+    "no_vote": 6,
     "other": 0
    },
    "question": {
@@ -4981,7 +4981,7 @@
    "lead_opinions": 0,
    "shadow_reports": 7,
    "shadow_opinions": 6,
-   "motions_signed": 79,
+   "motions_signed": 80,
    "delegation": {
     "tiers": {
      "lead_reports": "mid",
@@ -4995,6 +4995,22 @@
    }
   },
   "items": [
+   {
+    "id": "RC-10-2026-0585",
+    "label": null,
+    "date": "2026-12-16",
+    "title": {
+     "cs": "SPOLEČNÝ NÁVRH USNESENÍ o pokračujícím omezování práv žen a institucionalizaci dětských sňatků v Afghánistánu uplatňováním dekretu č. 18",
+     "en": null
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/RC-10-2026-0585_EN.html",
+    "type": "joint_motion",
+    "role": "AUTHOR",
+    "status": "no_vote",
+    "vote_id": null,
+    "vote_date": null,
+    "signatories_total": 66
+   },
    {
     "id": "B-10-2026-0592",
     "label": "B10-0592/2026",

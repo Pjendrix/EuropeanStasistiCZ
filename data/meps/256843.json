@@ -115,7 +115,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 885,
+ "mandate_days": 886,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4752,12 +4752,42 @@
  },
  "amendments": {
   "committee": {
-   "total": 2858,
-   "sole": 169,
+   "total": 2922,
+   "sole": 208,
    "on_behalf": 29,
-   "dossiers": 56,
-   "docs": 193,
+   "dossiers": 58,
+   "docs": 196,
    "recent": [
+    {
+     "doc": "TRAN-AM-798724",
+     "date": "2026-12-10",
+     "committees": [
+      "TRAN"
+     ],
+     "procedure": "2026/0114(COD)",
+     "count": 16,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/TRAN-AM-798724/TRAN-AM-798724_en.pdf"
+    },
+    {
+     "doc": "TRAN-AM-798777",
+     "date": "2026-12-08",
+     "committees": [
+      "TRAN"
+     ],
+     "procedure": "2026/0115(COD)",
+     "count": 23,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/TRAN-AM-798777/TRAN-AM-798777_en.pdf"
+    },
+    {
+     "doc": "ITRE-AM-798763",
+     "date": "2026-12-07",
+     "committees": [
+      "ITRE"
+     ],
+     "procedure": "2026/0139(COD)",
+     "count": 25,
+     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798763/ITRE-AM-798763_en.pdf"
+    },
     {
      "doc": "ITRE-AM-798762",
      "date": "2026-12-07",
@@ -4777,36 +4807,6 @@
      "procedure": "2026/0139(COD)",
      "count": 9,
      "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798662/ITRE-AM-798662_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798567",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 4,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798567/ITRE-AM-798567_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798566",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 7,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798566/ITRE-AM-798566_en.pdf"
-    },
-    {
-     "doc": "ITRE-AM-798565",
-     "date": "2026-11-26",
-     "committees": [
-      "ITRE"
-     ],
-     "procedure": "2026/0013(COD)",
-     "count": 1,
-     "url": "https://data.europarl.europa.eu/distribution/reds_iCmDoc_Amd/ITRE-AM-798565/ITRE-AM-798565_en.pdf"
     }
    ]
   },
@@ -4826,13 +4826,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-14",
-   "plenary_to": "2026-12-15",
-   "committee_docs": 1529,
+   "committee_to": "2026-12-17",
+   "plenary_to": "2026-12-16",
+   "committee_docs": 1538,
    "committee_compromise": 35,
-   "committee_pending": 21
+   "committee_pending": 19
   },
-  "updated": "2026-12-15"
+  "updated": "2026-12-18"
  },
  "own_work": {
   "source": {
@@ -4840,7 +4840,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-15",
+  "updated": "2026-12-18",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4888,7 +4888,7 @@
     "other": 0
    },
    "question": {
-    "count": 43,
+    "count": 44,
     "answered": 39
    }
   },
@@ -4920,6 +4920,22 @@
    }
   },
   "items": [
+   {
+    "id": "E-10-2026-005053",
+    "label": "E-005053/2026",
+    "date": "2026-12-07",
+    "title": {
+     "cs": "Transparentnost při použití celních kvót EU na ocel",
+     "en": null
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-005053_EN.html",
+    "type": "question",
+    "subtype": "question_written",
+    "role": "AUTHOR",
+    "status": "unanswered",
+    "answer_date": null,
+    "authors_total": 10
+   },
    {
     "id": "P-10-2026-004685",
     "label": "P-004685/2026",
