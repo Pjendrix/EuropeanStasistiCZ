@@ -83,7 +83,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 889,
+ "mandate_days": 890,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4799,13 +4799,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-17",
+   "committee_to": "2026-12-18",
    "plenary_to": "2026-12-16",
-   "committee_docs": 1538,
+   "committee_docs": 1545,
    "committee_compromise": 35,
-   "committee_pending": 19
+   "committee_pending": 15
   },
-  "updated": "2026-12-18"
+  "updated": "2026-12-22"
  },
  "own_work": {
   "source": {
@@ -4813,7 +4813,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4843,7 +4843,7 @@
     "count": 16
    },
    "shadow_opinion": {
-    "count": 0
+    "count": 1
    },
    "motion": {
     "count": 103,
@@ -4878,14 +4878,14 @@
    "lead_reports": 11,
    "lead_opinions": 16,
    "shadow_reports": 3,
-   "shadow_opinions": 0,
+   "shadow_opinions": 1,
    "motions_signed": 180,
    "delegation": {
     "tiers": {
      "lead_reports": "top",
      "lead_opinions": "top",
      "shadow_reports": "low",
-     "shadow_opinions": null
+     "shadow_opinions": "low"
     },
     "of": 21,
     "tiers_skipped": false,
@@ -4893,6 +4893,26 @@
    }
   },
   "items": [
+   {
+    "id": "proc-2026-0277",
+    "label": "2026/0277(NLE)",
+    "date": "2026-12-15",
+    "title": {
+     "cs": "Dohoda o volném obchodu mezi EU a Indií",
+     "en": "EU-India Free Trade Agreement"
+    },
+    "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0277(NLE)",
+    "type": "shadow_opinion",
+    "role": "RAPPORTEUR_SHADOW_OPINION",
+    "group": "ECR",
+    "committee": null,
+    "status": null,
+    "vote_id": null,
+    "vote_date": null,
+    "report": null,
+    "process_type": "NLE",
+    "legislative": false
+   },
    {
     "id": "proc-2026-0182",
     "label": "2026/0182(NLE)",

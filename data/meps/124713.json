@@ -94,7 +94,7 @@
   ]
  },
  "short_mandate": false,
- "mandate_days": 889,
+ "mandate_days": 890,
  "sources": {
   "votes": {
    "name": "HowTheyVote.eu",
@@ -4809,13 +4809,13 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-17",
+   "committee_to": "2026-12-18",
    "plenary_to": "2026-12-16",
-   "committee_docs": 1538,
+   "committee_docs": 1545,
    "committee_compromise": 35,
-   "committee_pending": 19
+   "committee_pending": 15
   },
-  "updated": "2026-12-18"
+  "updated": "2026-12-22"
  },
  "own_work": {
   "source": {
@@ -4823,7 +4823,7 @@
    "url": "https://data.europarl.europa.eu/api/v2",
    "license": "CC BY 4.0"
   },
-  "updated": "2026-12-18",
+  "updated": "2026-12-22",
   "complete": true,
   "type_labels": {
    "report": "Zprávy (zpravodaj/ka)",
@@ -4871,8 +4871,8 @@
     "other": 0
    },
    "question": {
-    "count": 120,
-    "answered": 110
+    "count": 121,
+    "answered": 111
    }
   },
   "passed": {
@@ -4998,6 +4998,22 @@
     "vote_id": null,
     "vote_date": null,
     "signatories_total": 24
+   },
+   {
+    "id": "E-10-2026-004959",
+    "label": "E-004959/2026",
+    "date": "2026-12-01",
+    "title": {
+     "cs": "Zneužívání identity evropských politiků čínskými státními médii a nedostatečné označování zahraniční státní propagandy na sociálních sítích",
+     "en": null
+    },
+    "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004959_EN.html",
+    "type": "question",
+    "subtype": "question_written",
+    "role": "AUTHOR",
+    "status": "unanswered",
+    "answer_date": null,
+    "authors_total": 1
    },
    {
     "id": "A-10-2026-0306",
@@ -5194,8 +5210,8 @@
     "type": "question",
     "subtype": "question_written",
     "role": "AUTHOR",
-    "status": "unanswered",
-    "answer_date": null,
+    "status": "answered",
+    "answer_date": "2026-12-18",
     "authors_total": 1
    },
    {

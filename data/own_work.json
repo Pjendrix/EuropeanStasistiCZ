@@ -4,7 +4,7 @@
   "url": "https://data.europarl.europa.eu/api/v2",
   "license": "CC BY 4.0"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "complete": true,
  "type_labels": {
   "report": "Zprávy (zpravodaj/ka)",
@@ -55,7 +55,7 @@
     },
     "question": {
      "count": 50,
-     "answered": 37
+     "answered": 38
     }
    },
    "passed": {
@@ -98,8 +98,8 @@
      "type": "question",
      "subtype": "question_priority",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-21",
      "authors_total": 8
     },
     {
@@ -3519,8 +3519,8 @@
      "other": 0
     },
     "question": {
-     "count": 120,
-     "answered": 110
+     "count": 121,
+     "answered": 111
     }
    },
    "passed": {
@@ -3646,6 +3646,22 @@
      "vote_id": null,
      "vote_date": null,
      "signatories_total": 24
+    },
+    {
+     "id": "E-10-2026-004959",
+     "label": "E-004959/2026",
+     "date": "2026-12-01",
+     "title": {
+      "cs": "Zneužívání identity evropských politiků čínskými státními médii a nedostatečné označování zahraniční státní propagandy na sociálních sítích",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-004959_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 1
     },
     {
      "id": "A-10-2026-0306",
@@ -3842,8 +3858,8 @@
      "type": "question",
      "subtype": "question_written",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-18",
      "authors_total": 1
     },
     {
@@ -8725,7 +8741,7 @@
     },
     "question": {
      "count": 80,
-     "answered": 64
+     "answered": 65
     }
    },
    "passed": {
@@ -8784,8 +8800,8 @@
      "type": "question",
      "subtype": "question_priority",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-21",
      "authors_total": 8
     },
     {
@@ -11179,7 +11195,7 @@
      "other": 0
     },
     "question": {
-     "count": 29,
+     "count": 30,
      "answered": 27
     }
    },
@@ -11242,6 +11258,22 @@
      "vote_id": null,
      "vote_date": null,
      "signatories_total": 15
+    },
+    {
+     "id": "E-10-2026-005171",
+     "label": "E-005171/2026",
+     "date": "2026-12-11",
+     "title": {
+      "cs": "Předvídatelnost a lhůty pro posuzování státní podpory u projektů jaderné energetiky",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-005171_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 9
     },
     {
      "id": "B-10-2026-0564",
@@ -17762,7 +17794,7 @@
      "count": 16
     },
     "shadow_opinion": {
-     "count": 0
+     "count": 1
     },
     "motion": {
      "count": 103,
@@ -17797,14 +17829,14 @@
     "lead_reports": 11,
     "lead_opinions": 16,
     "shadow_reports": 3,
-    "shadow_opinions": 0,
+    "shadow_opinions": 1,
     "motions_signed": 180,
     "delegation": {
      "tiers": {
       "lead_reports": "top",
       "lead_opinions": "top",
       "shadow_reports": "low",
-      "shadow_opinions": null
+      "shadow_opinions": "low"
      },
      "of": 21,
      "tiers_skipped": false,
@@ -17812,6 +17844,26 @@
     }
    },
    "items": [
+    {
+     "id": "proc-2026-0277",
+     "label": "2026/0277(NLE)",
+     "date": "2026-12-15",
+     "title": {
+      "cs": "Dohoda o volném obchodu mezi EU a Indií",
+      "en": "EU-India Free Trade Agreement"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0277(NLE)",
+     "type": "shadow_opinion",
+     "role": "RAPPORTEUR_SHADOW_OPINION",
+     "group": "ECR",
+     "committee": null,
+     "status": null,
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "NLE",
+     "legislative": false
+    },
     {
      "id": "proc-2026-0182",
      "label": "2026/0182(NLE)",
@@ -22356,7 +22408,7 @@
     },
     "question": {
      "count": 40,
-     "answered": 34
+     "answered": 35
     }
    },
    "passed": {
@@ -22415,8 +22467,8 @@
      "type": "question",
      "subtype": "question_priority",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-21",
      "authors_total": 8
     },
     {
@@ -28040,7 +28092,7 @@
     },
     "question": {
      "count": 36,
-     "answered": 29
+     "answered": 30
     }
    },
    "passed": {
@@ -28083,8 +28135,8 @@
      "type": "question",
      "subtype": "question_priority",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-21",
      "authors_total": 8
     },
     {
@@ -29110,7 +29162,7 @@
      "other": 0
     },
     "question": {
-     "count": 90,
+     "count": 91,
      "answered": 82
     }
    },
@@ -29142,6 +29194,22 @@
     }
    },
    "items": [
+    {
+     "id": "E-10-2026-005171",
+     "label": "E-005171/2026",
+     "date": "2026-12-11",
+     "title": {
+      "cs": "Předvídatelnost a lhůty pro posuzování státní podpory u projektů jaderné energetiky",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-005171_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 9
+    },
     {
      "id": "E-10-2026-005034",
      "label": "E-005034/2026",
@@ -34149,10 +34217,10 @@
   "256846": {
    "summary": {
     "report": {
-     "count": 2,
+     "count": 3,
      "voted": 2,
      "adopted": 2,
-     "no_vote": 0,
+     "no_vote": 1,
      "other": 0
     },
     "shadow_report": {
@@ -34191,21 +34259,21 @@
    "passed": {
     "lead_adopted": 2,
     "lead_adopted_legislative": 0,
-    "lead_pending": 0,
+    "lead_pending": 1,
     "shadow_adopted": 0,
     "shadow_adopted_legislative": 0,
     "shadow_pending": 1,
     "resolutions_adopted": 28
    },
    "roles": {
-    "lead_reports": 2,
+    "lead_reports": 3,
     "lead_opinions": 1,
     "shadow_reports": 1,
     "shadow_opinions": 0,
     "motions_signed": 70,
     "delegation": {
      "tiers": {
-      "lead_reports": "mid",
+      "lead_reports": "top",
       "lead_opinions": "mid",
       "shadow_reports": "low",
       "shadow_opinions": null
@@ -35367,6 +35435,26 @@
      "joint_vote_id": 171462
     },
     {
+     "id": "proc-2026-2193",
+     "label": "2026/2193(INI)",
+     "date": "2024-11-14",
+     "title": {
+      "cs": "Zpráva Komise o Bosně a Hercegovině za rok 2026",
+      "en": "2026 Commission report on Bosnia and Herzegovina"
+     },
+     "url": "https://oeil.secure.europarl.europa.eu/oeil/en/procedure-file?reference=2026/2193(INI)",
+     "type": "report",
+     "role": "RAPPORTEUR",
+     "group": "PPE",
+     "committee": "AFET",
+     "status": "no_vote",
+     "vote_id": null,
+     "vote_date": null,
+     "report": null,
+     "process_type": "INI",
+     "legislative": false
+    },
+    {
      "id": "RC-10-2024-0072",
      "label": null,
      "date": "2024-10-08",
@@ -35616,7 +35704,7 @@
      "other": 0
     },
     "question": {
-     "count": 32,
+     "count": 34,
      "answered": 28
     }
    },
@@ -35743,6 +35831,38 @@
      "vote_id": null,
      "vote_date": null,
      "signatories_total": 24
+    },
+    {
+     "id": "E-10-2026-005166",
+     "label": "E-005166/2026",
+     "date": "2026-12-11",
+     "title": {
+      "cs": "Boj proti telefonním podvodům, podvrhování totožnosti volajícího a zneužívajícím praktikám při prodeji po telefonu",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-005166_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 24
+    },
+    {
+     "id": "E-10-2026-005151",
+     "label": "E-005151/2026",
+     "date": "2026-12-10",
+     "title": {
+      "cs": "Směrem k celounijnímu režimu „opt-in“ (systému předchozího souhlasu) pro nevyžádaná telemarketingová volání",
+      "en": null
+     },
+     "url": "https://www.europarl.europa.eu/doceo/document/E-10-2026-005151_EN.html",
+     "type": "question",
+     "subtype": "question_written",
+     "role": "AUTHOR",
+     "status": "unanswered",
+     "answer_date": null,
+     "authors_total": 24
     },
     {
      "id": "E-10-2026-004992",
@@ -44609,7 +44729,7 @@
     },
     "question": {
      "count": 55,
-     "answered": 49
+     "answered": 50
     }
    },
    "passed": {
@@ -44684,8 +44804,8 @@
      "type": "question",
      "subtype": "question_priority",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-21",
      "authors_total": 8
     },
     {
@@ -46385,7 +46505,7 @@
     },
     "question": {
      "count": 37,
-     "answered": 29
+     "answered": 30
     }
    },
    "passed": {
@@ -46444,8 +46564,8 @@
      "type": "question",
      "subtype": "question_priority",
      "role": "AUTHOR",
-     "status": "unanswered",
-     "answer_date": null,
+     "status": "answered",
+     "answer_date": "2026-12-21",
      "authors_total": 8
     },
     {

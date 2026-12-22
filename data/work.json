@@ -4,7 +4,7 @@
   "url": "https://data.europarl.europa.eu/api/v2",
   "license": "CC BY 4.0"
  },
- "updated": "2026-12-18",
+ "updated": "2026-12-22",
  "complete": true,
  "meps": [
   {
@@ -67,7 +67,7 @@
     "excused": 0,
     "days": 130
    },
-   "amendments": 839,
+   "amendments": 846,
    "amendments_cosigned": 10
   },
   {
@@ -373,7 +373,7 @@
     "excused": 0,
     "days": 130
    },
-   "amendments": 3602,
+   "amendments": 3604,
    "amendments_cosigned": 173
   },
   {
@@ -543,14 +543,14 @@
    "lead_reports": 11,
    "lead_opinions": 16,
    "shadow_reports": 3,
-   "shadow_opinions": 0,
+   "shadow_opinions": 1,
    "motions_signed": 180,
    "delegation": {
     "tiers": {
      "lead_reports": "top",
      "lead_opinions": "top",
      "shadow_reports": "low",
-     "shadow_opinions": null
+     "shadow_opinions": "low"
     },
     "of": 21,
     "tiers_skipped": false,
@@ -989,19 +989,19 @@
    },
    "lead_adopted": 2,
    "lead_adopted_legislative": 0,
-   "lead_pending": 0,
+   "lead_pending": 1,
    "shadow_adopted": 0,
    "shadow_adopted_legislative": 0,
    "shadow_pending": 1,
    "resolutions_adopted": 28,
-   "lead_reports": 2,
+   "lead_reports": 3,
    "lead_opinions": 1,
    "shadow_reports": 1,
    "shadow_opinions": 0,
    "motions_signed": 70,
    "delegation": {
     "tiers": {
-     "lead_reports": "mid",
+     "lead_reports": "top",
      "lead_opinions": "mid",
      "shadow_reports": "low",
      "shadow_opinions": null
@@ -1550,11 +1550,11 @@
    }
   },
   "coverage": {
-   "committee_to": "2026-12-17",
+   "committee_to": "2026-12-18",
    "plenary_to": "2026-12-16",
-   "committee_docs": 1538,
+   "committee_docs": 1545,
    "committee_compromise": 35,
-   "committee_pending": 19
+   "committee_pending": 15
   }
  },
  "presence_source": {
